@@ -127,7 +127,7 @@ description: 卡牌百科
 ### [<font color="#006aff">卫道士</font>] <font color="#FFAA00">3K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">卫道士</font><br>
-<font color="#AAAAAA">并且每有2个友方怪物 为自身增加1级词条</font><font color="#FF5555">[火焰]</font>
+<font color="#AAAAAA">并且每有2个友方怪物 为自身增加1级词条</font><font color="#FF5555">[燃烧]</font>
 
 ### [<font color="#006aff">女巫</font>] <font color="#FFAA00">4K</font>
 <font color="#5555FF">基本牌</font><br>
