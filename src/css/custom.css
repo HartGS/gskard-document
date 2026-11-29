@@ -28,3 +28,82 @@
   --ifm-color-primary-lightest: #4fddbf;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
+
+/* ================= 站点排版优化 ================= */
+
+/* 中文优先字体栈 */
+:root {
+  --ifm-font-family-base: -apple-system, "PingFang SC", "Microsoft YaHei",
+    "Noto Sans SC", "Source Han Sans SC", "Segoe UI", sans-serif;
+  --ifm-line-height-base: 1.75;
+}
+
+/* 游戏 lore 用 <br> 逐行，适度加大行距 */
+.markdown p {
+  line-height: 1.8;
+}
+
+/* 卡牌 / 神器条目标题：左侧色条 + 浅色底 */
+.markdown h3 {
+  margin-top: 2.2rem;
+  margin-bottom: 0.7rem;
+  padding: 0.4rem 0.85rem;
+  border-left: 4px solid var(--ifm-color-primary);
+  border-radius: 4px;
+  background: rgba(46, 133, 85, 0.06);
+}
+
+/* 折叠块（衍生牌 / 飞升形态） */
+.markdown details {
+  margin: 1rem 0 1.4rem;
+  padding: 0.15rem 0.9rem 0.5rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  background: var(--ifm-background-surface-color);
+}
+
+.markdown details summary {
+  cursor: pointer;
+  padding: 0.5rem 0;
+  font-weight: 600;
+  color: var(--ifm-color-primary);
+}
+
+.markdown details[open] summary {
+  border-bottom: 1px dashed var(--ifm-color-emphasis-300);
+  margin-bottom: 0.6rem;
+}
+
+/* 表格：圆角 + 表头底色 + 斑马纹 */
+.markdown table {
+  display: table;
+  width: 100%;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.markdown table thead tr {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.markdown table tr:nth-child(2n) {
+  background: var(--ifm-color-emphasis-100);
+}
+
+.markdown table td,
+.markdown table th {
+  border: 1px solid var(--ifm-color-emphasis-300);
+}
+
+/* 暗色模式微调 */
+[data-theme='dark'] .markdown h3 {
+  background: rgba(37, 194, 160, 0.08);
+}
+
+[data-theme='dark'] .markdown table thead tr {
+  background: var(--ifm-color-emphasis-300);
+}
+
+[data-theme='dark'] .markdown table tr:nth-child(2n) {
+  background: var(--ifm-color-emphasis-200);
+}
