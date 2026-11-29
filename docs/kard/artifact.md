@@ -182,7 +182,9 @@ description: 神器百科
 <font color="#AAAAAA">若为</font><font color="#FFAA00">神器</font><font color="#AAAAAA">应用强化 可使神器获得" </font><font color="#FFAA00">「</font><font color="#FFAA00">绝唱</font><font color="#FFAA00">」</font><font color="#AAAAAA">"</font><br>
 <font color="#FFAA00">「</font><font color="#FFAA00">绝唱</font><font color="#FFAA00">」</font><font color="#FFAA00">与 </font><font color="#AAAAAA">" </font><font color="#FFAA00">「</font><font color="#FFAA00">绝唱</font><font color="#FFAA00">」</font><font color="#AAAAAA">"请手持</font><font color="#FFAA00">飞升护符</font>shift+右键
 
-:::details 飞升形态
+<details>
+<summary>飞升形态</summary>
+
 飞升护符可对一件神器进行飞升，使其获得以下额外效果（每件神器只能强化一次）：
 
 **石中剑**
@@ -242,7 +244,8 @@ description: 神器百科
 <font color="#FFAA00">「</font><font color="#FFAA00">绝唱</font><font color="#FFAA00">」</font><br>
 <font color="#AAAAAA">每2s对6格范围内所有敌人施加45层</font><font color="#0000AA">[永寒]</font><br>
 <font color="#AAAAAA">当一个敌对生物</font><font color="#FFAA00">永寒爆发</font><font color="#AAAAAA">时 你</font><font color="#55FF55">恢复2♥</font>
-:::
+
+</details>
 ### 祥兆玉石
 <font color="#AAAAAA">- 放在背包内时生效</font><br>
 <font color="#FFAA00">祥瑞</font><br>
@@ -265,6 +268,33 @@ description: 神器百科
 <font color="#AAAAAA">讲述者们或许能引动它的力量</font><br>
 <font color="#AAAAAA">但切记：</font><br>
 <font color="#AAAAAA">你只是在转述既定的篇章 而非执笔书写故事 早已存在于那里</font>
+
+<details>
+<summary>讲述者事件一览</summary>
+
+讲述者每回合会从三组故事中随机讲述一个，效果作用于双方队伍。
+
+**<font color="#00b050">恩泽章</font>（正面）**
+
+- **金身**：本回合队伍生物获得抗性提升III、缓慢II
+- **薪火**：本回合队伍怪物死亡后，为范围5格内生物提供治疗
+- **归乡**：仅一次，怪物立刻化作对应生物种类的[基础牌]
+- **共鸣**：玩家本回合启用[虚空回响]，每使用1张基本牌抽1张牌并获得超频
+
+**<font color="#AA0000">灾障章</font>（负面）**
+
+- **骨疽**：玩家获得持续120s的重伤
+- **内伤**：本回合玩家受到超过1.5♥的伤害后获得凋零
+- **朽坏**：统计伤害并等额随机分配至蓝队所有玩家
+- **业火**：在蓝队队伍生成业火
+
+**<font color="#AA00AA">遗闻章</font>（异闻）**
+
+- **驳论**：玩家视角异常（视角被旋转）
+- **时停**：玩家时间阻滞（随机 10~85）
+- **易命**：死灵仆从替换（具体效果以游戏内为准）
+
+</details>
 
 ### 寄生粘液
 <font color="#AAAAAA">简述：</font><br>
@@ -306,17 +336,17 @@ description: 神器百科
 <font color="#AAAAAA">-</font><br>
 <font color="#FFAA00">出炉</font><br>
 <font color="#AAAAAA">每次</font><font color="#FF5555">融毁</font><font color="#AAAAAA">卡牌后 无休之火会根据</font><font color="#FFAA00">[燃时]</font><font color="#AAAAAA">给予回报</font><br>
-<font color="#AAAAAA">></font><font color="#55FFFF"> 微光 [1~45]</font><br>
+<font color="#AAAAAA">></font><font color="#55FFFF"> 微光 [1-45]</font><br>
 <font color="#AAAAAA">38.8%概率抽1张牌</font><br>
-<font color="#AAAAAA">></font><font color="#5555FF"> 炽热 [46~90]</font><br>
+<font color="#AAAAAA">></font><font color="#5555FF"> 炽热 [46-90]</font><br>
 <font color="#AAAAAA">48.8%概率抽1张牌 并且不会再抽到</font><font color="#5555FF">[基本牌]</font><br>
-<font color="#AAAAAA">> </font><font color="#FFFF55">辉耀 [91~135]</font><br>
+<font color="#AAAAAA">> </font><font color="#FFFF55">辉耀 [91-135]</font><br>
 <font color="#AAAAAA">68.8%概率抽第1张牌 并且不会再抽到</font><font color="#555555">[诅咒牌]</font><font color="#AAAAAA">与</font><font color="#00AAAA">[陷阱牌]</font><br>
-<font color="#AAAAAA">> </font><font color="#FFAA00">熔心 [136~180]</font><br>
+<font color="#AAAAAA">> </font><font color="#FFAA00">熔心 [136-180]</font><br>
 <font color="#AAAAAA">88.8%概率抽第1张牌 38.8%概率抽第2张牌 并且不会再抽到</font><font color="#00AA00">[军团牌]</font><br>
-<font color="#AAAAAA">> </font><font color="#FF5555">灰烬 [181~350]</font><br>
+<font color="#AAAAAA">> </font><font color="#FF5555">灰烬 [181-350]</font><br>
 <font color="#AAAAAA">98.8%概率抽第1张牌 68.8%概率抽第2张牌 并且不会再抽到</font><font color="#FFAA00">[装备牌]</font><font color="#FF5555"> [图腾牌]</font><br>
-<font color="#AAAAAA">> </font><font color="#AA0000">无休 [351~]</font><br>
+<font color="#AAAAAA">> </font><font color="#AA0000">无休 [351+]</font><br>
 <font color="#AAAAAA">98.8%概率抽3张</font><font color="#FFFFFF">[神迹牌]</font><br>
 <font color="#AAAAAA">-</font><br>
 <font color="#AA0000">薪王诅咒</font><br>
