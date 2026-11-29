@@ -39,7 +39,7 @@ description: 神器百科
 <font color="#00AAAA">CD:1.25s</font><br>
 <font color="#AAAAAA">灵魂收割</font><br>
 <font color="#AAAAAA">击杀生物后获得</font><font color="#AA00AA">1个灵魂</font><br>
-<font color="#555555">一个大盗从死神手上盗走了它...小心被死神找上了门</font><br>
+<i><font color="#555555">一个大盗从死神手上盗走了它...小心被死神找上了门</font></i><br>
 <font color="#AAAAAA">在主手时：</font><br>
 <font color="#00AA00"> 9 攻击伤害</font><br>
 <font color="#00AA00"> 3 攻击速度</font>
@@ -182,7 +182,6 @@ description: 神器百科
 <font color="#AAAAAA">若为</font><font color="#FFAA00">神器</font><font color="#AAAAAA">应用强化 可使神器获得" </font><font color="#FFAA00">「</font><font color="#FFAA00">绝唱</font><font color="#FFAA00">」</font><font color="#AAAAAA">"</font><br>
 <font color="#FFAA00">「</font><font color="#FFAA00">绝唱</font><font color="#FFAA00">」</font><font color="#FFAA00">与 </font><font color="#AAAAAA">" </font><font color="#FFAA00">「</font><font color="#FFAA00">绝唱</font><font color="#FFAA00">」</font><font color="#AAAAAA">"请手持</font><font color="#FFAA00">飞升护符</font>shift+右键
 
-
 :::details 飞升形态
 飞升护符可对一件神器进行飞升，使其获得以下额外效果（每件神器只能强化一次）：
 
@@ -244,7 +243,6 @@ description: 神器百科
 <font color="#AAAAAA">每2s对6格范围内所有敌人施加45层</font><font color="#0000AA">[永寒]</font><br>
 <font color="#AAAAAA">当一个敌对生物</font><font color="#FFAA00">永寒爆发</font><font color="#AAAAAA">时 你</font><font color="#55FF55">恢复2♥</font>
 :::
-
 ### 祥兆玉石
 <font color="#AAAAAA">- 放在背包内时生效</font><br>
 <font color="#FFAA00">祥瑞</font><br>
