@@ -1018,8 +1018,8 @@ description: 卡牌百科
 <font color="#FF55FF">法术牌</font><br>
 <font color="#AAAAAA">将双方所有图腾交换</font>
 
-### [<font color="#7030a0"><春日影></font>] <font color="#FFAA00">12K</font>
-放下一个音符盒并播放<春日影>，以春日影半径13格内所有生物5秒内无法移动和攻击。
+### [<font color="#7030a0">&lt;春日影&gt;</font>] <font color="#FFAA00">12K</font>
+放下一个音符盒并播放&lt;春日影&gt;，以春日影半径13格内所有生物5秒内无法移动和攻击。
 
 ### [<font color="#7030a0">有偿借贷</font>] <font color="#FFAA00">2Kmax</font>
 <font color="#FF55FF">法术牌</font><br>

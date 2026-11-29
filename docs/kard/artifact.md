@@ -321,8 +321,8 @@ description: 神器百科
 <font color="#AAAAAA">-</font><br>
 <font color="#AA0000">薪王诅咒</font><br>
 <font color="#AAAAAA">每次</font><font color="#FFAA00">[出炉]</font><font color="#AAAAAA">后 若抽取到</font><font color="#FFFFFF">[神迹牌] </font><font color="#AAAAAA">每抽取1张</font><br>
-<font color="#AAAAAA">无休之火将累加</font><font color="#FF5555">薪值</font><font color="#AAAAAA">1点并减少</font><font color="#FF5555">[薪值/1.5](向下取整)</font><font color="#AAAAAA">点</font><font color="#FFAA00">[燃时]</font><br>
-<font color="#AAAAAA">若超过30s没有进行</font><font color="#FF5555">[熔铸]</font><font color="#AAAAAA"> 持有者每5s被</font><font color="#FF5555">点燃[薪值/2](最少为1)s</font><br>
+<font color="#AAAAAA">无休之火将累加</font><font color="#FF5555">薪值</font><font color="#AAAAAA">1点并减少</font><font color="#FF5555">\[薪值/1.5\](向下取整)</font><font color="#AAAAAA">点</font><font color="#FFAA00">[燃时]</font><br>
+<font color="#AAAAAA">若超过30s没有进行</font><font color="#FF5555">[熔铸]</font><font color="#AAAAAA"> 持有者每5s被</font><font color="#FF5555">点燃\[薪值/2\](最少为1)s</font><br>
 <font color="#AAAAAA">-</font><br>
 <font color="#FF5555">传火</font><br>
 <font color="#AAAAAA">增加</font><font color="#FFAA00">[燃时]</font><font color="#AAAAAA">后</font><br>
