@@ -246,6 +246,7 @@ description: 神器百科
 <font color="#AAAAAA">当一个敌对生物</font><font color="#FFAA00">永寒爆发</font><font color="#AAAAAA">时 你</font><font color="#55FF55">恢复2♥</font>
 
 </details>
+
 ### 祥兆玉石
 <font color="#AAAAAA">- 放在背包内时生效</font><br>
 <font color="#FFAA00">祥瑞</font><br>

@@ -580,6 +580,7 @@ description: 卡牌百科
 "谁言僵尸无大帝?"
 
 </details>
+
 ### [<font color="#ff0000">蘑菇牛</font>] <font color="#FFAA00">18K</font>
 <font color="#FF5555">图腾牌</font><br>
 <font color="#AAAAAA">在队伍图腾区生成</font><font color="#FF5555">蘑菇牛</font><br>
@@ -699,6 +700,7 @@ description: 卡牌百科
 <font color="#555555">冻结：无法移动和攻击，每1.25s受到5♥冰冻伤害</font>
 
 </details>
+
 <details>
 <summary>衍生牌：暴怒图腾</summary>
 
@@ -710,6 +712,7 @@ description: 卡牌百科
 <font color="#00AA00">力量5</font><font color="#555555">（30s）</font>
 
 </details>
+
 <details>
 <summary>衍生牌：混沌图腾</summary>
 
@@ -726,6 +729,7 @@ description: 卡牌百科
 <font color="#555555">点燃：每0.5s受到0.625♥的火焰伤害</font>
 
 </details>
+
 <details>
 <summary>衍生牌：火焰图腾</summary>
 
@@ -738,6 +742,7 @@ description: 卡牌百科
 <font color="#555555">点燃：每0.5s受到0.625♥的火焰伤害</font>
 
 </details>
+
 <details>
 <summary>衍生牌：生命图腾</summary>
 
@@ -748,6 +753,7 @@ description: 卡牌百科
 <font color="#AAAAAA">生命光柱</font><font color="#FFAA00">5格范围内</font><font color="#AAAAAA">的友方生物每秒恢复</font><font color="#55FF55">0.5♥</font>
 
 </details>
+
 <details>
 <summary>衍生牌：自爆图腾</summary>
 
@@ -758,6 +764,7 @@ description: 卡牌百科
 <font color="#AAAAAA">对周围5格内</font><font color="#FFAA00">所有生物</font><font color="#AAAAAA">造成33♥爆炸伤害</font>
 
 </details>
+
 ### [<font color="#ffc505">钻石剑</font>] <font color="#FFAA00">10K</font>
 <font color="#FFAA00">装备牌</font><br>
 <font color="#AAAAAA">获得一把钻石剑</font>
@@ -876,6 +883,7 @@ description: 卡牌百科
 无特殊效果，根据牌种类可触发对应陷阱。
 
 </details>
+
 ### [<font color="#7030a0">过河拆桥</font>] <font color="#FFAA00">3K</font>
 <font color="#FF55FF">法术牌</font><br>
 <font color="#AAAAAA">随机弃掉敌方1名玩家1张牌</font>
@@ -916,6 +924,7 @@ description: 卡牌百科
 所有人的禁字决抽取概率设为0（如若再使用[禁字启封]也仍可抽出禁字决），所有人无法再使用禁字决。
 
 </details>
+
 ### [<font color="#7030a0">图腾进击</font>] <font color="#FFAA00">4k</font>
 <font color="#FF55FF">法术牌</font><br>
 <font color="#AAAAAA">对所有敌方生物造成等同于友方</font><font color="#FFAA00">图腾数*2</font><font color="#AAAAAA">的</font><font color="#FF55FF">法术伤害</font>
@@ -946,12 +955,14 @@ description: 卡牌百科
 食用后回复<font color="#FF5555">5❤</font> 并将1个酸辣无骨鸡爪置入敌方随机一名玩家手中
 
 </details>
+
 <details>
 <summary>衍生牌：再来一罐</summary>
 
 获得两个酸辣无骨鸡爪。
 
 </details>
+
 ### [<font color="#7030a0">紧急调遣</font>] <font color="#FFAA00">4K</font>
 <font color="#FF55FF">法术牌</font><br>
 <font color="#AAAAAA">获得</font><font color="#FFAA00">3Kmax</font><br>
@@ -995,6 +1006,7 @@ description: 卡牌百科
 装备-护甲，穿戴此护甲时：-50%护甲，攻击速度，攻击伤害，速度。
 
 </details>
+
 ### [<font color="#7030a0">石化皮肤</font>] <font color="#FFAA00">6K</font>
 <font color="#FF55FF">法术牌</font><br>
 <font color="#AAAAAA">友方队伍玩家获得90s</font><font color="#FFAA00">额外生命20♥</font>
@@ -1129,6 +1141,7 @@ description: 卡牌百科
 层数越高释放越频繁！
 
 </details>
+
 <details>
 <summary>衍生牌：贪欲</summary>
 
@@ -1138,6 +1151,7 @@ description: 卡牌百科
 它将在敌方使用卡牌时有10%概率召唤怪物/使用诅咒牌/随机法术每层罪恶值为潘多拉魔盒增加3%使用概率
 
 </details>
+
 ### [<span style="background:#000000"><font color="#f2f2f2">好高骛远</font></span>] <font color="#FFAA00">0K</font>
 <font color="#FFFFFF">神迹牌</font><br>
 <font color="#AAAAAA">将身上所有牌洗掉</font><font color="#FFAA00">抽洗掉牌数+2的牌</font>
@@ -1166,6 +1180,7 @@ description: 卡牌百科
 每使用一次[狂欢僵尸]都能叠加墓园狂欢的层数，叠加至一定层数时使敌方场地上出现的僵尸装备获得升级，层数叠加至75层时进化至最终阶段，此后召唤出的僵尸将会穿戴龙头并装备下界合金套+下界合金剑，并且装备等级不再提升。
 
 </details>
+
 ### [<span style="background:#000000"><font color="#f2f2f2">火力全开</font></span>] <font color="#FFAA00">0k</font>
 <font color="#FFFFFF">神迹牌</font><br>
 <font color="#AAAAAA">获得</font><font color="#FFAA00">30K</font>
@@ -1202,6 +1217,7 @@ description: 卡牌百科
 使用后召唤天界打击，对周围七格敌人造成<font color="#FF5555">20❤</font>真实伤害，眩晕3秒，使用者回复<font color="#FF5555">32❤</font>抽一张牌。
 
 </details>
+
 ### [<span style="background:#000000"><font color="#f2f2f2">神之一手</font></span>] <font color="#FFAA00">10K</font>
 <font color="#FFFFFF">神迹牌</font><br>
 <font color="#AAAAAA">偷走敌方所有玩家1张牌</font>
