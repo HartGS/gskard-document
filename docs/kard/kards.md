@@ -490,6 +490,12 @@ description: 卡牌百科
 <font color="#555555">任意图腾升级后其最大生命值翻倍且回满血量</font><br>
 <font color="#555555">若图腾已满级 继续升级会改为为其提供5♥最大生命值且回满血</font>
 
+:::details 衍生牌：尸帝
+召唤1只全套保护5附魔合金套与锋利5合金剑，附带两只尸帝仆从。
+存活时持续给周围5格内僵尸抗性提升2，将场上所有僵尸化为尸帝仆从。
+"谁言僵尸无大帝?"
+:::
+
 ### [<font color="#ff0000">蘑菇牛</font>] <font color="#FFAA00">18K</font>
 <font color="#AAAAAA">在队伍图腾区生成</font><font color="#FF5555">蘑菇牛</font><br>
 <font color="#AAAAAA">若当前图腾区域已拥有蘑菇牛则为其升级 至多升至2级</font><br>
@@ -577,6 +583,63 @@ description: 卡牌百科
 
 ### [<font color="#ffc505">不死图腾</font>] <font color="#FFAA00">10K</font>
 <font color="#AAAAAA">随机获得一个不死图腾</font>
+
+:::details 衍生牌：冻结图腾
+<font color="#AAAAAA">触发后：</font><br>
+<font color="#FFAA00">♥</font><font color="#00AA00">+20</font><font color="#555555">（60s）</font><br>
+<font color="#FF5555">♥</font><font color="#00AA00">+10</font><br>
+<font color="#55FFFF">冻结</font><font color="#AAAAAA">6格内敌对生物</font><font color="#FFAA00">10s</font><br>
+<font color="#555555">冻结：无法移动和攻击，每1.25s受到5♥冰冻伤害</font>
+:::
+
+:::details 衍生牌：暴怒图腾
+<font color="#AAAAAA">触发后：</font><br>
+<font color="#FFAA00">♥</font><font color="#00AA00">+20</font><font color="#555555">（60s）</font><br>
+<font color="#FF5555">♥</font><font color="#00AA00">+10</font><br>
+<font color="#00AA00">抗性提升5</font><font color="#555555">（10s）</font><br>
+<font color="#00AA00">速度5</font><font color="#555555">（30s）</font><br>
+<font color="#00AA00">力量5</font><font color="#555555">（30s）</font>
+:::
+
+:::details 衍生牌：混沌图腾
+<font color="#AAAAAA">触发后：</font><br>
+<font color="#FFAA00">♥</font><font color="#00AA00">+24</font><font color="#555555">（60s）</font><br>
+<font color="#FF5555">♥</font><font color="#00AA00">+24</font><br>
+<font color="#AAAAAA">在以下效果中随机一个：</font><br>
+<font color="#AAAAAA">- 对最近的一个敌方玩家造成25♥真实伤害</font><br>
+<font color="#AAAAAA">- 对周围7格所有敌对生物造成15♥真实伤害</font><br>
+<font color="#AAAAAA">- 再获得一个“混沌图腾”</font><br>
+<font color="#55FFFF">冻结</font><font color="#AA0000">点燃</font><font color="#AAAAAA">6格内敌对生物7.5s</font><br>
+<font color="#AAAAAA">- 将6格内“敌对的非玩家生物”</font><font color="#FFAA00">传送至敌方阵营</font><br>
+<font color="#555555">冻结：无法移动和攻击，每1.25s受到5♥冰冻伤害</font><br>
+<font color="#555555">点燃：每0.5s受到0.625♥的火焰伤害</font>
+:::
+
+:::details 衍生牌：火焰图腾
+<font color="#AAAAAA">触发后：</font><br>
+<font color="#FFAA00">♥</font><font color="#00AA00">+20</font><font color="#555555">（60s）</font><br>
+<font color="#FF5555">♥</font><font color="#00AA00">+10</font><br>
+<font color="#00AA00">防火</font><font color="#555555">（60s）</font><br>
+<font color="#FF5555">点燃</font><font color="#AAAAAA">6格内敌对生物</font><font color="#FFAA00">10s</font><br>
+<font color="#AAAAAA">并使其</font><font color="#FFAA00">额外</font><font color="#AAAAAA">受到200%燃烧伤害</font><br>
+<font color="#555555">点燃：每0.5s受到0.625♥的火焰伤害</font>
+:::
+
+:::details 衍生牌：生命图腾
+<font color="#AAAAAA">触发后：</font><br>
+<font color="#FFAA00">♥</font><font color="#00AA00">+30</font><font color="#555555">（60s）</font><br>
+<font color="#FF5555">♥</font><font color="#00AA00">+30</font><br>
+<font color="#AAAAAA">原地生成</font><font color="#00AA00">生命光柱</font><font color="#AAAAAA">，存在20s</font><br>
+<font color="#AAAAAA">生命光柱</font><font color="#FFAA00">5格范围内</font><font color="#AAAAAA">的友方生物每秒恢复</font><font color="#55FF55">0.5♥</font>
+:::
+
+:::details 衍生牌：自爆图腾
+<font color="#AAAAAA">触发后：</font><br>
+<font color="#FFAA00">♥</font><font color="#00AA00">+150</font><br>
+<font color="#00AA00">速度5</font><font color="#555555">（5s）</font><br>
+<font color="#FFAA00">5s后自爆</font><br>
+<font color="#AAAAAA">对周围5格内</font><font color="#FFAA00">所有生物</font><font color="#AAAAAA">造成33♥爆炸伤害</font>
+:::
 
 ### [<font color="#ffc505">钻石剑</font>] <font color="#FFAA00">10K</font>
 <font color="#AAAAAA">获得一把钻石剑</font>
@@ -668,6 +731,10 @@ description: 卡牌百科
 <font color="#AAAAAA">获得三张随机种类的"无用"牌</font><br>
 <font color="#AAAAAA">使用后有</font><font color="#00AAAA">40%概率</font><font color="#FFAA00">抽1张同种类的牌</font>
 
+:::details 衍生牌：无用之神
+无特殊效果，根据牌种类可触发对应陷阱。
+:::
+
 ### [<font color="#7030a0">过河拆桥</font>] <font color="#FFAA00">3K</font>
 <font color="#AAAAAA">随机弃掉敌方1名玩家1张牌</font>
 
@@ -681,6 +748,26 @@ description: 卡牌百科
 <font color="#AAAAAA">使用后每次抽取</font><font color="#FF55FF">法术牌</font><font color="#AAAAAA">时 有一定概率将其替换为</font><font color="#AA0000">[禁字决]</font><br>
 <font color="#AAAAAA">每次使用增加8%抽取到</font><font color="#AA0000">[禁字决]</font><font color="#AAAAAA">的概率</font><br>
 <font color="#555555">(最多增加至48%)</font>
+
+:::details 衍生牌：禁字决
+首次使用时，你的生命上限将被修正为<font color="#FF5555">100❤</font>。如若你已食用寄生粘液，禁字决的所有效果将被禁用。
+使用后减少<font color="#FF5555">10❤</font>生命上限并为禁字决效果叠一层（不会将血量上限扣至<font color="#FF5555">0.5❤</font>以下），根据禁字决层数获得对应的永久buff:
+
+| 层数 | 效果 |
+|------|------|
+| 一禁 | +速度I |
+| 二禁 | +抗性提升I，免疫失明效果 |
+| 三禁 | +力量I，急迫III，免疫挖掘疲劳效果 |
+| 四禁 | +力量II，速度II，生命恢复I，免疫缓慢效果 |
+| 五禁 | +力量III，抗性提升II，免疫中毒与凋零效果 |
+| 六禁 | +力量IV，抗性提升III，速度IV，生命恢复II，免疫飘浮效果，每30秒获得<font color="#FF5555">40❤</font> |
+| 七禁 | +生命恢复III，无法被死神之镰或灵魂割舍处决 |
+| 八禁 | +抗性提升IV |
+| 九禁 | 无新增效果 |
+| 十禁 | +<font color="#FF5555">250❤</font>最大生命值，抗性提升V，力量V，急迫V，速度V，生命恢复V |
+
+所有人的禁字决抽取概率设为0（如若再使用[禁字启封]也仍可抽出禁字决），所有人无法再使用禁字决。
+:::
 
 ### [<font color="#7030a0">图腾进击</font>] <font color="#FFAA00">4k</font>
 <font color="#AAAAAA">对所有敌方生物造成等同于友方</font><font color="#FFAA00">图腾数*2</font><font color="#AAAAAA">的</font><font color="#FF55FF">法术伤害</font>
@@ -699,6 +786,15 @@ description: 卡牌百科
 <font color="#AAAAAA">美味的酸辣无骨鸡爪 就是太辣了</font><br>
 <font color="#FF5555">获得一个酸辣无骨鸡爪</font><br>
 <font color="#AAAAAA">概率获得[再来一罐]</font>
+
+:::details 衍生牌：酸辣无骨鸡爪
+美味可食用。
+食用后回复<font color="#FF5555">5❤</font> 并将1个酸辣无骨鸡爪置入敌方随机一名玩家手中
+:::
+
+:::details 衍生牌：再来一罐
+获得两个酸辣无骨鸡爪。
+:::
 
 ### [<font color="#7030a0">紧急调遣</font>] <font color="#FFAA00">4K</font>
 <font color="#AAAAAA">获得</font><font color="#FFAA00">3Kmax</font><br>
@@ -729,6 +825,10 @@ description: 卡牌百科
 <font color="#FF5555">-50% 攻击速度</font><br>
 <font color="#FF5555">-25% 速度</font><br>
 <font color="#555555">PVP回合禁用</font>
+
+:::details 衍生牌：诅咒护甲
+装备-护甲，穿戴此护甲时：-50%护甲，攻击速度，攻击伤害，速度。
+:::
 
 ### [<font color="#7030a0">石化皮肤</font>] <font color="#FFAA00">6K</font>
 <font color="#AAAAAA">友方队伍玩家获得90s</font><font color="#FFAA00">额外生命20♥</font>
@@ -834,6 +934,21 @@ description: 卡牌百科
 <font color="#AAAAAA">它将在敌方使用卡牌时有10%概率</font><font color="#FFAA00">召唤怪物/使用诅咒牌/随机法术</font><br>
 <font color="#FFAA00">每层罪恶值为潘多拉魔盒增加3%使用概率</font>
 
+:::details 衍生牌：贪欲
++<font color="#FFAA00">2K</font>并抽一张牌。
+每使用9张为队伍增加1层罪恶值。
+每层罪恶值将使队内玩家最大生命-<font color="#FF5555">2❤</font>。
+当罪恶值达到3层时开启潘多拉魔盒，它将不定时的召唤怪物/使用诅咒牌/随机法术。
+层数越高释放越频繁！
+:::
+
+:::details 衍生牌：贪欲
++<font color="#FFAA00">2K</font>并抽一张牌每使用9张为队伍增加1层罪恶值
+每层罪恶值将使队内玩家最大生命-2♥
+当罪恶值达到3层时开启潘多拉魔盒
+它将在敌方使用卡牌时有10%概率召唤怪物/使用诅咒牌/随机法术每层罪恶值为潘多拉魔盒增加3%使用概率
+:::
+
 ### [<span style="background:#000000"><font color="#f2f2f2">好高骛远</font></span>] <font color="#FFAA00">0K</font>
 <font color="#AAAAAA">将身上所有牌洗掉</font><font color="#FFAA00">抽洗掉牌数+2的牌</font>
 
@@ -845,6 +960,18 @@ description: 卡牌百科
 <font color="#555555">诅咒牌*1</font><font color="#AAAAAA">=[狂欢僵尸]*2 </font><br>
 <font color="#00AAAA">陷阱牌*1</font><font color="#AAAAAA">=[狂欢僵尸]*2 </font><br>
 <font color="#AAAAAA">同时 +5Kmax 每一个友方回合多抽2张牌</font>
+
+:::details 衍生牌：狂欢僵尸
+本牌具有以下特性:
+- 使用该牌不可触发陷阱
+- 不可被好高骛远舍弃并计数
+- 不可被过河拆桥或顺手牵羊舍弃，但持有者仍会被当作弃牌目标照常锁定
+- 可以触发虚空回响效果
+- 每名玩家的使用次数不可叠加
+
+相对于基础牌-[僵尸] <font color="#FFAA00">1K</font>，该卡的费用+1。
+每使用一次[狂欢僵尸]都能叠加墓园狂欢的层数，叠加至一定层数时使敌方场地上出现的僵尸装备获得升级，层数叠加至75层时进化至最终阶段，此后召唤出的僵尸将会穿戴龙头并装备下界合金套+下界合金剑，并且装备等级不再提升。
+:::
 
 ### [<span style="background:#000000"><font color="#f2f2f2">火力全开</font></span>] <font color="#FFAA00">0k</font>
 <font color="#AAAAAA">获得</font><font color="#FFAA00">30K</font>
@@ -868,6 +995,10 @@ description: 卡牌百科
 ### [<span style="background:#000000"><font color="#f2f2f2">凌驾</font></span>] <font color="#FFAA00">10K</font>
 <font color="#AAAAAA">使用后获得一张随时使用的卡牌</font><font color="#FF55FF">[君临天下]</font><br>
 <font color="#AAAAAA">使用后对周围7格敌人造成20♥真实伤害,使其眩晕10s并回复自身32♥,抽一张卡</font>
+
+:::details 衍生牌：君临天下
+使用后召唤天界打击，对周围七格敌人造成<font color="#FF5555">20❤</font>真实伤害，眩晕3秒，使用者回复<font color="#FF5555">32❤</font>抽一张牌。
+:::
 
 ### [<span style="background:#000000"><font color="#f2f2f2">神之一手</font></span>] <font color="#FFAA00">10K</font>
 <font color="#AAAAAA">偷走敌方所有玩家1张牌</font>
@@ -993,159 +1124,4 @@ description: 卡牌百科
 <font color="#AAAAAA">使用后埋下陷阱 敌方在达到条件时触发 触发后失效</font><br>
 <font color="#AAAAAA">条件:对方任意玩家使用</font><font color="#FF55FF">法术牌</font><font color="#AAAAAA">时</font><br>
 <font color="#AAAAAA">触发:</font><font color="#FFAA00">复制一张</font><font color="#AAAAAA">给</font><font color="#FFAA00">我方随机玩家</font>
-
-## <font color="#bb86ff">**衍生牌**</font>
-
-### [禁字启封]-[禁字决] <font color="#FFAA00">5K</font>
-<font color="#AAAAAA">使用后每次抽取</font><font color="#FF55FF">法术牌</font><font color="#AAAAAA">时 有一定概率将其替换为</font><font color="#AA0000">[禁字决]</font><br>
-<font color="#AAAAAA">每次使用增加8%抽取到</font><font color="#AA0000">[禁字决]</font><font color="#AAAAAA">的概率</font><br>
-<font color="#555555">(最多增加至48%)</font>
-
-### [墓园狂欢]-[狂欢僵尸] <font color="#FFAA00">2k</font>
-<font color="#AAAAAA">现在开始 你以任意方式获取的以下种类的牌转化为特殊的衍生卡</font><br>
-<font color="#AAAAAA">根据种类不同转化的效率不同</font><br>
-<font color="#5555FF">基本牌*1</font><font color="#AAAAAA">=[狂欢僵尸]*1 </font><br>
-<font color="#00AA00">军团牌*1</font><font color="#AAAAAA">=[狂欢僵尸]*3 </font><br>
-<font color="#555555">诅咒牌*1</font><font color="#AAAAAA">=[狂欢僵尸]*2 </font><br>
-<font color="#00AAAA">陷阱牌*1</font><font color="#AAAAAA">=[狂欢僵尸]*2 </font><br>
-<font color="#AAAAAA">同时 +5Kmax 每一个友方回合多抽2张牌</font>
-
-### [凌驾]-[君临天下] <font color="#FFAA00">0k</font>
-<font color="#AAAAAA">使用后获得一张随时使用的卡牌</font><font color="#FF55FF">[君临天下]</font><br>
-<font color="#AAAAAA">使用后对周围7格敌人造成20♥真实伤害,使其眩晕10s并回复自身32♥,抽一张卡</font>
-
-### [无用]-[无用之基][无用之法][无用之神] <font color="#FFAA00">0k</font>
-<font color="#AAAAAA">获得三张随机种类的"无用"牌</font><br>
-<font color="#AAAAAA">使用后有</font><font color="#00AAAA">40%概率</font><font color="#FFAA00">抽1张同种类的牌</font>
-
-### [诅咒护甲]-[诅咒护甲]
-<font color="#AAAAAA">将敌方一名玩家的胸甲卸下并替换为</font><font color="#FF5555">诅咒护甲</font><br>
-<font color="#AAAAAA">持续至回合结束</font><br>
-<font color="#AAAAAA">穿戴诅咒护甲时:</font><br>
-<font color="#FF5555">-25% 攻击伤害</font><br>
-<font color="#FF5555">-50% 攻击速度</font><br>
-<font color="#FF5555">-25% 速度</font><br>
-<font color="#555555">PVP回合禁用</font>
-
-### [培养尸]-[尸帝] <font color="#FFAA00">15K</font>
-<font color="#AAAAAA">在队伍图腾区生成</font><font color="#FF5555">培养尸</font><br>
-<font color="#AAAAAA">若当前图腾区域已拥有培养尸则为其升级 至多升至2级</font><br>
-<font color="#AAAAAA">存活效果(数字代表对应等级)</font><br>
-<font color="#AAAAAA">1.友方玩家获得</font><font color="#FFAA00">防火</font><br>
-<font color="#AAAAAA">  任意回合开始时</font><br>
-<font color="#AAAAAA">  对1名敌方玩家造成</font><font color="#FFFFFF">4♥真实伤害</font><br>
-<font color="#AAAAAA">2..友方生物获得</font><font color="#FFAA00">防火 免疫中毒</font><br>
-<font color="#AAAAAA">  对所有敌方玩家造成</font><font color="#FFFFFF">4♥真实伤害</font><br>
-<font color="#AAAAAA">当培养尸累计</font><font color="#FFAA00">造成100♥伤害</font><font color="#AAAAAA">后 变为</font><font color="#00AA00">[尸帝]</font><br>
-<font color="#AAAAAA">若使用时友方培养尸为2级 则</font><br>
-<font color="#AAAAAA">(1)立刻触发一次回合效果</font><br>
-<font color="#AAAAAA">(2)若可能 对敌方村民造成4♥真实伤害</font><br>
-<font color="#555555">任意图腾升级后其最大生命值翻倍且回满血量</font><br>
-<font color="#555555">若图腾已满级 继续升级会改为为其提供5♥最大生命值且回满血</font>
-
-### [贪欲魔盒]-[贪欲]
-<font color="#AAAAAA">现在开始 你以任意方式获取的以下种类的牌转化为特殊的衍生卡</font><br>
-<font color="#555555">[诅咒牌]</font><font color="#FF55FF">[法术牌]</font><font color="#FFAA00">[装备牌]</font><font color="#AAAAAA">转为</font><font color="#FF55FF">[贪欲]*2</font><br>
-<font color="#FFFFFF">每次使用贪欲魔盒会将当前罪恶值-4层并获得5张贪欲</font><br>
-<font color="#FFAA00">+2K并抽一张牌</font><br>
-<font color="#AAAAAA">每使用9张为队伍增加1层</font><font color="#FF5555">罪恶值</font><br>
-<font color="#AAAAAA">每层罪恶值将使队内</font><font color="#FF5555">玩家最大生命-2♥</font><br>
-<font color="#AAAAAA">当罪恶值达到3层时开启</font><font color="#AA00AA">潘多拉魔盒</font><br>
-<font color="#AAAAAA">它将在敌方使用卡牌时有10%概率</font><font color="#FFAA00">召唤怪物/使用诅咒牌/随机法术</font><br>
-<font color="#FFAA00">每层罪恶值为潘多拉魔盒增加3%使用概率</font>
-
-### [酸辣无骨鸡爪]-[酸辣无骨鸡爪]
-<font color="#AAAAAA">美味的酸辣无骨鸡爪 就是太辣了</font><br>
-<font color="#FF5555">获得一个酸辣无骨鸡爪</font><br>
-<font color="#AAAAAA">概率获得[再来一罐]</font>
-
-### [酸辣无骨鸡爪]-[再来一罐] <font color="#FFAA00">4k</font>
-<font color="#AAAAAA">美味的酸辣无骨鸡爪 就是太辣了</font><br>
-<font color="#FF5555">获得一个酸辣无骨鸡爪</font><br>
-<font color="#AAAAAA">概率获得[再来一罐]</font>
-
-### [<font color="#bb86ff">再来一罐</font>] <font color="#FFAA00">4K</font>
-<font color="#AAAAAA">获得两个</font><font color="#FF5555">酸辣无骨鸡爪</font>
-
-### [<font color="#bb86ff">冻结图腾</font>]
-<font color="#AAAAAA">触发后</font><br>
-<font color="#FFAA00"> ♥</font><font color="#00AA00">+20</font><font color="#555555"> 60s</font><br>
-<font color="#FF5555"> ♥</font><font color="#00AA00">+10</font><br>
-<font color="#55FFFF"> 冻结</font><font color="#AAAAAA">6格内敌对生物</font><font color="#FFAA00">10s</font><br>
-<font color="#555555"> 冻结:无法移动和攻击,每1.25s受到5♥冰冻伤害</font>
-
-### [<font color="#bb86ff">君临天下</font>] <font color="#FFAA00">0Kmax</font>
-<font color="#AAAAAA">使用后</font><font color="#FFAA00">召唤天界打击</font><br>
-<font color="#AAAAAA">对周围7格敌人造成20♥真实伤害,使其眩晕3s并回复自身32♥</font>
-
-### [<font color="#bb86ff">暴怒图腾</font>]
-<font color="#AAAAAA">触发后</font><br>
-<font color="#FFAA00"> ♥</font><font color="#00AA00">+20</font><font color="#555555"> 60s</font><br>
-<font color="#FF5555"> ♥</font><font color="#00AA00">+10</font><br>
-<font color="#00AA00"> 抗性提升5</font><font color="#555555"> 10s</font><br>
-<font color="#00AA00"> 速度5</font><font color="#555555"> 30s</font><br>
-<font color="#00AA00"> 力量5</font><font color="#555555"> 30s</font>
-
-### [<font color="#bb86ff">混沌图腾</font>]
-<font color="#AAAAAA">触发后</font><br>
-<font color="#FFAA00"> ♥</font><font color="#00AA00">+24</font><font color="#555555"> 60s</font><br>
-<font color="#FF5555"> ♥</font><font color="#00AA00">+24</font><br>
-<font color="#AAAAAA">在以下效果中随机一个</font><br>
-<font color="#AAAAAA"> -对最近的一个敌方玩家造成25</font><font color="#FFFFFF">♥</font><font color="#AAAAAA">真实伤害</font><br>
-<font color="#AAAAAA"> -对周围7格所有敌对生物造成15</font><font color="#FFFFFF">♥</font><font color="#AAAAAA">真实伤害</font><br>
-<font color="#AAAAAA"> -再获得一个"混沌图腾"</font><br>
-<font color="#AAAAAA"> -</font><font color="#55FFFF">冻结 </font><font color="#AA0000">点燃</font><font color="#AAAAAA">6格内敌对生物7.5s</font><br>
-<font color="#AAAAAA"> -将6格内"敌对的非玩家生物"</font><font color="#FFAA00">传送至敌方阵营</font><br>
-<font color="#555555"> 冻结:无法移动和攻击,每1.25s受到5♥冰冻伤害</font><br>
-<font color="#555555"> 点燃:每0.5s受到0.625♥的火焰伤害</font>
-
-### [<font color="#bb86ff">火焰图腾</font>]
-<font color="#AAAAAA">触发后</font><br>
-<font color="#FFAA00"> ♥</font><font color="#00AA00">+20</font><font color="#555555"> 60s</font><br>
-<font color="#FF5555"> ♥</font><font color="#00AA00">+10</font><br>
-<font color="#00AA00"> 防火</font><font color="#555555"> 60s</font><br>
-<font color="#FF5555"> 点燃</font><font color="#AAAAAA">6格内敌对生物</font><font color="#FFAA00">10s</font><br>
-<font color="#AAAAAA"> 并使其</font><font color="#FFAA00">额外</font><font color="#AAAAAA">受到200%燃烧伤害</font><br>
-<font color="#555555"> 点燃:每0.5s受到0.625♥的火焰伤害</font>
-
-### [<font color="#bb86ff">狂欢僵尸</font>] <font color="#FFAA00">2K</font>
-<font color="#FFFFFF">墓园狂欢</font><br>
-<font color="#AAAAAA">召唤一只</font><font color="#FFAA00">狂欢僵尸</font><br>
-<font color="#AAAAAA">每使用一定次数 狂欢僵尸都会增强</font>
-
-### [<font color="#bb86ff">生命图腾</font>]
-<font color="#AAAAAA">触发后</font><br>
-<font color="#FFAA00"> ♥</font><font color="#00AA00">+30</font><font color="#555555"> 60s</font><br>
-<font color="#FF5555"> ♥</font><font color="#00AA00">+30</font><br>
-<font color="#AAAAAA"> 原地生成</font><font color="#00AA00">生命光柱</font><font color="#AAAAAA"> 其存在20s</font><br>
-<font color="#AAAAAA"> 生命光柱</font><font color="#FFAA00">5格范围内</font><font color="#AAAAAA">的友方生物每秒恢复</font><font color="#55FF55">0.5♥</font>
-
-### [<font color="#bb86ff">禁字决</font>] <font color="#FFAA00">5K</font>
-<font color="#AA0000">启封</font><br>
-<font color="#AAAAAA">首次使用时生命上限被修正至100♥ 每次使用后扣除你的10♥生命上限 依据使用次数获得以下效果</font><br>
-<font color="#AAAAAA">1.速度1</font><br>
-<font color="#AAAAAA">2.抗性提升1 免疫失明效果</font><br>
-<font color="#AAAAAA">3.力量1 急迫3 免疫挖掘疲劳效果</font><br>
-<font color="#AAAAAA">4.力量2 速度2 生命回复1 免疫缓慢效果</font><br>
-<font color="#AAAAAA">5.力量3 抗性提升2 免疫中毒与凋零效果</font><br>
-<font color="#AAAAAA">6.力量4 抗性提升3 速度4 生命回复2 30s获得一次额外生命 免疫飘浮效果</font><br>
-<font color="#AAAAAA">7.生命回复3 不会被死神之镰处决 无法被灵魂割舍斩杀</font><br>
-<font color="#AAAAAA">8.抗性提升4</font><br>
-<font color="#AAAAAA">9.无</font><br>
-<font color="#AA0000">10.[禁忌出世 禁字封闭]:所有人的禁字决抽取概率设为0% 无法再使用禁字决</font>
-
-### [<font color="#bb86ff">自爆图腾</font>]
-<font color="#AAAAAA">触发后</font><br>
-<font color="#FFAA00"> ♥</font><font color="#00AA00">+150</font><br>
-<font color="#00AA00"> 速度5</font><font color="#555555"> 5s</font><br>
-<font color="#FFAA00"> 5s后自爆</font><br>
-<font color="#AAAAAA"> 对周围5格内</font><font color="#FFAA00">所有生物</font><font color="#AAAAAA">造成33♥爆炸伤害</font>
-
-### [<font color="#bb86ff">贪欲</font>] <font color="#FFAA00">0K</font>
-<font color="#FFAA00">+2K并抽一张牌</font><br>
-<font color="#AAAAAA">每使用9张为队伍增加1层</font><font color="#FF5555">罪恶值</font><br>
-<font color="#AAAAAA">每层罪恶值将使队内</font><font color="#FF5555">玩家最大生命-2♥</font><br>
-<font color="#AAAAAA">当罪恶值达到3层时开启</font><font color="#AA00AA">潘多拉魔盒</font><br>
-<font color="#AAAAAA">它将在敌方使用卡牌时有10%概率</font><font color="#FFAA00">召唤怪物/使用诅咒牌/随机法术</font><br>
-<font color="#FFAA00">每层罪恶值为潘多拉魔盒增加3%使用概率</font>
 
