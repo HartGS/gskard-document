@@ -334,48 +334,35 @@ description: 神器百科
 
 **机制**
 
-友方回合开始时，随机讲述一个故事（《灾章》或《福泽》）：
+<b><font color="#FF5555">《灾章》</font></b><br><font color="#AAAAAA">—— </font><font color="#FF5555">旱灾</font><br><font color="#AAAAAA">本回合内 </font><font color="#FFAA00">友方生物额外附带2级</font><font color="#FF5555">[力量]</font><font color="#AAAAAA">与</font><font color="#FF5555">[火焰]</font><br><font color="#AAAAAA">所有受到的</font><font color="#FFAA00">燃烧伤害改为真实伤害</font><br><font color="#AAAAAA">—— </font><font color="#00AAAA">雾灾</font><br><font color="#AAAAAA">本回合内 敌方场地持续性降雨</font><br><font color="#AAAAAA">友方生物</font><font color="#FFAA00">生成时获得5s隐身 且其词条不可视</font><br><font color="#AAAAAA">—— </font><font color="#FFFFFF">风灾</font><br><font color="#AAAAAA">本回合内 敌方玩家</font><font color="#FFAA00">受到攻击时</font><font color="#00AAAA">[10%*(回合数/10)]</font><font color="#FFAA00">概率被击飞</font><br><font color="#AAAAAA">友方生物额外附带2级</font><font color="#55FFFF">[速度]</font><br><font color="#AAAAAA">—— 祸乱</font><br><font color="#AAAAAA">本回合内 友方玩家打出的</font><font color="#5555FF">[基础牌]</font><font color="#00AA00">[军团牌]</font><font color="#AAAAAA">返还费用</font><br><font color="#AAAAAA">—— 雷灾</font><br><font color="#AAAAAA">本回合内 友方生物生成时附带</font><font color="#AA0000">[亡语:闪电]</font><br><font color="#AAAAAA">敌方玩家受伤时有</font><font color="#00AAAA">[5%*(回合数/10)]</font><font color="#AAAAAA">概率受到</font><font color="#AA00AA">[闪电轰鸣]</font>
 
-**《灾章》**
+<b><font color="#55FF55">《福泽》</font></b><br><font color="#AAAAAA">—— </font><font color="#FFAA00">安邦</font><br><font color="#AAAAAA">所有友方玩家打出的下一张</font><font color="#FF5555">[图腾牌]</font><font color="#AAAAAA">返还费用（不随回合结束失效）</font><br><font color="#AAAAAA">所有友方图腾获得一次升级</font><br><font color="#AAAAAA">—— </font><font color="#FFFF55">丰收</font><br><font color="#AAAAAA">所有</font><font color="#55FF55">友方玩家抽3张牌</font><font color="#AAAAAA"> 若游戏回合过半 </font><font color="#FFAA00">额外抽1张</font><font color="#FFFFFF">[神迹牌]</font><br><font color="#AAAAAA">所有</font><font color="#55FF55">友方生物恢复50%生命（玩家改为20%）</font><br><font color="#AAAAAA">—— </font><font color="#AA00AA">美梦</font><br><font color="#FFFFFF">复活1名友方玩家</font><font color="#AAAAAA">（若无死亡玩家则重抽《福泽》）</font><br><font color="#AAAAAA">—— </font><font color="#00AAAA">梅雨</font><br><font color="#AAAAAA">本回合内 场地持续性降雨</font><br><font color="#AAAAAA">所有</font><font color="#55FF55">友方生物免疫负面效果 每秒恢复0.1♥</font><font color="#00AAAA">[20%概率]</font><br><font color="#AAAAAA">—— </font><font color="#FFAA00">暖阳</font><br><font color="#AAAAAA">所有敌方怪物持续受到燃烧 死后经验值改为所有友方玩家都获取</font>
 
-- 旱灾：友方生物额外附带 2 级[力量]与[燃烧]，所有受到的燃烧伤害改为真实伤害
-- 雾灾：敌方场地持续性降雨，友方生物生成时获得 5s 隐身且词条不可视
-- 风灾：敌方玩家受击时按 [10%×(回合数/10)] 概率被击飞，友方生物额外附带 2 级[速度]
-- 祸乱：友方玩家打出的[基础牌][军团牌]返还费用
-- 雷灾：友方生物生成时附带[亡语:闪电]，敌方玩家受伤时按 [5%×(回合数/10)] 概率受到[闪电轰鸣]
-
-**《福泽》**
-
-- 安邦：友方玩家下一张[图腾牌]返还费用，所有友方图腾获得一次升级
-- 丰收：友方玩家抽 3 张牌，回合过半额外抽 1 张[神迹牌]，友方生物恢复 50% 生命（玩家 20%）
-- 美梦：复活 1 名友方玩家（无死亡玩家则重抽《福泽》）
-- 梅雨：场地持续性降雨，友方生物免疫负面效果并每秒恢复 0.1♥（20% 概率）
-- 暖阳：敌方怪物持续受到燃烧，死后经验值改为所有友方玩家都获取
+<b><font color="#FFAA00">绝唱</font></b><br><font color="#AAAAAA">获得飞升护符强化后 灾章延长 1 回合  讲述福泽时获得 40 级经验</font>
 
 </details>
 
 <details>
 <summary>形态二：溯时（持续 30s，CD 90s）</summary>
+<b><font color="#55FFFF">溯时</font></b><font color="#AAAAAA"> 30s</font><br><font color="#AAAAAA">从</font><b><font color="#FF55FF">语史</font></b><font color="#AAAAAA">手持按 Shift 和右键开启  切换冷却 90s</font><br><font color="#AAAAAA">第 3 次</font><b><font color="#55FFFF">溯时</font></b><font color="#AAAAAA">完整结束时自动进入</font><b><font color="#FFAA00">真解</font></b>
 
-- 假时：手持时，回合时间每次流逝有 30% 概率回溯 0.05s
-- 响时：右键射出一道缓慢移动的波纹，可穿透方块与目标并使其[时停]1.5s（CD 2.5s）
-- 曲时：左键攻击被[时停]的生物可令其额外[时停]0.5s，并对其造成 [10+回合数/10+其5%最大生命] 的真实伤害（CD 1s）
+<b><font color="#FFFFFF">假时</font></b><br><font color="#AAAAAA">手持时 回合计时每次流逝有 30% 概率回溯 0.05s</font>
 
-**[时停]**
+<b><font color="#FFFFFF">响时</font></b><br><font color="#AAAAAA">右键射出穿透方块与目标的波纹  每刻前进 0.24 格  持续 30s</font><br><font color="#AAAAAA">每道波纹首次命中一个目标时令其时停 1.5s  冷却 2.5s</font><br><font color="#AAAAAA">红蓝阵营只命中敌方  无阵营时可命中其他玩家和生物</font>
 
-- 无法移动、无法攻击、无法跳跃（移速/攻速归零，跳跃与攻击伤害 -100%）
-- 持续期间显示「时停」bossbar（含剩余秒数），结束后自动清理
+<b><font color="#FFFFFF">曲时</font></b><br><font color="#AAAAAA">用主手左键直接攻击时停中的目标 延长其时停 0.5s</font><br><font color="#AAAAAA">造成 10 + 回合数 ÷ 10 + 目标最大生命的 5% 的真实伤害  冷却 1s</font>
+
+<font color="#AA00AA">时停期间无法移动 跳跃或攻击</font>
 
 </details>
 
 <details>
 <summary>形态三：真解（每 3 次溯时后自动切换，持续 10s）</summary>
+<b><font color="#FFAA00">真解</font></b><font color="#AAAAAA"> 10s</font><br><font color="#AAAAAA">第 3 次</font><b><font color="#55FFFF">溯时</font></b><font color="#AAAAAA">完整结束后进入  </font><b><font color="#FFAA00">真解</font></b><font color="#AAAAAA">结束后恢复</font><b><font color="#FF55FF">语史</font></b><br><font color="#AAAAAA">在背包中获得讲述形态  暂停回合计时  同场生物时停  </font><b><font color="#FFAA00">真解</font></b><font color="#AAAAAA">持有者照常行动</font>
 
-- 位于背包时，你获得[讲述形态]
-- 回合时间不再流逝，除你之外所有生物[时停]
-- 场上每个玩家/非玩家生物每 0.05s 为你提供 0.1/0.05 层[言语]
-- 当你拥有[言语]时，你获得抗性提升V，每次受到攻击后减少 5 层[言语]
-- 当你拥有[言语]时，每 5s 消耗 20 层[言语]为你提供 1% 攻击力加成、1% 移速加成、1% 生命值加成
+<b><font color="#AA00AA">言语</font></b><br><font color="#AAAAAA">真解期间每 0.05s 场上每位玩家提供 0.1 层  每个非玩家生物提供 0.05 层</font><br><font color="#AAAAAA">有言语时获得抗性提升 V  每次受击扣除 5 层</font><br><font color="#AAAAAA">真解结束后保留言语  切换形态后继续生效</font>
+
+<b><font color="#AA00AA">言语之力</font></b><br><font color="#AAAAAA">每 5s 检查一次  满 20 层时消耗 20 层</font><br><font color="#AAAAAA">每次兑换获得 1%攻击力、移速、生命值加成  可叠加并持续整局</font>
 
 </details>
 
