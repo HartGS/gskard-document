@@ -317,18 +317,20 @@ description: 神器百科
 
 **物品描述**
 
-> - 按住[shift+右键]切换至 溯时
-> - 放在背包内时生效
-> - 每回合开始时讲述一个故事
->
-> 无人知晓它的来历 仿佛开天辟地之初 它便与规则一同诞生
-> 它被称作"讲述者" 却从不发出声音 所有的"故事"都直接化为世界必须遵从的现实
-> 它曾见证王朝的兴衰 也曾默观英雄的湮灭
-> 它只是静静地记录 然后在某个寻常的时刻 将一段过往的"因" 酿成此刻的"果"
-> 持有者即为讲述者
-> 讲述者们或许能引动它的力量
-> 但切记：
-> 你只是在转述既定的篇章 而非执笔书写故事 早已存在于那里
+- <font color="#AAAAAA">按住</font><font color="#FFAA00">[shift+右键]</font><font color="#AAAAAA">切换至 </font><font color="#55FFFF">溯时</font>
+
+- <font color="#AAAAAA">放在背包内时生效</font>
+
+- <font color="#AAAAAA">每回合开始时讲述一个故事</font>
+
+<font color="#AAAAAA">无人知晓它的来历 仿佛开天辟地之初 它便与规则一同诞生</font><br>
+<font color="#AAAAAA">它被称作"讲述者" 却从不发出声音 所有的"故事"都直接化为世界必须遵从的现实</font><br>
+<font color="#AAAAAA">它曾见证王朝的兴衰 也曾默观英雄的湮灭</font><br>
+<font color="#AAAAAA">它只是静静地记录 然后在某个寻常的时刻 将一段过往的"因" 酿成此刻的"果"</font><br>
+<font color="#AAAAAA">持有者即为讲述者</font><br>
+<font color="#AAAAAA">讲述者们或许能引动它的力量</font><br>
+<font color="#AAAAAA">但切记：</font><br>
+<font color="#AAAAAA">你只是在转述既定的篇章 而非执笔书写故事 早已存在于那里</font>
 
 **机制**
 
