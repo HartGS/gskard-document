@@ -78,8 +78,8 @@ sidebar_position: 6
 <span style="color:#FFAA00">消耗70级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
 <span style="color:#AAAAAA">受到攻击时 对攻击者造成以下二个效果</span><br>
-<span style="color:#55FFFF">永寒</span><span style="color:#00AAAA">(2*附魔等级)</span><span style="color:#AAAAAA">层</span><br>
-<span style="color:#55FFFF">冰霜伤害</span><span style="color:#00AAAA">(1*附魔等级)</span><span style="color:#AAAAAA">点</span><br>
+<span style="color:#55FFFF">永寒</span><span style="color:#00AAAA">(2&#42;附魔等级)</span><span style="color:#AAAAAA">层</span><br>
+<span style="color:#55FFFF">冰霜伤害</span><span style="color:#00AAAA">(1&#42;附魔等级)</span><span style="color:#AAAAAA">点</span><br>
 <span style="color:#AAAAAA">等级生效上限: 5</span><br>
 <span style="color:#AAAAAA">适用于: 胸甲</span>
 
@@ -88,8 +88,8 @@ sidebar_position: 6
 <span style="color:#FFAA00">消耗80级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
 <span style="color:#AAAAAA">攻击时 对目标造成以下二个效果</span><br>
-<span style="color:#555555">挖掘疲劳</span><span style="color:#AAAAAA">与</span><span style="color:#555555">缓慢</span><span style="color:#00AAAA">(1*附魔等级)</span><span style="color:#AAAAAA">秒</span><br>
-<span style="color:#AAAAAA">有</span><span style="color:#00AAAA">15%/33%</span><span style="color:#AAAAAA">的概率</span><span style="color:#55FFFF">冻结</span><span style="color:#AAAAAA"><u>玩家/非玩家</u></span><span style="color:#00AAAA">(1+0.2*附魔等级)</span><span style="color:#AAAAAA">秒</span><br>
+<span style="color:#555555">挖掘疲劳</span><span style="color:#AAAAAA">与</span><span style="color:#555555">缓慢</span><span style="color:#00AAAA">(1&#42;附魔等级)</span><span style="color:#AAAAAA">秒</span><br>
+<span style="color:#AAAAAA">有</span><span style="color:#00AAAA">15%/33%</span><span style="color:#AAAAAA">的概率</span><span style="color:#55FFFF">冻结</span><span style="color:#AAAAAA"><u>玩家/非玩家</u></span><span style="color:#00AAAA">(1+0.2&#42;附魔等级)</span><span style="color:#AAAAAA">秒</span><br>
 <span style="color:#AAAAAA">等级生效上限: 10</span><br>
 <span style="color:#AAAAAA">适用于: 近战武器</span>
 
@@ -107,7 +107,7 @@ sidebar_position: 6
 <span style="color:#FFAA00">消耗75级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
 <span style="color:#AAAAAA">体积变为原来的</span><span style="color:#FFAA00">1.2倍</span><span style="color:#AAAAAA">[仅一次]</span><br>
-<span style="color:#AAAAAA">增加</span><span style="color:#00AAAA">(10*附魔等级)</span><span style="color:#AAAAAA">心</span><span style="color:#FFAA00">最大生命值</span><span style="color:#AAAAAA">和</span><span style="color:#00AAAA">(10%*附魔等级)</span><span style="color:#AAAAAA">的</span><span style="color:#FFAA00">击退抗性</span><br>
+<span style="color:#AAAAAA">增加</span><span style="color:#00AAAA">(10&#42;附魔等级)</span><span style="color:#AAAAAA">心</span><span style="color:#FFAA00">最大生命值</span><span style="color:#AAAAAA">和</span><span style="color:#00AAAA">(10%&#42;附魔等级)</span><span style="color:#AAAAAA">的</span><span style="color:#FFAA00">击退抗性</span><br>
 <span style="color:#AAAAAA">等级生效上限: 30</span><br>
 <span style="color:#AAAAAA">适用于: 胸甲</span>
 
@@ -126,8 +126,8 @@ sidebar_position: 6
 <span style="color:#FFAA00">消耗85级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
 <span style="color:#AAAAAA">攻击时 若在空中</span><br>
-<span style="color:#5555FF">+[4*魔咒等级] 攻击伤害</span><br>
-<span style="color:#AAAAAA">对攻击目标</span><span style="color:#00AAAA">(2.5*魔咒等级)</span><span style="color:#AAAAAA">格内的最近的同阵营的</span><span style="color:#00AAAA">(3*魔咒等级-1)</span><span style="color:#AAAAAA">个目标</span><br>
+<span style="color:#5555FF">+[4&#42;魔咒等级] 攻击伤害</span><br>
+<span style="color:#AAAAAA">对攻击目标</span><span style="color:#00AAAA">(2.5&#42;魔咒等级)</span><span style="color:#AAAAAA">格内的最近的同阵营的</span><span style="color:#00AAAA">(3&#42;魔咒等级-1)</span><span style="color:#AAAAAA">个目标</span><br>
 <span style="color:#FFAA00">造成等同于这次伤害35%的物理伤害</span><br>
 <span style="color:#AAAAAA">等级生效上限: 3</span><br>
 <span style="color:#AAAAAA">适用于: 近战武器</span>
@@ -158,7 +158,7 @@ sidebar_position: 6
 
 <span style="color:#FFAA00">消耗80级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
-<span style="color:#AAAAAA">使你的弩获得增强 </span><span style="color:#FFAA00">箭矢基础伤害</span><span style="color:#AAAAAA">增加</span><span style="color:#00AAAA">(2.5*附魔等级)</span><span style="color:#AAAAAA">点</span><br>
+<span style="color:#AAAAAA">使你的弩获得增强 </span><span style="color:#FFAA00">箭矢基础伤害</span><span style="color:#AAAAAA">增加</span><span style="color:#00AAAA">(2.5&#42;附魔等级)</span><span style="color:#AAAAAA">点</span><br>
 <span style="color:#AAAAAA">附魔等级为1级时 </span><span style="color:#FFAA00">箭矢不会受到重力影响</span><br>
 <span style="color:#AAAAAA">附魔等级为2级时 </span><span style="color:#FFAA00">箭矢可以暴击</span><br>
 <span style="color:#AAAAAA">附魔等级为3级时 </span><span style="color:#FFAA00">箭矢能够处决生命低于5♥的目标并使其破甲2.5s</span><br>
@@ -169,7 +169,7 @@ sidebar_position: 6
 
 <span style="color:#FFAA00">消耗65级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
-<span style="color:#AAAAAA"><u>受击时</u>有</span><span style="color:#00AAAA">(15%*附魔等级)</span><span style="color:#AAAAAA">的概率使</span><span style="color:#AAAAAA"><u>攻击者</u>受到</span><span style="color:#FF5555">雷击</span><span style="color:#AAAAAA">并</span><span style="color:#FF5555">眩晕</span><span style="color:#00AAAA">(0.5*附魔等级)</span><span style="color:#AAAAAA">秒 这个效果有5sCD</span><br>
+<span style="color:#AAAAAA"><u>受击时</u>有</span><span style="color:#00AAAA">(15%&#42;附魔等级)</span><span style="color:#AAAAAA">的概率使</span><span style="color:#AAAAAA"><u>攻击者</u>受到</span><span style="color:#FF5555">雷击</span><span style="color:#AAAAAA">并</span><span style="color:#FF5555">眩晕</span><span style="color:#00AAAA">(0.5&#42;附魔等级)</span><span style="color:#AAAAAA">秒 这个效果有5sCD</span><br>
 <span style="color:#AAAAAA">等级生效上限: 5</span><br>
 <span style="color:#AAAAAA">适用于: 头盔</span>
 
@@ -204,8 +204,8 @@ sidebar_position: 6
 <span style="color:#FFAA00">消耗120级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
 <span style="color:#AAAAAA">使你的弩获得增强 命中生物或方块</span><span style="color:#FFAA00">爆炸</span><br>
-<span style="color:#AAAAAA">爆炸范围为</span><span style="color:#00AAAA">(附魔等级*0.65+3)</span><br>
-<span style="color:#AAAAAA">爆炸伤害为</span><span style="color:#00AAAA">(附魔等级*1.2+6)</span><br>
+<span style="color:#AAAAAA">爆炸范围为</span><span style="color:#00AAAA">(附魔等级&#42;0.65+3)</span><br>
+<span style="color:#AAAAAA">爆炸伤害为</span><span style="color:#00AAAA">(附魔等级&#42;1.2+6)</span><br>
 <span style="color:#FFAA00">当魔咒等级为3时 还会使爆炸范围内的敌人燃烧5s</span><br>
 <span style="color:#AAAAAA">等级生效上限: 3</span><br>
 <span style="color:#AAAAAA">适用于: 弩</span>

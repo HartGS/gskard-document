@@ -74,7 +74,7 @@ sidebar_position: 1
 ### 透支未来
 
 <font color="#AAAAAA"><b>原版</b>：获得30Kmax 抽5张牌 +150级经验值<br>在本局游戏内你的Kmax不再在友方回合开始时增加</font>
-<font color="#FFAA00"><b>重生</b>：获得X点Kmax 抽7张牌 +5*总回合数级经验值<br>（X = 每回合Kmax增加数×7）<br>在本局游戏内你的Kmax不再在友方回合开始时增加</font>
+<font color="#FFAA00"><b>重生</b>：获得X点Kmax 抽7张牌 +5&#42;总回合数级经验值<br>（X = 每回合Kmax增加数×7）<br>在本局游戏内你的Kmax不再在友方回合开始时增加</font>
 
 ### 守护者
 
@@ -167,7 +167,7 @@ sidebar_position: 1
 
 ### 天人形态
 
-<font color="#AAAAAA">每个回合开始时<br></font><font color="#FFAA00">获得X级经验<br></font><font color="#00AAAA">[X=3*当前回合数且X≤100]</font>
+<font color="#AAAAAA">每个回合开始时<br></font><font color="#FFAA00">获得X级经验<br></font><font color="#00AAAA">[X=3&#42;当前回合数且X≤100]</font>
 
 
 ### 幽魂形态

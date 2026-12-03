@@ -149,7 +149,7 @@ title: 天赋
 
 ### 化以为刃
 
-<font color="#AAAAAA">你额外增加</font><font color="#FFAA00">X</font><font color="#AAAAAA">点</font><font color="#FFAA00">近战伤害</font><br><font color="#AAAAAA">使用</font><font color="#00AA00">[</font><font color="#00AA00">军团牌</font><font color="#00AA00">]</font><font color="#5555FF">[</font><font color="#5555FF">基础牌</font><font color="#5555FF">]</font><font color="#AAAAAA">时</font><br><font color="#AAAAAA">令此次召唤的生物增加</font><font color="#FFAA00">X</font><font color="#AAAAAA">点</font><font color="#FFAA00">近战伤害</font><br><font color="#00AAAA">[</font><font color="#00AAAA">X</font><font color="#00AAAA">=0.1*</font><font color="#00AAAA">kmax且X</font><font color="#00AAAA">≤20]</font>
+<font color="#AAAAAA">你额外增加</font><font color="#FFAA00">X</font><font color="#AAAAAA">点</font><font color="#FFAA00">近战伤害</font><br><font color="#AAAAAA">使用</font><font color="#00AA00">[</font><font color="#00AA00">军团牌</font><font color="#00AA00">]</font><font color="#5555FF">[</font><font color="#5555FF">基础牌</font><font color="#5555FF">]</font><font color="#AAAAAA">时</font><br><font color="#AAAAAA">令此次召唤的生物增加</font><font color="#FFAA00">X</font><font color="#AAAAAA">点</font><font color="#FFAA00">近战伤害</font><br><font color="#00AAAA">[</font><font color="#00AAAA">X</font><font color="#00AAAA">=0.1&#42;</font><font color="#00AAAA">kmax且X</font><font color="#00AAAA">≤20]</font>
 
 
 ### 图腾战士

@@ -927,7 +927,7 @@ description: 卡牌百科
 
 ### [图腾进击] 4k
 <font color="#FF55FF">法术牌</font><br>
-<font color="#AAAAAA">对所有敌方生物造成等同于友方</font><font color="#FFAA00">图腾数*2</font><font color="#AAAAAA">的</font><font color="#FF55FF">法术伤害</font>
+<font color="#AAAAAA">对所有敌方生物造成等同于友方</font><font color="#FFAA00">图腾数&#42;2</font><font color="#AAAAAA">的</font><font color="#FF55FF">法术伤害</font>
 
 ### [水流涌动] 4K
 <font color="#FF55FF">法术牌</font><br>
@@ -1121,7 +1121,7 @@ description: 卡牌百科
 ### [贪欲魔盒] 0k
 <font color="#FFFFFF">神迹牌</font><br>
 <font color="#AAAAAA">现在开始 你以任意方式获取的以下种类的牌转化为特殊的衍生卡</font><br>
-<font color="#555555">[诅咒牌]</font><font color="#FF55FF">[法术牌]</font><font color="#FFAA00">[装备牌]</font><font color="#AAAAAA">转为</font><font color="#FF55FF">[贪欲]*2</font><br>
+<font color="#555555">[诅咒牌]</font><font color="#FF55FF">[法术牌]</font><font color="#FFAA00">[装备牌]</font><font color="#AAAAAA">转为</font><font color="#FF55FF">[贪欲]&#42;2</font><br>
 <font color="#FFFFFF">每次使用贪欲魔盒会将当前罪恶值-4层并获得5张贪欲</font><br>
 <font color="#FF55FF">贪欲</font><br>
 <font color="#FFAA00">+2K并抽一张牌</font><br>
@@ -1160,10 +1160,10 @@ description: 卡牌百科
 <font color="#FFFFFF">神迹牌</font><br>
 <font color="#AAAAAA">现在开始 你以任意方式获取的以下种类的牌转化为特殊的衍生卡</font><br>
 <font color="#AAAAAA">根据种类不同转化的效率不同</font><br>
-<font color="#5555FF">基本牌*1</font><font color="#AAAAAA">=[狂欢僵尸]*1 </font><br>
-<font color="#00AA00">军团牌*1</font><font color="#AAAAAA">=[狂欢僵尸]*3 </font><br>
-<font color="#555555">诅咒牌*1</font><font color="#AAAAAA">=[狂欢僵尸]*2 </font><br>
-<font color="#00AAAA">陷阱牌*1</font><font color="#AAAAAA">=[狂欢僵尸]*2 </font><br>
+<font color="#5555FF">基本牌&#42;1</font><font color="#AAAAAA">=[狂欢僵尸]&#42;1 </font><br>
+<font color="#00AA00">军团牌&#42;1</font><font color="#AAAAAA">=[狂欢僵尸]&#42;3 </font><br>
+<font color="#555555">诅咒牌&#42;1</font><font color="#AAAAAA">=[狂欢僵尸]&#42;2 </font><br>
+<font color="#00AAAA">陷阱牌&#42;1</font><font color="#AAAAAA">=[狂欢僵尸]&#42;2 </font><br>
 <font color="#AAAAAA">同时 +5Kmax 每一个友方回合多抽2张牌</font>
 
 <details>
