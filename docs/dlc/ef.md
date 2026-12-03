@@ -68,31 +68,26 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [凋零骷髅] 2K
 
-<span style="color:#5555FF">[凋零骷髅]</span> <span style="color:#55FFFF">2K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只凋零骷髅<br>
 
 ### [恶魂] 3K
 
-<span style="color:#5555FF">[恶魂]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只体积缩小的恶魂<br>
 
 ### [僵尸] 1K
 
-<span style="color:#5555FF">[僵尸]</span> <span style="color:#55FFFF">1K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只僵尸<br>
 
 ### [寂静山羊] 2K
 
-<span style="color:#5555FF">[寂静山羊]</span> <span style="color:#55FFFF">2K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只无声的不停冲撞的尖叫山羊 它出场时携带两秒隐身<br>
 
 ### [寄生虫] 1Kmax
 
-<span style="color:#5555FF">[寄生虫]</span> <span style="color:#55FFFF">1Kmax</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 在敌方随机玩家处召唤一只血量为20❤的蠹虫<br>
 该蠹虫在攻击玩家后<br>
@@ -106,37 +101,31 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [剧毒蜘蛛] 2K
 
-<span style="color:#5555FF">[剧毒蜘蛛]</span> <span style="color:#55FFFF">2K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只剧毒蜘蛛<br>
 
 ### [苦力怕] 2K
 
-<span style="color:#5555FF">[苦力怕]</span> <span style="color:#55FFFF">2K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只苦力怕<br>
 
 ### [骷髅] 1K
 
-<span style="color:#5555FF">[骷髅]</span> <span style="color:#55FFFF">1K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只骷髅<br>
 
 ### [烈焰人] 3K
 
-<span style="color:#5555FF">[烈焰人]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只烈焰人<br>
 
 ### [流浪者] 2K
 
-<span style="color:#5555FF">[流浪者]</span> <span style="color:#55FFFF">2K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只流浪者<br>
 
 ### [马蜂] 3K
 
-<span style="color:#5555FF">[马蜂]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只马蜂<br>
 被他攻击的玩家下回合开始时-2K<br>
@@ -144,111 +133,93 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [蛮兵] 5K
 
-<span style="color:#5555FF">[蛮兵]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只蛮兵<br>
 
 ### [蜜蜂] 1K
 
-<span style="color:#5555FF">[蜜蜂]</span> <span style="color:#55FFFF">1K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只蜜蜂<br>
 
 ### [末影螨] 1K
 
-<span style="color:#5555FF">[末影螨]</span> <span style="color:#55FFFF">1K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只末影螨<br>
 
 ### [末影人] 2K
 
-<span style="color:#5555FF">[末影人]</span> <span style="color:#55FFFF">2K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只末影人<br>
 
 ### [墨鱼怪] 2K
 
-<span style="color:#5555FF">[墨鱼怪]</span> <span style="color:#55FFFF">2K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只头带墨鱼的僵尸<br>
 墨鱼若接触到地面 则使周围生物失明<br>
 
 ### [恼鬼] 1K
 
-<span style="color:#5555FF">[恼鬼]</span> <span style="color:#55FFFF">1K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只恼鬼<br>
 
 ### [溺尸] 2K
 
-<span style="color:#5555FF">[溺尸]</span> <span style="color:#55FFFF">2K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只携带三叉戟的溺尸<br>
 
 ### [女巫] 4K
 
-<span style="color:#5555FF">[女巫]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只女巫<br>
 
 ### [杀手兔] 1K
 
-<span style="color:#5555FF">[杀手兔]</span> <span style="color:#55FFFF">1K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤1只体积增加的杀手兔<br>
 
 ### [卫道士] 3K
 
-<span style="color:#5555FF">[卫道士]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只卫道士<br>
 
 ### [无人机] 3K
 
-<span style="color:#5555FF">[无人机]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只会飞的潜影贝<br>
 无人机每隔5s发射乘坐潜影弹的末影螨<br>
 
 ### [小幻翼] 3K
 
-<span style="color:#5555FF">[小幻翼]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只体积缩小的幻翼<br>
 
 ### [旋风人] 3K
 
-<span style="color:#5555FF">[旋风人]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只旋风人<br>
 
 ### [疣猪兽] 3K
 
-<span style="color:#5555FF">[疣猪兽]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只疣猪兽<br>
 
 ### [远古守卫者] 8K
 
-<span style="color:#5555FF">[远古守卫者]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只远古守卫者<br>
 
 ### [沼骸] 2K
 
-<span style="color:#5555FF">[沼骸]</span> <span style="color:#55FFFF">2K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只沼骸<br>
 
 ### [蜘蛛] 1K
 
-<span style="color:#5555FF">[蜘蛛]</span> <span style="color:#55FFFF">1K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只蜘蛛<br>
 
 ### [猪灵] 3K
 
-<span style="color:#5555FF">[猪灵]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">基本牌</span><br>
 召唤一只穿着金套的猪灵<br>
 
@@ -256,7 +227,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [爆炸军团] 6K
 
-<span style="color:#5555FF">[爆炸军团]</span> <span style="color:#55FFFF">6K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤4只苦力怕<br>
 若背包有基本牌苦力怕 自动使用1张并使<br>
@@ -264,7 +234,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [乘虚而入] 4Kmax
 
-<span style="color:#5555FF">[乘虚而入]</span> <span style="color:#55FFFF">4Kmax</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 在敌方全体玩家处召唤1只寄生虫<br>
 同时融毁背包内的全部寄生虫牌<br>
@@ -281,14 +250,12 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [虫灾] 4K
 
-<span style="color:#5555FF">[虫灾]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 于每个友方单位召唤2只末影螨<br>
 每次至多生成40只<br>
 
 ### [地狱之火] 6K
 
-<span style="color:#5555FF">[地狱之火]</span> <span style="color:#55FFFF">6K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤4只烈焰人<br>
 然后若场上下界怪物大于等于7只<br>
@@ -296,7 +263,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [二人成军] 7K
 
-<span style="color:#5555FF">[二人成军]</span> <span style="color:#55FFFF">7K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤2只大型史莱姆<br>
 若场上不存在友方怪物<br>
@@ -304,7 +270,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [蜂拥而至] 4K
 
-<span style="color:#5555FF">[蜂拥而至]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 在中间召唤4只蜜蜂<br>
 若场上存在友方蜜蜂<br>
@@ -312,14 +277,12 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [幻影陀螺] 12K
 
-<span style="color:#5555FF">[幻影陀螺]</span> <span style="color:#55FFFF">12K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤4只来自猛男空岛的末影螨<br>
 末影螨自身数值被小幅加强 攻击其会使你旋转1s<br>
 
 ### [劫掠小队] 7K
 
-<span style="color:#5555FF">[劫掠小队]</span> <span style="color:#55FFFF">7K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤2只劫掠者和1只卫道士<br>
 若存在敌方图腾村民<br>
@@ -327,7 +290,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [飓风过境] 8K
 
-<span style="color:#5555FF">[飓风过境]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤2只旋风人<br>
 每拥有12Kmax额外召唤1只旋风人<br>
@@ -335,7 +297,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [猛毒爪牙] 7K
 
-<span style="color:#5555FF">[猛毒爪牙]</span> <span style="color:#55FFFF">7K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤4只剧毒蜘蛛<br>
 若Kmax 大于等于20<br>
@@ -343,14 +304,12 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [末日来临] 8K
 
-<span style="color:#5555FF">[末日来临]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤2只闪电苦力怕<br>
 爆炸后会生成1只加速爆炸的苦力怕<br>
 
 ### [三人成众] 9K
 
-<span style="color:#5555FF">[三人成众]</span> <span style="color:#55FFFF">9K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤3只大岩浆怪<br>
 最小岩浆怪在30s后会变为大岩浆怪<br>
@@ -358,14 +317,12 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [沙地噩梦] 9K
 
-<span style="color:#5555FF">[沙地噩梦]</span> <span style="color:#55FFFF">9K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤2只骆驼尸壳<br>
 并分别生成1只焦骸和1只拿着铁矛的尸壳作为它们的乘客<br>
 
 ### [杀手小队] 4K
 
-<span style="color:#5555FF">[杀手小队]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤4只杀手兔<br>
 若其受[无形]影响<br>
@@ -373,7 +330,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [深海恐惧] 10K
 
-<span style="color:#5555FF">[深海恐惧]</span> <span style="color:#55FFFF">10K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤3只守卫者<br>
 若回合数大于等于15<br>
@@ -381,13 +337,11 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [G36K部队] 12K
 
-<span style="color:#5555FF">[G36K部队]</span> <span style="color:#55FFFF">12K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤4只携带G36K的劫掠者<br>
 
 ### [尸帝] 15K
 
-<span style="color:#5555FF">[尸帝]</span> <span style="color:#55FFFF">15K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤1只全套保护5附魔合金套与锋利5合金剑<br>
 存活时持续给周围5格内僵尸抗性提升2<br>
@@ -396,7 +350,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [嗜血狼群] 15K
 
-<span style="color:#5555FF">[嗜血狼群]</span> <span style="color:#55FFFF">15K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤5只攻击回血附带凋零的狼<br>
 若使用后K等于0<br>
@@ -404,7 +357,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [死灵巫师] 7K
 
-<span style="color:#5555FF">[死灵巫师]</span> <span style="color:#55FFFF">7K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤1只特殊的女巫<br>
 死灵巫师不会掷出药水<br>
@@ -415,7 +367,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [亡灵大军] 10K
 
-<span style="color:#5555FF">[亡灵大军]</span> <span style="color:#55FFFF">10K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤2只骷髅和2只凋零骷髅<br>
 若背包有基本牌[恶魂]自动消耗1张并额外消耗4K<br>
@@ -423,7 +374,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [我即浪潮] 8K
 
-<span style="color:#5555FF">[我即浪潮]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤2只骑着守卫者的三叉戟溺尸<br>
 若生成时敌方受[漫水]影响 额外消耗5K<br>
@@ -431,7 +381,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [巫法联会] 9K
 
-<span style="color:#5555FF">[巫法联会]</span> <span style="color:#55FFFF">9K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤3只女巫<br>
 若存在友方[死灵巫师]<br>
@@ -439,14 +388,12 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [无人机群] 12K
 
-<span style="color:#5555FF">[无人机群]</span> <span style="color:#55FFFF">12K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤4只无人机<br>
 无人机每隔5s发射乘坐潜影弹的末影螨<br>
 
 ### [舞王僵尸] 8K
 
-<span style="color:#5555FF">[舞王僵尸]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤1只特殊玩家头的僵尸<br>
 该僵尸在生成一段时间会远离最近的玩家<br>
@@ -455,7 +402,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [下界入侵] 5K
 
-<span style="color:#5555FF">[下界入侵]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤1只金套猪灵<br>
 然后你每拥有3Kmax 额外召唤1只金剑猪灵<br>
@@ -463,7 +409,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [小鬼当家] 12K
 
-<span style="color:#5555FF">[小鬼当家]</span> <span style="color:#55FFFF">12K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤3只携带附魔击退与火焰附加的小僵尸<br>
 若存在友方图腾鸡<br>
@@ -471,7 +416,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [小猪快跑] 7K
 
-<span style="color:#5555FF">[小猪快跑]</span> <span style="color:#55FFFF">7K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤3只疣猪兽<br>
 若存在友方猪灵<br>
@@ -479,7 +423,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [行尸走肉] 5K
 
-<span style="color:#5555FF">[行尸走肉]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤4只僵尸<br>
 若场上存在基本牌召唤的僵尸<br>
@@ -487,7 +430,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [灾厄双星] 14K
 
-<span style="color:#5555FF">[灾厄双星]</span> <span style="color:#55FFFF">14K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤1只幻术师和1只唤魔者<br>
 若友方灾厄村民大于等于9<br>
@@ -496,7 +438,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [自爆军团] 10K
 
-<span style="color:#5555FF">[自爆军团]</span> <span style="color:#55FFFF">10K</span><br>
 <span style="color:#5555FF">军团牌</span><br>
 召唤4只来自猛男空岛的二阶岩浆史莱姆<br>
 岩浆史莱姆攻击会产生高威力爆炸<br>
@@ -505,7 +446,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [背水一战] 5K
 
-<span style="color:#5555FF">[背水一战]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 抽2张牌<br>
 此外队伍中每有1个玩家死亡 你就获得10点数 抽2张牌<br>
@@ -513,7 +453,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [冰封雕塑] 13K
 
-<span style="color:#5555FF">[冰封雕塑]</span> <span style="color:#55FFFF">13K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 生成一只具有特殊效果的11❤僵尸<br>
 该僵尸拥有缓慢III<br>
@@ -523,7 +462,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [超人之力] 5K
 
-<span style="color:#5555FF">[超人之力]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 获得衍生牌 超人体验卡<br>
 超人体验卡效果为:<br>
@@ -535,25 +473,21 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [超脱洗礼] 1K
 
-<span style="color:#5555FF">[超脱洗礼]</span> <span style="color:#55FFFF">1K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 为队伍玩家回复8❤<br>
 
 ### [重铸] 2K
 
-<span style="color:#5555FF">[重铸]</span> <span style="color:#55FFFF">2K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 熔铸所有的装备牌 每熔铸一张则抽1张装备牌<br>
 
 ### [春暖花开] 8K
 
-<span style="color:#5555FF">[春暖花开]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 抽4张牌<br>
 
 ### [《春日影》] 12K
 
-<span style="color:#5555FF">[《春日影》]</span> <span style="color:#55FFFF">12K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 放下一个音符盒并播放《春日影》<br>
 春日影期间中心附近的实体无法移动并使其强制朝向音符盒 持续5秒<br>
@@ -561,14 +495,12 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [地狱] 9K
 
-<span style="color:#5555FF">[地狱]</span> <span style="color:#55FFFF">9K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 在地方场地周围放置一圈岩浆 怪物获得火焰抗性效果<br>
 持续到回合结束 不可叠加<br>
 
 ### [赌命] 0K
 
-<span style="color:#5555FF">[赌命]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 使用后与敌方1位随机玩家进行 赌命<br>
 赌命成功则对对方造成7.5❤破甲伤害<br>
@@ -576,7 +508,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [毒素侵袭] 6K
 
-<span style="color:#5555FF">[毒素侵袭]</span> <span style="color:#55FFFF">6K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 在敌方所有玩家上方丢出时长为15s的喷溅型中毒II药水<br>
 *最高可造成12.5❤伤害<br>
@@ -592,13 +523,11 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [反转] 12K
 
-<span style="color:#5555FF">[反转]</span> <span style="color:#55FFFF">12K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 将双方所有图腾交换<br>
 
 ### [飞沙走石] 3K
 
-<span style="color:#5555FF">[飞沙走石]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 在敌方全体玩家下方<br>
 生成5个同时爆裂的风弹<br>
@@ -607,13 +536,11 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [过河拆桥] 3K
 
-<span style="color:#5555FF">[过河拆桥]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 随机弃掉敌方1名玩家1张牌<br>
 
 ### [黑山羊之拥] 0K
 
-<span style="color:#5555FF">[黑山羊之拥]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 使用后你进行一次随机点数(1~10) 根据点数不同获得不同效果<br>
 1~3 -2Kmax 获得治疗8❤ 抽1张牌<br>
@@ -625,7 +552,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [欢庆佳节] 6K
 
-<span style="color:#5555FF">[欢庆佳节]</span> <span style="color:#55FFFF">6K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 在敌方全体玩家上方<br>
 生成初速度向下的烟花火箭<br>
@@ -636,26 +562,22 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [劫掠] 4K
 
-<span style="color:#5555FF">[劫掠]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 掠夺敌方一只图腾<br>
 
 ### [揭示] 0K
 
-<span style="color:#5555FF">[揭示]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 揭示敌方所有陷阱<br>
 
 ### [紧急调遣] 4K
 
-<span style="color:#5555FF">[紧急调遣]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 获得3Kmax<br>
 若剩余点数大于等于5 则抽1张法术牌<br>
 
 ### [禁字启封] 3K
 
-<span style="color:#5555FF">[禁字启封]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 使用后每次抽取法术牌时 有一定概率将其替换为[禁字决]<br>
 每次使用增加10%抽取到[禁字决]的概率<br>
@@ -663,13 +585,11 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [狼群战术] 8K
 
-<span style="color:#5555FF">[狼群战术]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 敌方两名玩家下回合开始时无法抽牌<br>
 
 ### [冷效吸血] 6K
 
-<span style="color:#5555FF">[冷效吸血]</span> <span style="color:#55FFFF">6K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 冻结敌方全体玩家1.2s<br>
 并对除你以外的全部存活玩家扣除1.5❤<br>
@@ -679,7 +599,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [凌冬将至] 8K
 
-<span style="color:#5555FF">[凌冬将至]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 使敌方场地进入[暴雪]状态持续一回合<br>
 若敌方场地中有[漫水]造成的效果<br>
@@ -700,7 +619,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [漫水] 2K
 
-<span style="color:#5555FF">[漫水]</span> <span style="color:#55FFFF">2K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 在敌方场地上覆盖一层两格高的水<br>
 覆盖的水将替换地面以上两格内的所有空气<br>
@@ -708,76 +626,64 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [内核引爆] 5K
 
-<span style="color:#5555FF">[内核引爆]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 随机引爆一个敌方队伍玩家<br>
 
 ### [起死回生] 6K
 
-<span style="color:#5555FF">[起死回生]</span> <span style="color:#55FFFF">6K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 治疗自己16❤ 并获得持续60s的额外生命10❤<br>
 
 ### [闪电轰鸣] 4K
 
-<span style="color:#5555FF">[闪电轰鸣]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 召唤闪电劈向敌方所有玩家 造成1s眩晕<br>
 
 ### [生产令] 6K
 
-<span style="color:#5555FF">[生产令]</span> <span style="color:#55FFFF">6K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 获得2Kmax 下回合多抽2张牌<br>
 
 ### [神圣之光] 1K
 
-<span style="color:#5555FF">[神圣之光]</span> <span style="color:#55FFFF">1K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 为自身回复16❤<br>
 
 ### [石化皮肤] 6K
 
-<span style="color:#5555FF">[石化皮肤]</span> <span style="color:#55FFFF">6K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 友方队伍玩家获得90s额外生命20❤<br>
 
 ### [视角干扰] 5K
 
-<span style="color:#5555FF">[视角干扰]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 旋转敌方所有玩家2.5s<br>
 
 ### [水流涌动] 4K
 
-<span style="color:#5555FF">[水流涌动]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 抽1张牌 队伍所有玩家回复8❤<br>
 若剩余点数大于等于4 则额外回复8❤<br>
 
 ### [顺手牵羊] 4K
 
-<span style="color:#5555FF">[顺手牵羊]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 抽1张牌 敌方1名玩家弃掉1张牌<br>
 
 ### [四季如春] 7K
 
-<span style="color:#5555FF">[四季如春]</span> <span style="color:#55FFFF">7K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 抽2张牌 队伍其他玩家获得4K<br>
 若增加的费用总数小于等于8K 则你额外获得4K<br>
 
 ### [死刑宣告] 6K
 
-<span style="color:#5555FF">[死刑宣告]</span> <span style="color:#55FFFF">6K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 在敌方所有玩家头顶召唤一个铁砧<br>
 可造成10❤破甲伤害<br>
 
 ### [酸辣无骨鸡爪] 4K
 
-<span style="color:#5555FF">[酸辣无骨鸡爪]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 美味的酸辣无骨鸡爪 就是太辣了<br>
 获得一个酸辣无骨鸡爪<br>
@@ -785,19 +691,16 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [图腾进击] 4K
 
-<span style="color:#5555FF">[图腾进击]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 对所有敌方生物造成等同于友方图腾数❤的法术伤害<br>
 
 ### [五谷丰登] 0K
 
-<span style="color:#5555FF">[五谷丰登]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 所有玩家抽1张牌<br>
 
 ### [无孔不入] 5K
 
-<span style="color:#5555FF">[无孔不入]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 使我方召唤的全体怪物获得状态[被寄生]<br>
 [被寄生]<br>
@@ -817,94 +720,79 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### [无用] 2K
 
-<span style="color:#5555FF">[无用]</span> <span style="color:#55FFFF">2K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 获得三张没有用的牌<br>
 可以用来触发陷阱<br>
 
 ### [鲜血转化] 0K
 
-<span style="color:#5555FF">[鲜血转化]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 扣除24❤ 抽4张法术牌<br>
 
 ### [卸磨杀驴] 5K
 
-<span style="color:#5555FF">[卸磨杀驴]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 立刻击杀你方的全部怪物与图腾<br>
 每击杀一只生物 就恢复你方全体玩家0.5❤生命<br>
 
 ### [心灵焚烧] 8K
 
-<span style="color:#5555FF">[心灵焚烧]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 使敌方队伍所有生物凋零共计8❤<br>
 
 ### [洗牌] 0K
 
-<span style="color:#5555FF">[洗牌]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 依照从左到右 从物品栏到背包的顺序洗2张牌<br>
 
 ### [盈余之力] 0K
 
-<span style="color:#5555FF">[盈余之力]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 使你的费用减半然后剩余费用转化为等额生命恢复至友方所有玩家<br>
 PVP回合禁用<br>
 
 ### [隐匿仓库] 6K
 
-<span style="color:#5555FF">[隐匿仓库]</span> <span style="color:#55FFFF">6K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 下回合开始时额外增加12K<br>
 
 ### [以智取胜] 5K
 
-<span style="color:#5555FF">[以智取胜]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 抽1张军团牌和1张装备牌<br>
 
 ### [有偿借贷] 2Kmax
 
-<span style="color:#5555FF">[有偿借贷]</span> <span style="color:#55FFFF">2Kmax</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 获得12K<br>
 
 ### [预言灾祸] 0K
 
-<span style="color:#5555FF">[预言灾祸]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 在60s内 获得抗性提升4<br>
 
 ### [宰鸡敬猴] 3K
 
-<span style="color:#5555FF">[宰鸡敬猴]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 随机杀死1个敌方队伍图腾<br>
 
 ### [战时生产] 3K
 
-<span style="color:#5555FF">[战时生产]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 获得2Kmax<br>
 
 ### [整修] 6K
 
-<span style="color:#5555FF">[整修]</span> <span style="color:#55FFFF">6K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 获得2张装备牌<br>
 
 ### [骤然引爆] 8K
 
-<span style="color:#5555FF">[骤然引爆]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 召唤一只威力与血量加强 引爆速度大幅度加快的苦力怕<br>
 
 ### [诅咒护甲] 5K
 
-<span style="color:#5555FF">[诅咒护甲]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">法术牌</span><br>
 将敌方一名玩家的胸甲卸下并替换为诅咒护甲<br>
 持续至回合结束<br>
@@ -919,7 +807,6 @@ PVP回合禁用<br>
 
 ### [爆破新星] 12K
 
-<span style="color:#5555FF">[爆破新星]</span> <span style="color:#55FFFF">12K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得6个可右键使用的烈焰弹<br>
 使用后: <br>
@@ -930,7 +817,6 @@ PVP回合禁用<br>
 
 ### [便携活塞] 7K
 
-<span style="color:#5555FF">[便携活塞]</span> <span style="color:#55FFFF">7K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一个便携活塞<br>
 佩戴时：<br>
@@ -940,13 +826,11 @@ PVP回合禁用<br>
 
 ### [不死图腾] 10K
 
-<span style="color:#5555FF">[不死图腾]</span> <span style="color:#55FFFF">10K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 随机获得一个不死图腾<br>
 
 ### [定息存折] 5K
 
-<span style="color:#5555FF">[定息存折]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 使用后扣除5❤生命<br>
 并获得可随时使用的衍生牌[定息存折]<br>
@@ -958,14 +842,12 @@ PVP回合禁用<br>
 
 ### [盾牌] 8K
 
-<span style="color:#5555FF">[盾牌]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一个盾牌<br>
 每次格挡后禁用0.8s<br>
 
 ### [海龟鳞甲] 7K
 
-<span style="color:#5555FF">[海龟鳞甲]</span> <span style="color:#55FFFF">7K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一个海龟鳞甲<br>
 佩戴时：<br>
@@ -976,7 +858,6 @@ PVP回合禁用<br>
 
 ### [混乱乐章] 0K
 
-<span style="color:#5555FF">[混乱乐章]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一个混乱乐章<br>
 佩戴时：<br>
@@ -1000,14 +881,12 @@ PVP回合禁用<br>
 
 ### [尖端盾牌] 8K
 
-<span style="color:#5555FF">[尖端盾牌]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一个尖端盾牌<br>
 使用时能够格挡25°的伤害 每次格挡后禁用0.2s<br>
 
 ### [紧急避险] 4K
 
-<span style="color:#5555FF">[紧急避险]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得可随时使用的衍生牌[紧急避险]<br>
 使用后: <br>
@@ -1016,26 +895,22 @@ PVP回合禁用<br>
 
 ### [荆棘盾牌] 12K
 
-<span style="color:#5555FF">[荆棘盾牌]</span> <span style="color:#55FFFF">12K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一个荆棘盾牌<br>
 使用时能够格挡伤害并对前方范围1.75格范围敌人造成2❤伤害 每次格挡后禁用3s<br>
 
 ### [金剑] 5K
 
-<span style="color:#5555FF">[金剑]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一把金剑<br>
 
 ### [金升级] 4K
 
-<span style="color:#5555FF">[金升级]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一套金护甲<br>
 
 ### [灵魂收割器] 10K
 
-<span style="color:#5555FF">[灵魂收割器]</span> <span style="color:#55FFFF">10K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一个灵魂收割器<br>
 佩戴时：<br>
@@ -1045,7 +920,6 @@ PVP回合禁用<br>
 
 ### [琉璃源质] 10K
 
-<span style="color:#5555FF">[琉璃源质]</span> <span style="color:#55FFFF">10K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一个琉璃源质<br>
 佩戴时：<br>
@@ -1058,7 +932,6 @@ PVP回合禁用<br>
 
 ### [龙息] 5K
 
-<span style="color:#5555FF">[龙息]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一瓶可随时使用的龙息<br>
 使用后: <br>
@@ -1070,7 +943,6 @@ PVP回合禁用<br>
 
 ### [末影单兵装备胶囊] 14K
 
-<span style="color:#5555FF">[末影单兵装备胶囊]</span> <span style="color:#55FFFF">14K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 使用后获得一颗胶囊<br>
 食用胶囊后自动装备全套末影单兵护甲<br>
@@ -1088,7 +960,6 @@ PVP回合禁用<br>
 
 ### [末影卷轴] 6K
 
-<span style="color:#5555FF">[末影卷轴]</span> <span style="color:#55FFFF">6K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一个末影卷轴<br>
 佩戴时：<br>
@@ -1104,13 +975,11 @@ PVP回合禁用<br>
 
 ### [弩] 8K
 
-<span style="color:#5555FF">[弩]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一把弩<br>
 
 ### [破碎剑刃] 8K
 
-<span style="color:#5555FF">[破碎剑刃]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一个破碎剑刃<br>
 佩戴时：<br>
@@ -1121,7 +990,6 @@ PVP回合禁用<br>
 
 ### [庆典礼炮] 10K
 
-<span style="color:#5555FF">[庆典礼炮]</span> <span style="color:#55FFFF">10K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一把耐久仅可发射8次<br>
 且不会自动装填的弩<br>
@@ -1134,66 +1002,56 @@ PVP回合禁用<br>
 
 ### [全息盾牌] 12K
 
-<span style="color:#5555FF">[全息盾牌]</span> <span style="color:#55FFFF">12K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一个全息盾牌<br>
 使用时能够格挡任何角度的伤害 每次格挡后禁用1.25s<br>
 
 ### [铁斧] 5K
 
-<span style="color:#5555FF">[铁斧]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一把铁斧<br>
 斧可以横扫<br>
 
 ### [铁剑] 7K
 
-<span style="color:#5555FF">[铁剑]</span> <span style="color:#55FFFF">7K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一把铁剑<br>
 
 ### [铁矛] 7K
 
-<span style="color:#5555FF">[铁矛]</span> <span style="color:#55FFFF">7K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一把铁矛<br>
 自带突进1<br>
 
 ### [铁升级] 7K
 
-<span style="color:#5555FF">[铁升级]</span> <span style="color:#55FFFF">7K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一套铁护甲<br>
 
 ### [维护] 5K
 
-<span style="color:#5555FF">[维护]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 增加100级经验<br>
 
 ### [下界合金斧] 14K
 
-<span style="color:#5555FF">[下界合金斧]</span> <span style="color:#55FFFF">14K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一把下界合金斧<br>
 斧可以横扫<br>
 
 ### [下界合金剑] 14K
 
-<span style="color:#5555FF">[下界合金剑]</span> <span style="color:#55FFFF">14K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一把下界合金剑<br>
 
 ### [下界合金矛] 14K
 
-<span style="color:#5555FF">[下界合金矛]</span> <span style="color:#55FFFF">14K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一把下界合金矛<br>
 自带突进3<br>
 
 ### [下界合金升级] 8K
 
-<span style="color:#5555FF">[下界合金升级]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一件下界合金护甲<br>
 同一队任意玩家抽取每次必定获得不同的护甲<br>
@@ -1204,7 +1062,6 @@ PVP回合禁用<br>
 
 ### [鞋钉] 7K
 
-<span style="color:#5555FF">[鞋钉]</span> <span style="color:#55FFFF">7K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一个鞋钉<br>
 佩戴时：<br>
@@ -1215,7 +1072,6 @@ PVP回合禁用<br>
 
 ### [血灵珠] 11K
 
-<span style="color:#5555FF">[血灵珠]</span> <span style="color:#55FFFF">11K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一个血灵珠<br>
 佩戴时：<br>
@@ -1231,7 +1087,6 @@ PVP回合禁用<br>
 
 ### [迅捷之羽] 13K
 
-<span style="color:#5555FF">[迅捷之羽]</span> <span style="color:#55FFFF">13K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一个迅捷之羽<br>
 佩戴时：<br>
@@ -1244,33 +1099,28 @@ PVP回合禁用<br>
 
 ### [重锤] 8K
 
-<span style="color:#5555FF">[重锤]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一把重锤<br>
 
 ### [钻石斧] 9K
 
-<span style="color:#5555FF">[钻石斧]</span> <span style="color:#55FFFF">9K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一把钻石斧<br>
 斧可以横扫<br>
 
 ### [钻石剑] 10K
 
-<span style="color:#5555FF">[钻石剑]</span> <span style="color:#55FFFF">10K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一把钻石剑<br>
 
 ### [钻石矛] 10K
 
-<span style="color:#5555FF">[钻石矛]</span> <span style="color:#55FFFF">10K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一把钻石矛<br>
 自带突进2<br>
 
 ### [钻石升级] 13K
 
-<span style="color:#5555FF">[钻石升级]</span> <span style="color:#55FFFF">13K</span><br>
 <span style="color:#5555FF">装备牌</span><br>
 获得一套钻石护甲<br>
 
@@ -1278,7 +1128,6 @@ PVP回合禁用<br>
 
 ### [豹猫] 9K
 
-<span style="color:#5555FF">[豹猫]</span> <span style="color:#55FFFF">9K</span><br>
 <span style="color:#5555FF">图腾牌</span><br>
 在队伍图腾区生成豹猫<br>
 图腾存活效果：<br>
@@ -1287,7 +1136,6 @@ PVP回合禁用<br>
 
 ### [村民] 10K
 
-<span style="color:#5555FF">[村民]</span> <span style="color:#55FFFF">10K</span><br>
 <span style="color:#5555FF">图腾牌</span><br>
 在队伍图腾区生成村民<br>
 存活效果：<br>
@@ -1297,7 +1145,6 @@ PVP回合禁用<br>
 
 ### [海龟] 10K
 
-<span style="color:#5555FF">[海龟]</span> <span style="color:#55FFFF">10K</span><br>
 <span style="color:#5555FF">图腾牌</span><br>
 在队伍图腾区生成海龟<br>
 图腾存活效果：<br>
@@ -1305,7 +1152,6 @@ PVP回合禁用<br>
 
 ### [鸡] 15K
 
-<span style="color:#5555FF">[鸡]</span> <span style="color:#55FFFF">15K</span><br>
 <span style="color:#5555FF">图腾牌</span><br>
 在队伍图腾区生成鸡<br>
 图腾存活效果：<br>
@@ -1313,7 +1159,6 @@ PVP回合禁用<br>
 
 ### [流浪商人] 14K
 
-<span style="color:#5555FF">[流浪商人]</span> <span style="color:#55FFFF">14K</span><br>
 <span style="color:#5555FF">图腾牌</span><br>
 在队伍图腾区生成流浪商人<br>
 图腾存活效果：<br>
@@ -1321,7 +1166,6 @@ PVP回合禁用<br>
 
 ### [蘑菇牛] 18K
 
-<span style="color:#5555FF">[蘑菇牛]</span> <span style="color:#55FFFF">18K</span><br>
 <span style="color:#5555FF">图腾牌</span><br>
 在队伍图腾区生成蘑菇牛<br>
 图腾存活效果：<br>
@@ -1329,7 +1173,6 @@ PVP回合禁用<br>
 
 ### [牛] 8K
 
-<span style="color:#5555FF">[牛]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">图腾牌</span><br>
 在队伍图腾区生成牛<br>
 图腾存活效果：<br>
@@ -1337,7 +1180,6 @@ PVP回合禁用<br>
 
 ### [培养尸] 18K
 
-<span style="color:#5555FF">[培养尸]</span> <span style="color:#55FFFF">18K</span><br>
 <span style="color:#5555FF">图腾牌</span><br>
 在队伍图腾区生成培养尸<br>
 图腾存活效果：<br>
@@ -1348,7 +1190,6 @@ PVP回合禁用<br>
 
 ### [铁傀儡] 16K
 
-<span style="color:#5555FF">[铁傀儡]</span> <span style="color:#55FFFF">16K</span><br>
 <span style="color:#5555FF">图腾牌</span><br>
 在队伍区域中间生成铁傀儡<br>
 图腾存活效果：<br>
@@ -1357,7 +1198,6 @@ PVP回合禁用<br>
 
 ### [兔] 6K
 
-<span style="color:#5555FF">[兔]</span> <span style="color:#55FFFF">6K</span><br>
 <span style="color:#5555FF">图腾牌</span><br>
 在队伍图腾区生成兔<br>
 图腾存活效果：<br>
@@ -1365,7 +1205,6 @@ PVP回合禁用<br>
 
 ### [羊] 12K
 
-<span style="color:#5555FF">[羊]</span> <span style="color:#55FFFF">12K</span><br>
 <span style="color:#5555FF">图腾牌</span><br>
 在队伍图腾区生成羊<br>
 图腾存活效果：<br>
@@ -1374,7 +1213,6 @@ PVP回合禁用<br>
 
 ### [侦测贝] 15K
 
-<span style="color:#5555FF">[侦测贝]</span> <span style="color:#55FFFF">15K</span><br>
 <span style="color:#5555FF">图腾牌</span><br>
 在队伍图腾区生成潜影贝<br>
 图腾存活效果：<br>
@@ -1382,7 +1220,6 @@ PVP回合禁用<br>
 
 ### [猪] 8K
 
-<span style="color:#5555FF">[猪]</span> <span style="color:#55FFFF">8K</span><br>
 <span style="color:#5555FF">图腾牌</span><br>
 在队伍图腾区生成猪<br>
 图腾存活效果：<br>
@@ -1392,7 +1229,6 @@ PVP回合禁用<br>
 
 ### [变废为宝] 20K
 
-<span style="color:#5555FF">[变废为宝]</span> <span style="color:#55FFFF">20K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 使用后获得配件[变废为宝]<br>
 佩戴效果:<br>
@@ -1415,14 +1251,12 @@ PVP回合禁用<br>
 
 ### [飞雷神•反] 15K
 
-<span style="color:#5555FF">[飞雷神•反]</span> <span style="color:#55FFFF">15K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 将敌方一位玩家传到我方阵营10秒后返回<br>
 PVP回合禁用<br>
 
 ### [飞雷神] 0K
 
-<span style="color:#5555FF">[飞雷神]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 使用后你传送到敌方区域 10s后折回<br>
 PVP回合禁用<br>
@@ -1448,31 +1282,26 @@ PVP回合禁用<br>
 
 ### [复制] 0K
 
-<span style="color:#5555FF">[复制]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 复制物品栏第一格物品<br>
 
 ### [好高骛远] 0K
 
-<span style="color:#5555FF">[好高骛远]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 将身上所有牌洗掉抽洗掉牌数+2的牌<br>
 
 ### [火力全开] 0K
 
-<span style="color:#5555FF">[火力全开]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 获得30K<br>
 
 ### [禁法结界] 5K
 
-<span style="color:#5555FF">[禁法结界]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 敌方下回合费用减半<br>
 
 ### [绝处逢生] 8Kmax
 
-<span style="color:#5555FF">[绝处逢生]</span> <span style="color:#55FFFF">8Kmax</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 获得一次瞬间治疗 恢复自身所有生命值<br>
 *瞬间治疗免疫重伤*<br>
@@ -1480,7 +1309,6 @@ PVP回合禁用<br>
 
 ### [来日偿还] 5Kmax
 
-<span style="color:#5555FF">[来日偿还]</span> <span style="color:#55FFFF">5Kmax</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 将你上回合至现在受到的所有伤害<br>
 分配至敌方所有玩家<br>
@@ -1488,13 +1316,11 @@ PVP回合禁用<br>
 
 ### [灵魂割舍] 5K
 
-<span style="color:#5555FF">[灵魂割舍]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 斩杀敌方生命低于25❤的所有玩家<br>
 
 ### [凌驾] 10K
 
-<span style="color:#5555FF">[凌驾]</span> <span style="color:#55FFFF">10K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 使用后获得一张随时使用的卡牌[君临天下]<br>
 对周围7格敌人造成20❤真实伤害<br>
@@ -1502,7 +1328,6 @@ PVP回合禁用<br>
 
 ### [轮盘死局] 0Kmax
 
-<span style="color:#5555FF">[轮盘死局]</span> <span style="color:#55FFFF">0Kmax</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 使用本牌后 两队首先各掷一个1~100间的随机数<br>
 并对两队所掷出的数值进行比较<br>
@@ -1520,7 +1345,6 @@ PVP回合禁用<br>
 
 ### [魔王残躯] 45K
 
-<span style="color:#5555FF">[魔王残躯]</span> <span style="color:#55FFFF">45K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 下文中 我们将用a代表敌方玩家数量<br>
 用b代表敌方全体玩家拥有的神器总数<br>
@@ -1565,7 +1389,6 @@ PVP回合禁用<br>
 
 ### [墓园狂欢] 0K
 
-<span style="color:#5555FF">[墓园狂欢]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 现在开始 你以任意方式获取的以下种类的牌转化为特殊的衍生卡<br>
 根据种类不同转化的效率不同<br>
@@ -1585,7 +1408,6 @@ PVP回合禁用<br>
 
 ### [全副武装] 40Kmax
 
-<span style="color:#5555FF">[全副武装]</span> <span style="color:#55FFFF">40Kmax</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 使用后获得全套下界合金护甲<br>
 套装效果：<br>
@@ -1596,7 +1418,6 @@ PVP回合禁用<br>
 
 ### [燃己为光] 0Kmax
 
-<span style="color:#5555FF">[燃己为光]</span> <span style="color:#55FFFF">0Kmax</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 使用后 立刻击杀使用者<br>
 使用者在本局游戏内将不可再以任何方式复活<br>
@@ -1620,13 +1441,11 @@ PVP回合禁用<br>
 
 ### [胜利号角] 4K
 
-<span style="color:#5555FF">[胜利号角]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 3s内 召唤及已经生成的怪物获得力量4与速度4<br>
 
 ### [神之一手] 10K
 
-<span style="color:#5555FF">[神之一手]</span> <span style="color:#55FFFF">10K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 偷走敌方所有玩家1张牌<br>
 当敌方存活玩家人数为1人/2人/3人时<br>
@@ -1634,26 +1453,22 @@ PVP回合禁用<br>
 
 ### [时空崩塌] 4K
 
-<span style="color:#5555FF">[时空崩塌]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 清除双方所有非玩家实体<br>
 
 ### [贪欲魔盒] 0K
 
-<span style="color:#5555FF">[贪欲魔盒]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 现在开始 你以任意方式获取的以下种类的牌转化为特殊的衍生卡<br>
 [诅咒牌][法术牌][装备牌]转为[贪欲]*2<br>
 
 ### [王之宝库] 12K
 
-<span style="color:#5555FF">[王之宝库]</span> <span style="color:#55FFFF">12K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 从王之宝库中抽取一把传奇宝具<br>
 
 ### [稳态平衡] 8Kmax
 
-<span style="color:#5555FF">[稳态平衡]</span> <span style="color:#55FFFF">8Kmax</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 使用后融毁你背包内的全部牌<br>
 每融毁一张则按照其类型 为你增加如下时长的抗性提升V效果:<br>
@@ -1671,14 +1486,12 @@ PVP回合禁用<br>
 
 ### [虚空回响] 2K
 
-<span style="color:#5555FF">[虚空回响]</span> <span style="color:#55FFFF">2K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 本回合内 你每使用1张基本牌 抽1张牌 获得超频<br>
 超频:每使用1张牌获得1K,使用[法术牌][装备牌]会额外获得1Kmax.<br>
 
 ### [幽谙降临] 20K
 
-<span style="color:#5555FF">[幽谙降临]</span> <span style="color:#55FFFF">20K</span><br>
 <span style="color:#5555FF">神迹牌</span><br>
 召唤1只监守者<br>
 监守者基础血量=[15❤*敌方玩家存活人数]<br>
@@ -1794,32 +1607,27 @@ PVP回合禁用<br>
 
 ### [沉默] 5K
 
-<span style="color:#5555FF">[沉默]</span> <span style="color:#55FFFF">5K</span><br>
 <span style="color:#5555FF">诅咒牌</span><br>
 持续清除敌方所有玩家身边的掉落物 持续至下回合结束<br>
 PVP回合禁用<br>
 
 ### [颠倒] 1K
 
-<span style="color:#5555FF">[颠倒]</span> <span style="color:#55FFFF">1K</span><br>
 <span style="color:#5555FF">诅咒牌</span><br>
 给敌方玩家施加飘浮效果<br>
 
 ### [断腿] 3K
 
-<span style="color:#5555FF">[断腿]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">诅咒牌</span><br>
 给敌方玩家施加缓慢2以及不能跳跃 持续15s<br>
 
 ### [还魂] 3Kmax
 
-<span style="color:#5555FF">[还魂]</span> <span style="color:#55FFFF">3Kmax</span><br>
 <span style="color:#5555FF">诅咒牌</span><br>
 随机解除敌方场地全部冻结怪物中三分之一怪物的冻结状态<br>
 
 ### [混乱] 1K
 
-<span style="color:#5555FF">[混乱]</span> <span style="color:#55FFFF">1K</span><br>
 <span style="color:#5555FF">诅咒牌</span><br>
 打开敌方队伍友伤 持续至回合结束<br>
 若敌方仅存一名玩家 则旋转敌方玩家1.25s<br>
@@ -1827,19 +1635,16 @@ PVP回合禁用<br>
 
 ### [截断] 2K
 
-<span style="color:#5555FF">[截断]</span> <span style="color:#55FFFF">2K</span><br>
 <span style="color:#5555FF">诅咒牌</span><br>
 给敌方玩家施加挖掘疲劳 持续20s<br>
 
 ### [枯竭] 4K
 
-<span style="color:#5555FF">[枯竭]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">诅咒牌</span><br>
 对手使用牌后多消耗1点 持续至下回合结束<br>
 
 ### [迷茫] 2K
 
-<span style="color:#5555FF">[迷茫]</span> <span style="color:#55FFFF">2K</span><br>
 <span style="color:#5555FF">诅咒牌</span><br>
 给敌方全体玩家施加速度100 持续3s<br>
 *速度低了是增益*<br>
@@ -1847,7 +1652,6 @@ PVP回合禁用<br>
 
 ### [屏蔽] 0K
 
-<span style="color:#5555FF">[屏蔽]</span> <span style="color:#55FFFF">0K</span><br>
 <span style="color:#5555FF">诅咒牌</span><br>
 使用后 敌方全体玩家获得持续一回合的如下效果:<br>
  任何玩家的用牌信息都会被显示为\"使用了?????\"<br>
@@ -1856,31 +1660,26 @@ PVP回合禁用<br>
 
 ### [失忆] 3K
 
-<span style="color:#5555FF">[失忆]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">诅咒牌</span><br>
 打乱敌方全体玩家快捷栏中与副手的物品顺序<br>
 
 ### [无力] 4K
 
-<span style="color:#5555FF">[无力]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">诅咒牌</span><br>
 给敌方玩家施加虚弱1(等效于-3攻击伤害) 持续20s<br>
 
 ### [无形] 4K
 
-<span style="color:#5555FF">[无形]</span> <span style="color:#55FFFF">4K</span><br>
 <span style="color:#5555FF">诅咒牌</span><br>
 给敌方场地怪物隐身 持续5s<br>
 
 ### [障眼] 3K
 
-<span style="color:#5555FF">[障眼]</span> <span style="color:#55FFFF">3K</span><br>
 <span style="color:#5555FF">诅咒牌</span><br>
 给敌方玩家施加失明 持续20s<br>
 
 ### [重伤] 7K
 
-<span style="color:#5555FF">[重伤]</span> <span style="color:#55FFFF">7K</span><br>
 <span style="color:#5555FF">诅咒牌</span><br>
 对敌方所有玩家造成3❤真实伤害<br>
 施加禁疗 持续至下回合结束<br>
@@ -1964,7 +1763,6 @@ F键使用 一次性物品<br>
 
 ### [尸帝] 15K
 
-<span style="color:#5555FF">[尸帝]</span> <span style="color:#55FFFF">15K</span><br>
 <span style="color:#5555FF">衍生牌</span><br>
 召唤1只全套保护5附魔合金套与锋利5合金剑<br>
 存活时持续给周围5格内僵尸抗性提升2<br>
