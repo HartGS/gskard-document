@@ -47,6 +47,36 @@ ef 魔改版的卡牌体系与当前版本不同，共 9 类、约 150 张。部
 
 幽谙降临、30K、恢复自身、斩杀、清场、从王之宝库中抽取一把
 
+### 衍生牌（附于原卡）
+
+**墓园狂欢 → 狂欢僵尸**
+
+<font color="#AAAAAA">每使用一定次数，狂欢僵尸都会增强</font>
+
+**禁字决**
+
+<font color="#AAAAAA">首次使用时生命上限被修正至 100♥，每次使用后扣除 10♥ 生命上限，依据使用次数获得以下效果：</font><br>
+<font color="#AAAAAA">1. 速度 I</font><br>
+<font color="#AAAAAA">2. 抗性提升 I，免疫失明</font><br>
+<font color="#AAAAAA">3. 力量 I、急迫 III，免疫挖掘疲劳</font><br>
+<font color="#AAAAAA">4. 力量 II、速度 II、生命恢复 I，免疫缓慢</font><br>
+<font color="#AAAAAA">5. 力量 III、抗性提升 II，免疫中毒与凋零</font><br>
+<font color="#AAAAAA">6. 力量 IV、抗性提升 III、速度 IV、生命恢复 II，30s 获得一次额外生命，免疫飘浮</font><br>
+<font color="#AAAAAA">7. 生命恢复 III，不会被死神之镰处决，无法被灵魂割舍斩杀</font><br>
+<font color="#AAAAAA">8. 抗性提升 IV</font><br>
+<font color="#AAAAAA">9. 无</font><br>
+<font color="#AAAAAA">10. [禁忌出世 禁字封闭]：所有人的禁字决抽取概率设为 0%，无法再使用禁字决</font>
+
+**龙息**
+
+<font color="#AAAAAA">F 键使用，一次性物品</font><br>
+<font color="#AAAAAA">净化队伍玩家的负面效果</font><br>
+<font color="#AAAAAA">周围敌对怪物获得飘浮</font>
+
+**火球骰子**
+
+<font color="#AAAAAA">待补充</font>
+
 ### 陷阱牌
 
 陷阱卡（多种）
