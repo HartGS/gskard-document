@@ -73,521 +73,521 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 凋零骷髅
 
-<span style="color:#AAAAAA">召唤凋零骷髅</span>
+<span style="color:#AAAAAA">召唤 凋零骷髅</span>
 
 #### 恶魂
 
-<span style="color:#AAAAAA">召唤恶魂</span>
+<span style="color:#AAAAAA">体积缩小的恶魂</span>
 
 #### 僵尸
 
-<span style="color:#AAAAAA">召唤僵尸</span>
+<span style="color:#AAAAAA">召唤 僵尸</span>
 
 #### 激风
 
-<span style="color:#AAAAAA">召唤激风</span>
+<span style="color:#AAAAAA">召唤 激风</span>
 
 #### 寂静山羊
 
-<span style="color:#AAAAAA">召唤寂静山羊</span>
+<span style="color:#AAAAAA">无声的不停冲撞的尖叫山羊 它出场时携带两秒隐身</span>
 
 #### 剧毒蜘蛛
 
-<span style="color:#AAAAAA">召唤剧毒蜘蛛</span>
+<span style="color:#AAAAAA">召唤 剧毒蜘蛛</span>
 
 #### 苦力怕
 
-<span style="color:#AAAAAA">召唤苦力怕</span>
+<span style="color:#AAAAAA">召唤 苦力怕</span>
 
 #### 骷髅
 
-<span style="color:#AAAAAA">召唤骷髅</span>
+<span style="color:#AAAAAA">召唤 骷髅</span>
 
 #### 烈焰人
 
-<span style="color:#AAAAAA">召唤烈焰人</span>
+<span style="color:#AAAAAA">召唤 烈焰人</span>
 
 #### 流浪者
 
-<span style="color:#AAAAAA">召唤流浪者</span>
+<span style="color:#AAAAAA">召唤 流浪者</span>
 
 #### 蛮兵
 
-<span style="color:#AAAAAA">召唤蛮兵</span>
+<span style="color:#AAAAAA">召唤 蛮兵</span>
 
 #### 蜜蜂
 
-<span style="color:#AAAAAA">召唤蜜蜂</span>
+<span style="color:#AAAAAA">召唤 蜜蜂</span>
 
 #### 末影螨
 
-<span style="color:#AAAAAA">召唤末影螨</span>
+<span style="color:#AAAAAA">召唤 末影螨</span>
 
 #### 末影人
 
-<span style="color:#AAAAAA">召唤末影人</span>
+<span style="color:#AAAAAA">召唤 末影人</span>
 
 #### 恼鬼
 
-<span style="color:#AAAAAA">召唤恼鬼</span>
+<span style="color:#AAAAAA">召唤 恼鬼</span>
 
 #### 溺尸
 
-<span style="color:#AAAAAA">召唤溺尸</span>
+<span style="color:#AAAAAA">携带三叉戟的溺尸</span>
 
 #### 女巫
 
-<span style="color:#AAAAAA">召唤女巫</span>
+<span style="color:#AAAAAA">召唤 女巫</span>
 
 #### 杀手兔
 
-<span style="color:#AAAAAA">召唤杀手兔</span>
+<span style="color:#AAAAAA">召唤 杀手兔</span>
 
 #### 卫道士
 
-<span style="color:#AAAAAA">召唤卫道士</span>
+<span style="color:#AAAAAA">召唤 卫道士</span>
 
 #### 无人机
 
-<span style="color:#AAAAAA">召唤无人机</span>
+<span style="color:#AAAAAA">会飞的潜影贝</span>
 
 #### 无用•基
 
-<span style="color:#AAAAAA">召唤无用•基</span>
+<span style="color:#AAAAAA">召唤 无用•基</span>
 
 #### 小幻翼
 
-<span style="color:#AAAAAA">召唤小幻翼</span>
+<span style="color:#AAAAAA">体积缩小的幻翼</span>
 
 #### 旋风人
 
-<span style="color:#AAAAAA">召唤旋风人</span>
+<span style="color:#AAAAAA">召唤 旋风人</span>
 
 #### 疣猪兽
 
-<span style="color:#AAAAAA">召唤疣猪兽</span>
+<span style="color:#AAAAAA">召唤 疣猪兽</span>
 
 #### 远古守卫者
 
-<span style="color:#AAAAAA">召唤远古守卫者</span>
+<span style="color:#AAAAAA">召唤 远古守卫者</span>
 
 #### 沼骸
 
-<span style="color:#AAAAAA">召唤沼骸</span>
+<span style="color:#AAAAAA">召唤 沼骸</span>
 
 #### 蜘蛛
 
-<span style="color:#AAAAAA">召唤蜘蛛</span>
+<span style="color:#AAAAAA">召唤 蜘蛛</span>
 
 #### 猪灵
 
-<span style="color:#AAAAAA">召唤猪灵</span>
+<span style="color:#AAAAAA">穿着金套的猪灵</span>
 
 ### 军团牌（22 张）
 
 #### 爆炸军团
 
-<span style="color:#AAAAAA">召唤爆炸军团</span>
+<span style="color:#AAAAAA">召唤4只</span>
 
 #### 虫灾
 
-<span style="color:#AAAAAA">召唤虫灾</span>
+<span style="color:#AAAAAA">召唤8只<br>末影瞒</span>
 
 #### 地狱之火
 
-<span style="color:#AAAAAA">召唤地狱之火</span>
+<span style="color:#AAAAAA">召唤 地狱之火</span>
 
 #### 二人成军
 
-<span style="color:#AAAAAA">召唤二人成军</span>
+<span style="color:#AAAAAA">召唤2只<br>大型史莱姆</span>
 
 #### 蜂拥而至
 
-<span style="color:#AAAAAA">召唤蜂拥而至</span>
+<span style="color:#AAAAAA">召唤5只</span>
 
 #### 劫掠小队
 
-<span style="color:#AAAAAA">召唤劫掠小队</span>
+<span style="color:#AAAAAA">召唤3只<br>劫掠者<br>和1只</span>
 
 #### 飓风过境
 
-<span style="color:#AAAAAA">召唤飓风过境</span>
+<span style="color:#AAAAAA">召唤 飓风过境</span>
 
 #### 猛毒爪牙
 
-<span style="color:#AAAAAA">召唤猛毒爪牙</span>
+<span style="color:#AAAAAA">召唤 猛毒爪牙</span>
 
 #### 末日来临
 
-<span style="color:#AAAAAA">召唤末日来临</span>
+<span style="color:#AAAAAA">召唤 末日来临</span>
 
 #### 杀手小队
 
-<span style="color:#AAAAAA">召唤杀手小队</span>
+<span style="color:#AAAAAA">召唤 杀手小队</span>
 
 #### 深海恐惧
 
-<span style="color:#AAAAAA">召唤深海恐惧</span>
+<span style="color:#AAAAAA">守卫者</span>
 
 #### 射手部队
 
-<span style="color:#AAAAAA">召唤射手部队</span>
+<span style="color:#AAAAAA">和2只<br>以及2只</span>
 
 #### 嗜血狼群
 
-<span style="color:#AAAAAA">召唤嗜血狼群</span>
+<span style="color:#AAAAAA">召唤6只<br>狼<br>拥有击退抗性与更多的血量<br>且攻击附带<br>凋零与吸血</span>
 
 #### 亡灵大军
 
-<span style="color:#AAAAAA">召唤亡灵大军</span>
+<span style="color:#AAAAAA">召唤 亡灵大军</span>
 
 #### 我即浪潮
 
-<span style="color:#AAAAAA">召唤我即浪潮</span>
+<span style="color:#AAAAAA">骑着守卫者的三叉戟溺尸</span>
 
 #### 巫法联会
 
-<span style="color:#AAAAAA">召唤巫法联会</span>
+<span style="color:#AAAAAA">召唤 巫法联会</span>
 
 #### 无人机群
 
-<span style="color:#AAAAAA">召唤无人机群</span>
+<span style="color:#AAAAAA">无人机</span>
 
 #### 小鬼当家
 
-<span style="color:#AAAAAA">召唤小鬼当家</span>
+<span style="color:#AAAAAA">攻击分别造成凋零 中毒 失明 缓慢的小僵尸</span>
 
 #### 小猪快跑
 
-<span style="color:#AAAAAA">召唤小猪快跑</span>
+<span style="color:#AAAAAA">召唤 小猪快跑</span>
 
 #### 行尸走肉
 
-<span style="color:#AAAAAA">召唤行尸走肉</span>
+<span style="color:#AAAAAA">小僵尸</span>
 
 #### 焰火骑士团
 
-<span style="color:#AAAAAA">召唤焰火骑士团</span>
+<span style="color:#AAAAAA">召唤 焰火骑士团</span>
 
 #### 灾厄双星
 
-<span style="color:#AAAAAA">召唤灾厄双星</span>
+<span style="color:#AAAAAA">幻术师<br>唤魔者</span>
 
 ### 法术牌（33 张）
 
 #### 背水一战
 
-<span style="color:#AAAAAA">召唤背水一战</span>
+<span style="color:#AAAAAA">抽2张牌<br>此外队伍中每有一个玩家死亡 你就获得10点数 抽2张牌<br>(最多一次获得30K 8张牌)</span>
 
 #### 超脱洗礼
 
-<span style="color:#AAAAAA">召唤超脱洗礼</span>
+<span style="color:#AAAAAA">为队伍玩家回复<br>8♥</span>
 
 #### 重铸
 
-<span style="color:#AAAAAA">装备牌回收数:</span>
+<span style="color:#AAAAAA">将你所有的装备牌回收 每回收1张装备牌则<br>抽1张牌</span>
 
 #### 春暖花开
 
-<span style="color:#AAAAAA">召唤春暖花开</span>
+<span style="color:#AAAAAA">抽<br>4张牌</span>
 
 #### 赌命
 
-<span style="color:#AAAAAA">双方队伍进行一次随机点数(1~100)<br>更小值的队伍随机一个玩家将受到内核引爆!<br>红队<br>蓝队<br>显然<br>随机到的点数更大<br>那么蓝队玩家吃<br>[内核引爆]<br>吧!<br>那么红队玩家吃<br>两队随机到的点数相同 无事发生...</span>
+<span style="color:#AAAAAA">召唤 赌命</span>
 
 #### 黑山羊之拥
 
-<span style="color:#AAAAAA">进行了一次随机点数(1~10)<br>点数为<br>他获得了 -2Kmax 治疗8♥ 抽1张牌<br>他获得了 -4Kmax 治疗16♥ 抽3张牌<br>他获得了 -6Kmax 治疗16♥ 抽5张牌<br>他获得了 -6Kmax 治疗32♥ 抽2张牌与1张神迹牌</span>
+<span style="color:#AAAAAA">使用后你进行一次随机点数(1~10) 根据点数不同获得不同效果<br>1~3<br>-2Kmax<br>获得治疗8♥ 抽1张牌<br>4~6<br>-4Kmax<br>获得治疗16♥ 抽3张牌<br>7~8<br>-6Kmax<br>获得治疗16♥ 抽5张牌<br>9~10<br>获得治疗32♥ 抽2张牌 抽1张神迹牌<br>(来自投稿)<br>嘿~嘿~我看到祂了</span>
 
 #### 紧急调遣
 
-<span style="color:#AAAAAA">召唤紧急调遣</span>
+<span style="color:#AAAAAA">获得</span>
 
 #### 禁字启封
 
-<span style="color:#AAAAAA">当前<br>抽取概率为<br>0<br>%</span>
+<span style="color:#AAAAAA">使用后每次抽取<br>时 有一定概率将其替换为<br>[禁字决]<br>每次使用增加10%抽取到<br>的概率<br>(最多增加至60%)</span>
 
 #### 狼群战术
 
-<span style="color:#AAAAAA">召唤狼群战术</span>
+<span style="color:#AAAAAA">敌方两名玩家下回合开始时<br>无法抽牌</span>
 
 #### 漫水
 
-<span style="color:#AAAAAA">召唤漫水</span>
+<span style="color:#AAAAAA">使敌方场地一格高区域空气替换为水 持续至回合结束 不可叠加</span>
 
 #### 起死回生
 
-<span style="color:#AAAAAA">召唤起死回生</span>
+<span style="color:#AAAAAA">治疗自己<br>16♥<br>并获得持续60s的额外生命<br>10♥</span>
 
 #### 生产令
 
-<span style="color:#AAAAAA">召唤生产令</span>
+<span style="color:#AAAAAA">下回合多抽<br>2张牌</span>
 
 #### 神圣之光
 
-<span style="color:#AAAAAA">召唤神圣之光</span>
+<span style="color:#AAAAAA">为自身回复</span>
 
 #### 石化皮肤
 
-<span style="color:#AAAAAA">召唤石化皮肤</span>
+<span style="color:#AAAAAA">友方队伍玩家获得90s<br>额外生命20♥</span>
 
 #### 水流涌动
 
-<span style="color:#AAAAAA">召唤水流涌动</span>
+<span style="color:#AAAAAA">1张牌<br>队伍所有玩家回复</span>
 
 #### 四季如春
 
-<span style="color:#AAAAAA">召唤四季如春</span>
+<span style="color:#AAAAAA">队伍其他玩家获得</span>
 
 #### 死刑宣告
 
-<span style="color:#AAAAAA">召唤死刑宣告</span>
+<span style="color:#AAAAAA">在敌方所有玩家头顶召唤一个<br>铁砧</span>
 
 #### 五谷丰登
 
-<span style="color:#AAAAAA">召唤五谷丰登</span>
+<span style="color:#AAAAAA">所有玩家抽</span>
 
 #### 无用
 
-<span style="color:#AAAAAA">无用•法<br>没有作用<br>无用•神<br>无用•基</span>
+<span style="color:#AAAAAA">获得三张没有用的牌<br>可以用来触发陷阱</span>
 
 #### 无用•法
 
-<span style="color:#AAAAAA">召唤无用•法</span>
+<span style="color:#AAAAAA">召唤 无用•法</span>
 
 #### 鲜血转化
 
-<span style="color:#AAAAAA">召唤鲜血转化</span>
+<span style="color:#AAAAAA">召唤 鲜血转化</span>
 
 #### 心灵焚烧
 
-<span style="color:#AAAAAA">召唤心灵焚烧</span>
+<span style="color:#AAAAAA">使敌方队伍所有生物凋零共计</span>
 
 #### 洗牌
 
-<span style="color:#AAAAAA">召唤洗牌</span>
+<span style="color:#AAAAAA">依照从左到右 从物品栏到背包的顺序<br>洗2张牌</span>
 
 #### 盈余之力
 
-<span style="color:#AAAAAA">召唤盈余之力</span>
+<span style="color:#AAAAAA">消耗你所有的K<br>每消耗2K就给队伍所有玩家治疗1♥</span>
 
 #### 隐匿仓库
 
-<span style="color:#AAAAAA">召唤隐匿仓库</span>
+<span style="color:#AAAAAA">下回合开始时多</span>
 
 #### 以智取胜
 
-<span style="color:#AAAAAA">召唤以智取胜</span>
+<span style="color:#AAAAAA">1张军团牌<br>和<br>1张装备牌</span>
 
 #### 有偿借贷
 
-<span style="color:#AAAAAA">召唤有偿借贷</span>
+<span style="color:#AAAAAA">你获得<br>但是<br>-2Kmax</span>
 
 #### 预言灾祸
 
-<span style="color:#AAAAAA">召唤预言灾祸</span>
+<span style="color:#AAAAAA">在60s内 获得<br>抗性提升4</span>
 
 #### 宰鸡敬猴
 
-<span style="color:#AAAAAA">召唤宰鸡敬猴</span>
+<span style="color:#AAAAAA">杀死1个<br>敌方队伍图腾</span>
 
 #### 战时生产
 
-<span style="color:#AAAAAA">召唤战时生产</span>
+<span style="color:#AAAAAA">召唤 战时生产</span>
 
 #### 整修
 
-<span style="color:#AAAAAA">召唤整修</span>
+<span style="color:#AAAAAA">2张装备牌</span>
 
 #### 骤然引爆
 
-<span style="color:#AAAAAA">召唤骤然引爆</span>
+<span style="color:#AAAAAA">召唤一只<br>威力与血量加强 引爆速度大幅度加快<br>的苦力怕</span>
 
 #### 诅咒护甲
 
-<span style="color:#AAAAAA">诅咒护甲</span>
+<span style="color:#AAAAAA">随机对敌方一名敌人和胸甲替换成<br>诅咒护甲 无法脱下 并且有额外减益效果</span>
 
 ### 装备牌（16 张）
 
 #### 便携活塞
 
-<span style="color:#AAAAAA">便携活塞<br>放在背包最右侧一列佩戴 同个配件只生效一个<br>佩戴时：<br>+1 击退</span>
+<span style="color:#AAAAAA">获得一个便携活塞(增加击退)</span>
 
 #### 不死图腾
 
-<span style="color:#AAAAAA">自爆图腾<br>在死亡时自爆<br>对周围所有生物造成35♥无差别伤害<br>生命图腾<br>还会获得更多额外生命 以及60s生命回复<br>暴怒图腾<br>还会获得30s力量5速度3 10s无敌<br>冰冻图腾<br>还会冻结周围敌对生物 持续10s<br>火焰<br>还会永久点燃5格内敌对生物(玩家改为点燃15s)</span>
+<span style="color:#AAAAAA">随机获得一个不死图腾</span>
 
 #### 盾牌
 
-<span style="color:#AAAAAA">召唤盾牌</span>
+<span style="color:#AAAAAA">获得一个盾牌</span>
 
 #### 海龟鳞甲
 
-<span style="color:#AAAAAA">海龟鳞甲<br>+1 盔甲韧性</span>
+<span style="color:#AAAAAA">获得一个海龟鳞甲(增加护甲值与盔甲韧性)</span>
 
 #### 金剑
 
-<span style="color:#AAAAAA">金剑<br>比金胡萝卜强一点<br>6 攻击伤害</span>
+<span style="color:#AAAAAA">获得一把金剑</span>
 
 #### F键以使用 一次性道具
 
-<span style="color:#AAAAAA">使用时净化友方所有实体的<br>并令5格内敌对生物<br>飘浮</span>
+<span style="color:#AAAAAA">龙息<br>获得一瓶可随时使用的龙息</span>
 
 #### 破碎剑刃
 
-<span style="color:#AAAAAA">破碎剑刃<br>+30% 攻击速度</span>
+<span style="color:#AAAAAA">获得一个破碎剑刃(增加攻速)</span>
 
 #### 铁斧
 
-<span style="color:#AAAAAA">铁斧<br>每击杀15只生物升级[最高3级]<br>算得上趁手<br>9 攻击伤害<br>1 攻击速度</span>
+<span style="color:#AAAAAA">获得一把铁斧</span>
 
 #### 铁剑
 
-<span style="color:#AAAAAA">铁剑<br>每击杀15只生物升级[最高5级]<br>还不错的铁剑</span>
+<span style="color:#AAAAAA">获得一把铁剑</span>
 
 #### 维护
 
-<span style="color:#AAAAAA">召唤维护</span>
+<span style="color:#AAAAAA">为你主手武器增加十点击杀数(请确认武器在主手再使用)</span>
 
 #### 下界合金剑
 
-<span style="color:#AAAAAA">下界合金剑<br>每击杀25只生物升级[最高10级]<br>潜能无限</span>
+<span style="color:#AAAAAA">获得一把下界合金剑</span>
 
 #### 鞋钉
 
-<span style="color:#AAAAAA">鞋钉<br>+0.2 击退抗性</span>
+<span style="color:#AAAAAA">获得一个鞋钉(增加击退抗性)</span>
 
 #### 迅捷之羽
 
-<span style="color:#AAAAAA">迅捷之羽<br>+20% 移动速度</span>
+<span style="color:#AAAAAA">获得一个迅捷之羽(增加移速)</span>
 
 #### 重锤
 
-<span style="color:#AAAAAA">重锤<br>每击杀8只生物升级[最高6级]<br>0.8 攻击速度</span>
+<span style="color:#AAAAAA">获得一把重锤</span>
 
 #### 钻石斧
 
-<span style="color:#AAAAAA">钻石斧<br>每击杀20只生物升级[最高3级]<br>制作精良<br>11 攻击伤害</span>
+<span style="color:#AAAAAA">获得一把钻石斧</span>
 
 #### 钻石剑
 
-<span style="color:#AAAAAA">钻石剑<br>每击杀20只生物升级[最高5级]<br>锋芒初露<br>8.5 攻击伤害</span>
+<span style="color:#AAAAAA">获得一把钻石剑</span>
 
 ### 神迹牌（12 张）
 
 #### 复制
 
-<span style="color:#AAAAAA">复制物品栏第一格物品</span>
+<span style="color:#AAAAAA">将物品栏第一个物品<br>复制一份</span>
 
 #### 好高骛远
 
-<span style="color:#AAAAAA">召唤好高骛远</span>
+<span style="color:#AAAAAA">将身上所有牌洗掉<br>抽洗掉牌数+2的牌</span>
 
 #### 火力全开
 
-<span style="color:#AAAAAA">召唤火力全开</span>
+<span style="color:#AAAAAA">召唤 火力全开</span>
 
 #### 禁法结界
 
-<span style="color:#AAAAAA">召唤禁法结界</span>
+<span style="color:#AAAAAA">敌方随机2位玩家<br>-4Kmax</span>
 
 #### 绝处逢生
 
-<span style="color:#AAAAAA">召唤绝处逢生</span>
+<span style="color:#AAAAAA">恢复自身<br>所有生命值</span>
 
 #### 灵魂割舍
 
-<span style="color:#AAAAAA">召唤灵魂割舍</span>
+<span style="color:#AAAAAA">斩杀敌方生命低于<br>25♥<br>的所有玩家</span>
 
 #### 凌驾
 
-<span style="color:#AAAAAA">召唤凌驾</span>
+<span style="color:#AAAAAA">使用后获得一张随时使用的卡牌<br>[君临天下]</span>
 
 #### 墓园狂欢
 
-<span style="color:#AAAAAA">召唤墓园狂欢</span>
+<span style="color:#AAAAAA">现在开始 你以任意方式获取的以下种类的牌转化为特殊的衍生卡<br>根据种类不同转化的效率不同<br>基本牌*1<br>=[狂欢僵尸]*1<br>军团牌*1<br>=[狂欢僵尸]*3<br>诅咒牌*1<br>=[狂欢僵尸]*2<br>陷阱牌*1<br>同时 +5Kmax 每一个友方回合多抽2张牌</span>
 
 #### 胜利号角
 
-<span style="color:#AAAAAA">召唤胜利号角</span>
+<span style="color:#AAAAAA">3s内 召唤及已经生成的怪物获得<br>力量4与速度4</span>
 
 #### 时空崩塌
 
-<span style="color:#AAAAAA">召唤时空崩塌</span>
+<span style="color:#AAAAAA">清除双方<br>所有非玩家生物</span>
 
 #### 无用•神
 
-<span style="color:#AAAAAA">召唤无用•神</span>
+<span style="color:#AAAAAA">召唤 无用•神</span>
 
 #### 虚空回响
 
-<span style="color:#AAAAAA">召唤虚空回响</span>
+<span style="color:#AAAAAA">本回合内 你每使用1张</span>
 
 ### 陷阱牌（2 张）
 
 #### 法术失效
 
-<span style="color:#AAAAAA">召唤法术失效</span>
+<span style="color:#AAAAAA">术法失效<br>触发：该法术失效</span>
 
 #### 偷梁换柱
 
-<span style="color:#AAAAAA">召唤偷梁换柱</span>
+<span style="color:#AAAAAA">触发：记录对方<br>K最多的玩家的剩余K<br>下回合开始时将其<br>平均分配给已方所有玩家<br>(每名玩家最多6K 不取余数)</span>
 
 ### 诅咒牌（10 张）
 
 #### 沉默
 
-<span style="color:#AAAAAA">召唤沉默</span>
+<span style="color:#AAAAAA">持续清除敌方所有玩家身边的掉落物 持续至下回合结束</span>
 
 #### 颠倒
 
-<span style="color:#AAAAAA">召唤颠倒</span>
+<span style="color:#AAAAAA">给敌方玩家施加飘浮效果</span>
 
 #### 断腿
 
-<span style="color:#AAAAAA">召唤断腿</span>
+<span style="color:#AAAAAA">给敌方玩家施加缓慢2以及不能跳跃 持续15s</span>
 
 #### 混乱
 
-<span style="color:#AAAAAA">召唤混乱</span>
+<span style="color:#AAAAAA">打开敌方队伍友伤 持续至回合结束</span>
 
 #### 截断
 
-<span style="color:#AAAAAA">召唤截断</span>
+<span style="color:#AAAAAA">给敌方玩家施加挖掘疲劳 持续20s</span>
 
 #### 枯竭
 
-<span style="color:#AAAAAA">召唤枯竭</span>
+<span style="color:#AAAAAA">对手下一回合使用牌后多消耗1点(不可叠加)</span>
 
 #### 屏蔽
 
-<span style="color:#AAAAAA">召唤屏蔽</span>
+<span style="color:#AAAAAA">你使用的下一张牌 没有用牌信息 但使用该卡的后续其他信息不会屏蔽 且仍会触发陷阱</span>
 
 #### 无力
 
-<span style="color:#AAAAAA">召唤无力</span>
+<span style="color:#AAAAAA">给敌方玩家施加虚弱1(等效于-3攻击伤害) 持续20s</span>
 
 #### 无形
 
-<span style="color:#AAAAAA">召唤无形</span>
+<span style="color:#AAAAAA">给敌方场地怪物隐身 持续5s</span>
 
 #### 障眼
 
-<span style="color:#AAAAAA">召唤障眼</span>
+<span style="color:#AAAAAA">给敌方玩家施加失明 持续20s</span>
 
 ### 衍生牌（3 张）
 
 #### 火球骰子
 
-<span style="color:#AAAAAA">召唤火球骰子</span>
+<span style="color:#AAAAAA">待补充</span>
 
 #### 狂欢僵尸
 
-<span style="color:#AAAAAA">目前使用次数为:</span>
+<span style="color:#AAAAAA">墓园狂欢<br>每使用一定次数 狂欢僵尸都会增强</span>
 
 #### 龙息
 
-<span style="color:#AAAAAA">召唤龙息</span>
+<span style="color:#AAAAAA">F键<br>使用 一次性物品<br>净化队伍玩家<br>负面效果<br>周围敌对怪物获得飘浮</span>
 
 ---
 
