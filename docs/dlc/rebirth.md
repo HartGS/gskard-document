@@ -1,11 +1,11 @@
 ---
-title: GSK-Runis 扩展包
-sidebar_position: 9
+title: 重生
+sidebar_position: 1
 ---
 
-# GSK-Runis 扩展包
+# 重生
 
-GSK-Runis 是 GSkard 数据包的扩展内容（Minecraft 1.21.11，原作者 Hart_GS），在原版基础上新增了神器、天赋、卡牌与多套系统。
+「重生」是 GSkard 数据包的扩展内容（Minecraft 1.21.11，原作者 Hart_GS），在原版基础上新增了神器、天赋、卡牌与多套系统。
 
 ## 内容一览
 
