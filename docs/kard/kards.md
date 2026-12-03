@@ -8,7 +8,7 @@ description: 卡牌百科
 
 >*"卡牌是任意一款牌类游戏的基本和精魄。"*
 
-## <font color="#006aff">**基本牌**</font>
+## 基本牌
 
 最基础的怪物牌。虽说是蚊子腿，但偶尔也能凑个数。特征就是：全部都会生成在场地中间。
 
@@ -165,7 +165,7 @@ description: 卡牌百科
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">拿着长矛的尸壳</font><br>
 <font color="#AAAAAA">每有2只友方怪物 其获得1级词条</font><font color="#55FFFF">[疾速]</font>
 
-## <font color="#00b050">**军团牌**</font>
+## 军团牌
 
 的升级版本。加量的同时，性价比也更高了。
 
@@ -329,7 +329,7 @@ description: 卡牌百科
 <font color="#AAAAAA">召唤2只</font><font color="#FFAA00">骆驼尸壳</font><br>
 <font color="#AAAAAA">并分别生成</font><font color="#FFAA00">1只焦骸和1只拿着铁矛的尸壳</font><font color="#AAAAAA">作为它们的乘客</font>
 
-## <font color="#3f3f3f">**诅咒牌**</font>
+## 诅咒牌
 
 给对面上debuff，但是大部分效果会被净化水晶和蘑菇牛单防。
 
@@ -406,7 +406,7 @@ description: 卡牌百科
 <i><font color="#555555">*速度低了是增益*</font></i><br>
 <i><font color="#555555">*速度高了可就是减益了*</font></i>
 
-## <font color="#ff0000">**图腾牌**</font>
+## 图腾牌
 
 所有图腾的血量统一为<font color="#ff0000">10❤</font>。图腾存活时为我方全体或敌方场地内怪物施加正面buff。进入PVP回合时所有图腾效果将被移除。
 
@@ -593,7 +593,7 @@ description: 卡牌百科
 <font color="#555555">任意图腾升级后其最大生命值翻倍且回满血量</font><br>
 <font color="#555555">若图腾已满级 继续升级会改为为其提供5♥最大生命值且回满血</font>
 
-## <font color="#ffc505">**装备牌**</font>
+## 装备牌
 
 **初始武器-金胡萝卜** (3攻击伤害 3.5攻击速度)
 "老朋友."
@@ -811,7 +811,7 @@ description: 卡牌百科
 <font color="#AAAAAA">获得一把铁矛</font><br>
 <font color="#AAAAAA">自带突进1</font>
 
-## <font color="#7030a0">**法术牌**</font>
+## 法术牌
 
 法术的出现往往能逆转比赛大局。可是，谁家法术牌*粗口有这么多啊?
 
@@ -1109,7 +1109,7 @@ description: 卡牌百科
 ### [<font color="#7030a0">时间回溯</font>] <font color="#FFAA00">5K</font>
 <font color="#AAAAAA">增加当前</font><font color="#FFAA00">回合时间</font><font color="#AAAAAA">15s</font>
 
-## <span style="background:#000000"><font color="#f2f2f2">**神迹牌**</font></span>
+## 神迹牌
 
 狗运的话能抽到很多张，但那又能有什么用呢?
 
@@ -1264,7 +1264,7 @@ description: 卡牌百科
 <font color="#FFFFFF">神迹牌</font><br>
 <font color="#FFAA00">复制</font><font color="#AAAAAA">物品栏第一格物品</font>
 
-## <font color="#00b0f0">**陷阱牌**</font>
+## 陷阱牌
 
 同一陷阱牌于一回合只可使用一次，达到触发条件时生效一次。
 敌方全体玩家视角下，我方陷阱名称不可见。
