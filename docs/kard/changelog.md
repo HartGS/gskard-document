@@ -1,5 +1,5 @@
 ---
-sidebar_position: 4
+sidebar_position: 6
 title: 日志
 description: 版本更新历史记录
 ---
