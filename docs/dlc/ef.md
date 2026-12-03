@@ -69,630 +69,525 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
-### 基本牌（26 张）
+### 基本牌（28 张）
 
-#### 基本牌
+#### 凋零骷髅
 
-<font color="#AAAAAA">凋零骷髅</font>
+<span style="color:#AAAAAA">召唤凋零骷髅</span>
 
-#### 体积缩小的恶魂
+#### 恶魂
 
-<font color="#AAAAAA">召唤体积缩小的恶魂</font>
+<span style="color:#AAAAAA">召唤恶魂</span>
 
 #### 僵尸
 
-<font color="#AAAAAA">召唤僵尸</font>
+<span style="color:#AAAAAA">召唤僵尸</span>
 
-#### 无声的不停冲撞的尖叫山羊 它出场时携带两秒隐身
+#### 激风
 
-<font color="#AAAAAA">召唤无声的不停冲撞的尖叫山羊 它出场时携带两秒隐身</font>
+<span style="color:#AAAAAA">召唤激风</span>
+
+#### 寂静山羊
+
+<span style="color:#AAAAAA">召唤寂静山羊</span>
 
 #### 剧毒蜘蛛
 
-<font color="#AAAAAA">召唤剧毒蜘蛛</font>
+<span style="color:#AAAAAA">召唤剧毒蜘蛛</span>
 
 #### 苦力怕
 
-<font color="#AAAAAA">召唤苦力怕</font>
+<span style="color:#AAAAAA">召唤苦力怕</span>
 
 #### 骷髅
 
-<font color="#AAAAAA">召唤骷髅</font>
+<span style="color:#AAAAAA">召唤骷髅</span>
 
 #### 烈焰人
 
-<font color="#AAAAAA">召唤烈焰人</font>
+<span style="color:#AAAAAA">召唤烈焰人</span>
 
 #### 流浪者
 
-<font color="#AAAAAA">召唤流浪者</font>
+<span style="color:#AAAAAA">召唤流浪者</span>
 
 #### 蛮兵
 
-<font color="#AAAAAA">召唤蛮兵</font>
+<span style="color:#AAAAAA">召唤蛮兵</span>
 
 #### 蜜蜂
 
-<font color="#AAAAAA">召唤蜜蜂</font>
+<span style="color:#AAAAAA">召唤蜜蜂</span>
 
 #### 末影螨
 
-<font color="#AAAAAA">召唤末影螨</font>
+<span style="color:#AAAAAA">召唤末影螨</span>
 
 #### 末影人
 
-<font color="#AAAAAA">召唤末影人</font>
+<span style="color:#AAAAAA">召唤末影人</span>
 
 #### 恼鬼
 
-<font color="#AAAAAA">召唤恼鬼</font>
+<span style="color:#AAAAAA">召唤恼鬼</span>
 
-#### 携带三叉戟的溺尸
+#### 溺尸
 
-<font color="#AAAAAA">召唤携带三叉戟的溺尸</font>
+<span style="color:#AAAAAA">召唤溺尸</span>
 
 #### 女巫
 
-<font color="#AAAAAA">召唤女巫</font>
+<span style="color:#AAAAAA">召唤女巫</span>
 
 #### 杀手兔
 
-<font color="#AAAAAA">召唤杀手兔</font>
+<span style="color:#AAAAAA">召唤杀手兔</span>
 
 #### 卫道士
 
-<font color="#AAAAAA">召唤卫道士</font>
-
-#### 会飞的潜影贝
-
-<font color="#AAAAAA">召唤会飞的潜影贝</font>
-
-#### 体积缩小的幻翼
-
-<font color="#AAAAAA">召唤体积缩小的幻翼</font>
-
-#### 旋风人
-
-<font color="#AAAAAA">召唤旋风人</font>
-
-#### 疣猪兽
-
-<font color="#AAAAAA">召唤疣猪兽</font>
-
-#### 远古守卫者
-
-<font color="#AAAAAA">召唤远古守卫者</font>
-
-#### 沼骸
-
-<font color="#AAAAAA">召唤沼骸</font>
-
-#### 蜘蛛
-
-<font color="#AAAAAA">召唤蜘蛛</font>
-
-#### 穿着金套的猪灵
-
-<font color="#AAAAAA">召唤穿着金套的猪灵</font>
-
-### 军团牌（24 张）
-
-#### 军团牌
-
-<font color="#AAAAAA">召唤4只</font>
-
-#### 召唤8只
-
-<font color="#AAAAAA">末影瞒</font>
-
-#### 地狱之火
-
-
-#### 召唤2只
-
-<font color="#AAAAAA">大型史莱姆</font>
-
-#### 召唤5只
-
-
-#### 召唤3只
-
-<font color="#AAAAAA">劫掠者<br>和1只</font>
-
-#### 飓风过境
-
-
-#### 猛毒爪牙
-
-
-#### 闪电苦力怕
-
-
-#### 杀手小队
-
-
-#### 守卫者
-
-
-#### 和2只
-
-<font color="#AAAAAA">以及2只</font>
-
-#### 嗜血狼群
-
-<font color="#AAAAAA">召唤6只<br>狼<br>拥有击退抗性与更多的血量<br>且攻击附带<br>凋零与吸血</font>
-
-#### 召唤1只
-
-<font color="#AAAAAA">死灵巫师<br>生命值24♥ 进行范围攻击 每2s对5格内敌方玩家造成3♥伤害 这个效果会随着难度提高<br>在场时<br>每2s召唤1只silingpucong 死后召唤3只silingpucong<br>silingpucong<br>生命值1♥ 攻击力低<br>攻击附带<br>中毒<br>2s<br>(silingpucong不算入击杀数)</font>
-
-#### 亡灵大军
-
-
-#### 骑着守卫者的三叉戟溺尸
-
-
-#### 巫法联会
-
+<span style="color:#AAAAAA">召唤卫道士</span>
 
 #### 无人机
 
+<span style="color:#AAAAAA">召唤无人机</span>
 
-#### 舞王僵尸
+#### 无用•基
 
-<font color="#AAAAAA">出场时<br>不能攻击 不能移动 持续5s<br>结束后在四周召唤4只<br>舞伴僵尸<br>(若期间舞王僵尸死亡则不召唤舞伴僵尸)<br>在场时舞王僵尸获得<br>抗性提升2<br>范围5格内友军获得<br>速度1 生命回复1</font>
+<span style="color:#AAAAAA">召唤无用•基</span>
+
+#### 小幻翼
+
+<span style="color:#AAAAAA">召唤小幻翼</span>
+
+#### 旋风人
+
+<span style="color:#AAAAAA">召唤旋风人</span>
+
+#### 疣猪兽
+
+<span style="color:#AAAAAA">召唤疣猪兽</span>
+
+#### 远古守卫者
+
+<span style="color:#AAAAAA">召唤远古守卫者</span>
+
+#### 沼骸
+
+<span style="color:#AAAAAA">召唤沼骸</span>
+
+#### 蜘蛛
+
+<span style="color:#AAAAAA">召唤蜘蛛</span>
 
 #### 猪灵
 
-<font color="#AAAAAA">回收你所有的<br>每回收1张基础牌 则多召唤1只猪灵</font>
+<span style="color:#AAAAAA">召唤猪灵</span>
 
-#### 攻击分别造成凋零 中毒 失明 缓慢的小僵尸
+### 军团牌（22 张）
 
+#### 爆炸军团
+
+<span style="color:#AAAAAA">召唤爆炸军团</span>
+
+#### 虫灾
+
+<span style="color:#AAAAAA">召唤虫灾</span>
+
+#### 地狱之火
+
+<span style="color:#AAAAAA">召唤地狱之火</span>
+
+#### 二人成军
+
+<span style="color:#AAAAAA">召唤二人成军</span>
+
+#### 蜂拥而至
+
+<span style="color:#AAAAAA">召唤蜂拥而至</span>
+
+#### 劫掠小队
+
+<span style="color:#AAAAAA">召唤劫掠小队</span>
+
+#### 飓风过境
+
+<span style="color:#AAAAAA">召唤飓风过境</span>
+
+#### 猛毒爪牙
+
+<span style="color:#AAAAAA">召唤猛毒爪牙</span>
+
+#### 末日来临
+
+<span style="color:#AAAAAA">召唤末日来临</span>
+
+#### 杀手小队
+
+<span style="color:#AAAAAA">召唤杀手小队</span>
+
+#### 深海恐惧
+
+<span style="color:#AAAAAA">召唤深海恐惧</span>
+
+#### 射手部队
+
+<span style="color:#AAAAAA">召唤射手部队</span>
+
+#### 嗜血狼群
+
+<span style="color:#AAAAAA">召唤嗜血狼群</span>
+
+#### 亡灵大军
+
+<span style="color:#AAAAAA">召唤亡灵大军</span>
+
+#### 我即浪潮
+
+<span style="color:#AAAAAA">召唤我即浪潮</span>
+
+#### 巫法联会
+
+<span style="color:#AAAAAA">召唤巫法联会</span>
+
+#### 无人机群
+
+<span style="color:#AAAAAA">召唤无人机群</span>
+
+#### 小鬼当家
+
+<span style="color:#AAAAAA">召唤小鬼当家</span>
 
 #### 小猪快跑
 
+<span style="color:#AAAAAA">召唤小猪快跑</span>
 
-#### 小僵尸
+#### 行尸走肉
 
+<span style="color:#AAAAAA">召唤行尸走肉</span>
 
-#### 幻术师
+#### 焰火骑士团
 
-<font color="#AAAAAA">唤魔者</font>
+<span style="color:#AAAAAA">召唤焰火骑士团</span>
 
-### 法术牌（41 张）
+#### 灾厄双星
+
+<span style="color:#AAAAAA">召唤灾厄双星</span>
+
+### 法术牌（33 张）
 
 #### 背水一战
 
-<font color="#AAAAAA">抽2张牌<br>此外队伍中每有一个玩家死亡 你就获得10点数 抽2张牌<br>(最多一次获得30K 8张牌)</font>
+<span style="color:#AAAAAA">召唤背水一战</span>
 
 #### 超脱洗礼
 
-<font color="#AAAAAA">为队伍玩家回复<br>8♥</font>
+<span style="color:#AAAAAA">召唤超脱洗礼</span>
 
 #### 重铸
 
-<font color="#AAAAAA">将你所有的装备牌回收 每回收1张装备牌则<br>抽1张牌</font>
+<span style="color:#AAAAAA">装备牌回收数:</span>
 
 #### 春暖花开
 
-<font color="#AAAAAA">抽<br>4张牌</font>
+<span style="color:#AAAAAA">召唤春暖花开</span>
 
-#### 地狱
+#### 赌命
 
-<font color="#AAAAAA">在地方场地周围放置一圈岩浆 怪物获得火焰抗性效果<br>持续到回合结束 不可叠加</font>
+<span style="color:#AAAAAA">双方队伍进行一次随机点数(1~100)<br>更小值的队伍随机一个玩家将受到内核引爆!<br>红队<br>蓝队<br>显然<br>随机到的点数更大<br>那么蓝队玩家吃<br>[内核引爆]<br>吧!<br>那么红队玩家吃<br>两队随机到的点数相同 无事发生...</span>
 
-#### 反转
+#### 黑山羊之拥
 
-<font color="#AAAAAA">将双方所有图腾交换</font>
-
-#### 过河拆桥
-
-<font color="#AAAAAA">随机弃掉敌方1名玩家1张牌</font>
-
-#### 使用后你进行一次随机点数(1~10) 根据点数不同获得不同效果
-
-<font color="#AAAAAA">1~3<br>-2Kmax<br>获得治疗8♥ 抽1张牌<br>4~6<br>-4Kmax<br>获得治疗16♥ 抽3张牌<br>7~8<br>-6Kmax<br>获得治疗16♥ 抽5张牌<br>9~10<br>获得治疗32♥ 抽2张牌 抽1张神迹牌<br>(来自投稿)<br>嘿~嘿~我看到祂了</font>
-
-#### 劫掠
-
-<font color="#AAAAAA">掠夺敌方一只图腾</font>
-
-#### 揭示敌方所有陷阱
-
+<span style="color:#AAAAAA">进行了一次随机点数(1~10)<br>点数为<br>他获得了 -2Kmax 治疗8♥ 抽1张牌<br>他获得了 -4Kmax 治疗16♥ 抽3张牌<br>他获得了 -6Kmax 治疗16♥ 抽5张牌<br>他获得了 -6Kmax 治疗32♥ 抽2张牌与1张神迹牌</span>
 
 #### 紧急调遣
 
-<font color="#AAAAAA">获得<br>4Kmax</font>
+<span style="color:#AAAAAA">召唤紧急调遣</span>
 
-#### 使用后每次抽取
+#### 禁字启封
 
-<font color="#AAAAAA">时 有一定概率将其替换为<br>[禁字决]<br>每次使用增加10%抽取到<br>的概率<br>(最多增加至60%)</font>
+<span style="color:#AAAAAA">当前<br>抽取概率为<br>0<br>%</span>
 
-#### 使用时
+#### 狼群战术
 
-<font color="#AAAAAA">召唤天界打击<br>使用后对周围7格敌人造成20♥真实伤害,使其眩晕10s并回复自身32♥,抽一张卡</font>
-
-#### 敌方两名玩家下回合开始时
-
-<font color="#AAAAAA">无法抽牌</font>
+<span style="color:#AAAAAA">召唤狼群战术</span>
 
 #### 漫水
 
-<font color="#AAAAAA">使敌方场地一格高区域空气替换为水 持续至回合结束 不可叠加</font>
+<span style="color:#AAAAAA">召唤漫水</span>
 
-#### 随机
+#### 起死回生
 
-<font color="#AAAAAA">引爆<br>一个敌方队伍玩家</font>
+<span style="color:#AAAAAA">召唤起死回生</span>
 
-#### 治疗自己
+#### 生产令
 
-<font color="#AAAAAA">16♥<br>并获得持续60s的额外生命<br>10♥</font>
+<span style="color:#AAAAAA">召唤生产令</span>
 
-#### 召唤闪电劈向敌方所有玩家 造成
+#### 神圣之光
 
-<font color="#AAAAAA">1s眩晕</font>
+<span style="color:#AAAAAA">召唤神圣之光</span>
 
-#### 2Kmax
+#### 石化皮肤
 
-<font color="#AAAAAA">下回合多抽<br>2张牌</font>
+<span style="color:#AAAAAA">召唤石化皮肤</span>
 
-#### 为自身回复
+#### 水流涌动
 
-
-#### 友方队伍玩家获得90s
-
-<font color="#AAAAAA">额外生命20♥</font>
-
-#### 将敌方所有玩家
-
-<font color="#AAAAAA">随机转向</font>
-
-#### 1张牌
-
-<font color="#AAAAAA">队伍所有玩家回复</font>
-
-#### 敌方1名玩家弃掉1张牌
-
+<span style="color:#AAAAAA">召唤水流涌动</span>
 
 #### 四季如春
 
-<font color="#AAAAAA">队伍其他玩家获得</font>
+<span style="color:#AAAAAA">召唤四季如春</span>
 
-#### 在敌方所有玩家头顶召唤一个
+#### 死刑宣告
 
-<font color="#AAAAAA">铁砧</font>
+<span style="color:#AAAAAA">召唤死刑宣告</span>
 
-#### 所有玩家抽
+#### 五谷丰登
 
+<span style="color:#AAAAAA">召唤五谷丰登</span>
 
-#### 获得三张没有用的牌
+#### 无用
 
-<font color="#AAAAAA">可以用来触发陷阱</font>
+<span style="color:#AAAAAA">无用•法<br>没有作用<br>无用•神<br>无用•基</span>
 
-#### 扣除
+#### 无用•法
 
-<font color="#AAAAAA">24♥<br>4张法术牌</font>
+<span style="color:#AAAAAA">召唤无用•法</span>
 
-#### 使敌方队伍所有生物凋零共计
+#### 鲜血转化
 
+<span style="color:#AAAAAA">召唤鲜血转化</span>
 
-#### 依照从左到右 从物品栏到背包的顺序
+#### 心灵焚烧
 
-<font color="#AAAAAA">洗2张牌</font>
+<span style="color:#AAAAAA">召唤心灵焚烧</span>
 
-#### 消耗你所有的K
+#### 洗牌
 
-<font color="#AAAAAA">每消耗2K就给队伍所有玩家治疗1♥</font>
+<span style="color:#AAAAAA">召唤洗牌</span>
+
+#### 盈余之力
+
+<span style="color:#AAAAAA">召唤盈余之力</span>
 
 #### 隐匿仓库
 
-<font color="#AAAAAA">下回合开始时多</font>
+<span style="color:#AAAAAA">召唤隐匿仓库</span>
 
-#### 1张军团牌
+#### 以智取胜
 
-<font color="#AAAAAA">和<br>1张装备牌</font>
+<span style="color:#AAAAAA">召唤以智取胜</span>
 
-#### 你获得
+#### 有偿借贷
 
-<font color="#AAAAAA">但是<br>-2Kmax</font>
+<span style="color:#AAAAAA">召唤有偿借贷</span>
 
-#### 在60s内 获得
+#### 预言灾祸
 
-<font color="#AAAAAA">抗性提升4</font>
+<span style="color:#AAAAAA">召唤预言灾祸</span>
 
-#### 杀死1个
+#### 宰鸡敬猴
 
-<font color="#AAAAAA">敌方队伍图腾</font>
+<span style="color:#AAAAAA">召唤宰鸡敬猴</span>
 
 #### 战时生产
 
+<span style="color:#AAAAAA">召唤战时生产</span>
 
-#### 2张装备牌
+#### 整修
 
+<span style="color:#AAAAAA">召唤整修</span>
 
-#### 召唤一只
+#### 骤然引爆
 
-<font color="#AAAAAA">威力与血量加强 引爆速度大幅度加快<br>的苦力怕</font>
+<span style="color:#AAAAAA">召唤骤然引爆</span>
 
-#### 随机对敌方一名敌人和胸甲替换成
+#### 诅咒护甲
 
-<font color="#AAAAAA">诅咒护甲 无法脱下 并且有额外减益效果</font>
+<span style="color:#AAAAAA">诅咒护甲</span>
 
-### 装备牌（20 张）
+### 装备牌（16 张）
 
-#### 装备牌
+#### 便携活塞
 
-<font color="#AAAAAA">获得一个便携活塞(增加击退)</font>
+<span style="color:#AAAAAA">便携活塞<br>放在背包最右侧一列佩戴 同个配件只生效一个<br>佩戴时：<br>+1 击退</span>
 
-#### 随机获得一个不死图腾
+#### 不死图腾
 
+<span style="color:#AAAAAA">自爆图腾<br>在死亡时自爆<br>对周围所有生物造成35♥无差别伤害<br>生命图腾<br>还会获得更多额外生命 以及60s生命回复<br>暴怒图腾<br>还会获得30s力量5速度3 10s无敌<br>冰冻图腾<br>还会冻结周围敌对生物 持续10s<br>火焰<br>还会永久点燃5格内敌对生物(玩家改为点燃15s)</span>
 
-#### 获得一个盾牌
+#### 盾牌
 
+<span style="color:#AAAAAA">召唤盾牌</span>
 
-#### 获得一个海龟鳞甲(增加护甲值与盔甲韧性)
+#### 海龟鳞甲
 
+<span style="color:#AAAAAA">海龟鳞甲<br>+1 盔甲韧性</span>
 
-#### 获得一把金剑
+#### 金剑
 
+<span style="color:#AAAAAA">金剑<br>比金胡萝卜强一点<br>6 攻击伤害</span>
 
-#### 获得一套金护甲
+#### F键以使用 一次性道具
 
+<span style="color:#AAAAAA">使用时净化友方所有实体的<br>并令5格内敌对生物<br>飘浮</span>
 
-#### 获得一瓶可随时使用的龙息
+#### 破碎剑刃
 
+<span style="color:#AAAAAA">破碎剑刃<br>+30% 攻击速度</span>
 
-#### 获得一个破碎剑刃(增加攻速)
+#### 铁斧
 
+<span style="color:#AAAAAA">铁斧<br>每击杀15只生物升级[最高3级]<br>算得上趁手<br>9 攻击伤害<br>1 攻击速度</span>
 
-#### 获得一把铁斧
+#### 铁剑
 
+<span style="color:#AAAAAA">铁剑<br>每击杀15只生物升级[最高5级]<br>还不错的铁剑</span>
 
-#### 获得一把铁剑
+#### 维护
 
+<span style="color:#AAAAAA">召唤维护</span>
 
-#### 获得一套铁护甲
+#### 下界合金剑
 
+<span style="color:#AAAAAA">下界合金剑<br>每击杀25只生物升级[最高10级]<br>潜能无限</span>
 
-#### 为你主手武器增加十点击杀数(请确认武器在主手再使用)
+#### 鞋钉
 
+<span style="color:#AAAAAA">鞋钉<br>+0.2 击退抗性</span>
 
-#### 获得一把下界合金剑
+#### 迅捷之羽
 
+<span style="color:#AAAAAA">迅捷之羽<br>+20% 移动速度</span>
 
-#### 获得一件下界合金护甲
+#### 重锤
 
-<font color="#AAAAAA">同一人抽取每次必定获得不同的护甲<br>套装效果：<br>穿戴2件时 获得<br>穿戴3件时 获得<br>穿戴4件时 获得<br>抗性提升3</font>
+<span style="color:#AAAAAA">重锤<br>每击杀8只生物升级[最高6级]<br>0.8 攻击速度</span>
 
-#### 获得一个鞋钉(增加击退抗性)
+#### 钻石斧
 
+<span style="color:#AAAAAA">钻石斧<br>每击杀20只生物升级[最高3级]<br>制作精良<br>11 攻击伤害</span>
 
-#### 获得一个迅捷之羽(增加移速)
+#### 钻石剑
 
+<span style="color:#AAAAAA">钻石剑<br>每击杀20只生物升级[最高5级]<br>锋芒初露<br>8.5 攻击伤害</span>
 
-#### 获得一把重锤
+### 神迹牌（12 张）
 
+#### 复制
 
-#### 获得一把钻石斧
+<span style="color:#AAAAAA">复制物品栏第一格物品</span>
 
+#### 好高骛远
 
-#### 获得一把钻石剑
+<span style="color:#AAAAAA">召唤好高骛远</span>
 
+#### 火力全开
 
-#### 钻石升级
+<span style="color:#AAAAAA">召唤火力全开</span>
 
-<font color="#AAAAAA">获得一套钻石护甲</font>
+#### 禁法结界
 
-### 图腾牌（12 张）
+<span style="color:#AAAAAA">召唤禁法结界</span>
 
-#### 豹猫
+#### 绝处逢生
 
-<font color="#AAAAAA">在队伍图腾区生成豹猫<br>图腾存活效果：<br>1.队伍玩家获得<br>速度2<br>2.每回合结束时 对敌方队伍的随机1个图腾造成<br>4♥<br>伤害</font>
+<span style="color:#AAAAAA">召唤绝处逢生</span>
 
-#### 在队伍图腾区生成村民
+#### 灵魂割舍
 
-<font color="#AAAAAA">存活效果：<br>1.队伍使用的怪物获得<br>抗性提升1<br>2.队伍铁傀儡获得<br>每回合结束时为铁傀儡<br>回复血量</font>
+<span style="color:#AAAAAA">召唤灵魂割舍</span>
 
-#### 在队伍图腾区生成海龟
+#### 凌驾
 
-<font color="#AAAAAA">1.敌方使用的怪物获得<br>缓慢1</font>
-
-#### 在队伍图腾区生成鸡
-
-<font color="#AAAAAA">1.每回合开始时 队伍所有玩家多获得</font>
-
-#### 流浪商人
-
-<font color="#AAAAAA">在队伍图腾区生成流浪商人</font>
-
-#### 蘑菇牛
-
-<font color="#AAAAAA">在队伍图腾区生成蘑菇牛<br>1.队伍玩家<br>免疫<br>失明 缓慢 虚弱等负面效果</font>
-
-#### 在队伍图腾区生成牛
-
-<font color="#AAAAAA">力量1</font>
-
-#### 铁傀儡
-
-<font color="#AAAAAA">在队伍区域中间生成铁傀儡<br>1.在铁傀儡5格范围内的敌方怪物获得<br>虚弱2<br>2.铁傀儡会主动攻击敌方使用的怪物</font>
-
-#### 在队伍图腾区生成兔
-
-<font color="#AAAAAA">跳跃提升3</font>
-
-#### 在队伍图腾区生成羊
-
-<font color="#AAAAAA">1.每回合结束时为队伍玩家回复血量<br>6♥<br>2.每回合结束时为队伍图腾回复血量<br>1♥</font>
-
-#### 在队伍图腾区生成潜影贝
-
-<font color="#AAAAAA">1.你的队伍<br>不会触发陷阱</font>
-
-#### 在队伍图腾区生成猪
-
-
-### 神迹牌（16 张）
-
-#### 神迹牌
-
-<font color="#AAAAAA">将敌方一位玩家传到我方阵营<br>10秒后返回</font>
-
-#### 使用后你传送到
-
-<font color="#AAAAAA">敌方区域<br>10s后折回</font>
-
-#### 将物品栏第一个物品
-
-<font color="#AAAAAA">复制一份</font>
-
-#### 将身上所有牌洗掉
-
-<font color="#AAAAAA">抽洗掉牌数+2的牌</font>
-
-#### 30K
-
-
-#### 敌方随机2位玩家
-
-<font color="#AAAAAA">-4Kmax</font>
-
-#### 恢复自身
-
-<font color="#AAAAAA">所有生命值</font>
-
-#### 记录你上一回合至使用本卡时间内受到的的所有伤害
-
-<font color="#AAAAAA">造成等额伤害分配至敌方所有玩家<br>一回合只能使用一次</font>
-
-#### 斩杀敌方生命低于
-
-<font color="#AAAAAA">25♥<br>的所有玩家</font>
-
-#### 使用后获得一张随时使用的卡牌
-
-<font color="#AAAAAA">[君临天下]</font>
-
-#### 现在开始 你以任意方式获取的以下种类的牌转化为特殊的衍生卡
-
-<font color="#AAAAAA">根据种类不同转化的效率不同<br>基本牌*1<br>=[狂欢僵尸]*1<br>军团牌*1<br>=[狂欢僵尸]*3<br>诅咒牌*1<br>=[狂欢僵尸]*2<br>陷阱牌*1<br>同时 +5Kmax 每一个友方回合多抽2张牌</font>
-
-#### 3s内 召唤及已经生成的怪物获得
-
-<font color="#AAAAAA">力量4与速度4</font>
-
-#### 清除双方
-
-<font color="#AAAAAA">所有非玩家生物</font>
-
-#### 从王之宝库中抽取一把
-
-<font color="#AAAAAA">传奇宝具</font>
-
-#### 本回合内 你每使用1张
-
-
-#### 幽谙降临
-
-<font color="#AAAAAA">监守者<br>监守者基础血量=[<br>15♥<br>*敌方玩家存活人数<br>血量最多为100♥</font>
-
-### 陷阱牌（13 张）
-
-#### 陷阱卡
-
-<font color="#AAAAAA">使用后埋下陷阱 敌方在达到条件时触发 触发后失效<br>条件：敌方任意玩家使用<br>基础牌<br>或<br>时<br>触发：清除<br>友方区域<br>所有<br>敌对生物</font>
-
-#### 触发：在敌方场地召唤加速爆炸的苦力怕
-
-
-#### 触发：本队所有玩家回复
-
-
-#### 触发：对自己造成
-
-<font color="#AAAAAA">无视护甲与抗性提升的真实伤害</font>
-
-#### 触发：传送
-
-<font color="#AAAAAA">至敌方场地</font>
-
-#### 条件：敌方回合结束时
-
-<font color="#AAAAAA">触发：本回合内每使用1张牌 就对自己造成<br>0.5♥<br>真实伤害</font>
-
-#### 触发：在其脚下召唤一只加强的小僵尸
-
-
-#### 触发：该法术失效
-
-
-#### 触发：友方玩家获得20s
-
-<font color="#AAAAAA">20♥</font>
-
-#### 触发：扣除其
-
-
-#### 触发：记录对方
-
-<font color="#AAAAAA">K最多的玩家的剩余K<br>下回合开始时将其<br>平均分配给已方所有玩家<br>(每名玩家最多6K 不取余数)</font>
-
-#### 遥远的桥
-
-
-#### 条件：敌方任意玩家回合内使用
-
-<font color="#AAAAAA">第2张法术牌</font>
-
-### 诅咒牌（10 张）
-
-#### 诅咒牌
-
-<font color="#AAAAAA">持续清除敌方所有玩家身边的掉落物 持续至下回合结束</font>
-
-#### 给敌方玩家施加飘浮效果
-
-
-#### 给敌方玩家施加缓慢2以及不能跳跃 持续15s
-
-
-#### 打开敌方队伍友伤 持续至回合结束
-
-
-#### 给敌方玩家施加挖掘疲劳 持续20s
-
-
-#### 对手下一回合使用牌后多消耗1点(不可叠加)
-
-
-#### 你使用的下一张牌 没有用牌信息 但使用该卡的后续其他信息不会屏蔽 且仍会触发陷阱
-
-
-#### 给敌方玩家施加虚弱1(等效于-3攻击伤害) 持续20s
-
-
-#### 给敌方场地怪物隐身 持续5s
-
-
-#### 给敌方玩家施加失明 持续20s
-
-
-### 衍生牌（4 张）
-
-#### 待补充
-
-
-#### 启封
-
-<font color="#AAAAAA">首次使用时生命上限被修正至100♥ 每次使用后扣除你的10♥生命上限 依据使用次数获得以下效果<br>1.速度1<br>2.抗性提升1 免疫失明效果<br>3.力量1 急迫3 免疫挖掘疲劳效果<br>4.力量2 速度2 生命回复1 免疫缓慢效果<br>5.力量3 抗性提升2 免疫中毒与凋零效果<br>6.力量4 抗性提升3 速度4 生命回复2 30s获得一次额外生命 免疫飘浮效果<br>7.生命回复3 不会被死神之镰处决 无法被灵魂割舍斩杀<br>8.抗性提升4<br>9.无<br>10.[禁忌出世 禁字封闭]:所有人的禁字决抽取概率设为0% 无法再使用禁字决</font>
+<span style="color:#AAAAAA">召唤凌驾</span>
 
 #### 墓园狂欢
 
-<font color="#AAAAAA">狂欢僵尸<br>每使用一定次数 狂欢僵尸都会增强</font>
+<span style="color:#AAAAAA">召唤墓园狂欢</span>
 
-#### F键
+#### 胜利号角
 
-<font color="#AAAAAA">使用 一次性物品<br>净化队伍玩家<br>负面效果<br>周围敌对怪物获得飘浮</font>
+<span style="color:#AAAAAA">召唤胜利号角</span>
+
+#### 时空崩塌
+
+<span style="color:#AAAAAA">召唤时空崩塌</span>
+
+#### 无用•神
+
+<span style="color:#AAAAAA">召唤无用•神</span>
+
+#### 虚空回响
+
+<span style="color:#AAAAAA">召唤虚空回响</span>
+
+### 陷阱牌（2 张）
+
+#### 法术失效
+
+<span style="color:#AAAAAA">召唤法术失效</span>
+
+#### 偷梁换柱
+
+<span style="color:#AAAAAA">召唤偷梁换柱</span>
+
+### 诅咒牌（10 张）
+
+#### 沉默
+
+<span style="color:#AAAAAA">召唤沉默</span>
+
+#### 颠倒
+
+<span style="color:#AAAAAA">召唤颠倒</span>
+
+#### 断腿
+
+<span style="color:#AAAAAA">召唤断腿</span>
+
+#### 混乱
+
+<span style="color:#AAAAAA">召唤混乱</span>
+
+#### 截断
+
+<span style="color:#AAAAAA">召唤截断</span>
+
+#### 枯竭
+
+<span style="color:#AAAAAA">召唤枯竭</span>
+
+#### 屏蔽
+
+<span style="color:#AAAAAA">召唤屏蔽</span>
+
+#### 无力
+
+<span style="color:#AAAAAA">召唤无力</span>
+
+#### 无形
+
+<span style="color:#AAAAAA">召唤无形</span>
+
+#### 障眼
+
+<span style="color:#AAAAAA">召唤障眼</span>
+
+### 衍生牌（3 张）
+
+#### 火球骰子
+
+<span style="color:#AAAAAA">召唤火球骰子</span>
+
+#### 狂欢僵尸
+
+<span style="color:#AAAAAA">目前使用次数为:</span>
+
+#### 龙息
+
+<span style="color:#AAAAAA">召唤龙息</span>
 
 ---
 
