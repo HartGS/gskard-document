@@ -12,68 +12,68 @@ sidebar_position: 6
 
 商店分两类：<span style="color:#55FF55"><b>原版附魔</b></span> 与 <span style="color:#FF55FF"><b>神话附魔</b></span>。
 
-## <span style="color:#55FF55">原版附魔</span>
+## 原版附魔
 
-### <span style="color:#5555FF">锋利</span><span style="color:#AAAAAA"> I</span>
+### 锋利 I
 
 <span style="color:#FFAA00">消耗25级</span><br>
 <span style="color:#AAAAAA">等级生效上限: 不限</span><br>
 <span style="color:#AAAAAA">适用于: 近战武器</span><br>
 <span style="color:#FF55FF">魔改:固定增加1.25伤害每级</span>
 
-### <span style="color:#5555FF">力量</span><span style="color:#AAAAAA"> I</span>
+### 力量 I
 
 <span style="color:#FFAA00">消耗25级</span><br>
 <span style="color:#AAAAAA">等级生效上限: 不限</span><br>
 <span style="color:#AAAAAA">适用于: 弓/弩</span><br>
 <span style="color:#FF55FF">魔改:固定增加1伤害每级</span>
 
-### <span style="color:#5555FF">穿刺</span><span style="color:#AAAAAA"> I</span>
+### 穿刺 I
 
 <span style="color:#FFAA00">消耗25级</span><br>
 <span style="color:#AAAAAA">等级生效上限: 不限</span><br>
 <span style="color:#AAAAAA">适用于: 三叉戟</span><br>
 <span style="color:#FF55FF">魔改:固定增加2.5伤害每级 且对所有生物生效</span>
 
-### <span style="color:#5555FF">击退</span><span style="color:#AAAAAA"> I</span>
+### 击退 I
 
 <span style="color:#FFAA00">消耗25级</span><br>
 <span style="color:#AAAAAA">等级生效上限: 10</span><br>
 <span style="color:#AAAAAA">适用于: 近战武器</span>
 
-### <span style="color:#5555FF">保护</span><span style="color:#AAAAAA"> I</span>
+### 保护 I
 
 <span style="color:#FFAA00">消耗25级</span><br>
 <span style="color:#AAAAAA">等级生效上限: 4</span><br>
 <span style="color:#AAAAAA">适用于: 护甲</span>
 
-### <span style="color:#5555FF">火焰附加</span><span style="color:#AAAAAA"> I</span>
+### 火焰附加 I
 
 <span style="color:#FFAA00">消耗30级</span><br>
 <span style="color:#AAAAAA">等级生效上限: 10</span><br>
 <span style="color:#AAAAAA">适用于: 近战武器</span>
 
-### <span style="color:#5555FF">火矢</span><span style="color:#AAAAAA"> I</span>
+### 火矢 I
 
 <span style="color:#FFAA00">消耗30级</span><br>
 <span style="color:#AAAAAA">等级生效上限: 10</span><br>
 <span style="color:#AAAAAA">适用于: 弓/弩</span>
 
-### <span style="color:#5555FF">冲击</span><span style="color:#AAAAAA"> I</span>
+### 冲击 I
 
 <span style="color:#FFAA00">消耗30级</span><br>
 <span style="color:#AAAAAA">等级生效上限: 10</span><br>
 <span style="color:#AAAAAA">适用于: 弓/弩</span>
 
-### <span style="color:#5555FF">荆棘</span><span style="color:#AAAAAA"> I</span>
+### 荆棘 I
 
 <span style="color:#FFAA00">消耗30级</span><br>
 <span style="color:#AAAAAA">等级生效上限: 3</span><br>
 <span style="color:#AAAAAA">适用于: 护甲</span>
 
-## <span style="color:#FF55FF">神话附魔</span>
+## 神话附魔
 
-### <span style="color:#55FFFF">冰霜荆棘</span><span style="color:#AAAAAA"> I</span>
+### 冰霜荆棘 I
 
 <span style="color:#FFAA00">消耗70级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
@@ -83,7 +83,7 @@ sidebar_position: 6
 <span style="color:#AAAAAA">等级生效上限: 5</span><br>
 <span style="color:#AAAAAA">适用于: 胸甲</span>
 
-### <span style="color:#5555FF">极寒之触</span><span style="color:#AAAAAA"> I</span>
+### 极寒之触 I
 
 <span style="color:#FFAA00">消耗80级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
@@ -93,7 +93,7 @@ sidebar_position: 6
 <span style="color:#AAAAAA">等级生效上限: 10</span><br>
 <span style="color:#AAAAAA">适用于: 近战武器</span>
 
-### <span style="color:#55FF55">大地神佑</span><span style="color:#AAAAAA"> I</span>
+### 大地神佑 I
 
 <span style="color:#FFAA00">消耗80级</span><br>
 <span style="color:#AAAAAA">当你</span><span style="color:#FFAA00">处于地面上</span><span style="color:#AAAAAA">时 获得以下两个效果</span><br>
@@ -102,7 +102,7 @@ sidebar_position: 6
 <span style="color:#AAAAAA">等级生效上限: 4</span><br>
 <span style="color:#AAAAAA">适用于: 靴子</span>
 
-### <span style="color:#55FF55">泰坦体魄</span><span style="color:#AAAAAA"> I</span>
+### 泰坦体魄 I
 
 <span style="color:#FFAA00">消耗75级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
@@ -111,7 +111,7 @@ sidebar_position: 6
 <span style="color:#AAAAAA">等级生效上限: 30</span><br>
 <span style="color:#AAAAAA">适用于: 胸甲</span>
 
-### <span style="color:#FFFFFF">风佑者</span><span style="color:#AAAAAA"> I</span>
+### 风佑者 I
 
 <span style="color:#FFAA00">消耗85级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
@@ -121,7 +121,7 @@ sidebar_position: 6
 <span style="color:#AAAAAA">等级生效上限: 1</span><br>
 <span style="color:#AAAAAA">适用于: 靴子</span>
 
-### <span style="color:#FFFFFF">星月斩</span><span style="color:#AAAAAA"> I</span>
+### 星月斩 I
 
 <span style="color:#FFAA00">消耗85级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
@@ -132,14 +132,14 @@ sidebar_position: 6
 <span style="color:#AAAAAA">等级生效上限: 3</span><br>
 <span style="color:#AAAAAA">适用于: 近战武器</span>
 
-### <span style="color:#FF5555">新星爆发</span><span style="color:#AAAAAA"> I</span>
+### 新星爆发 I
 
 <span style="color:#FFAA00">消耗65级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
 <span style="color:#AAAAAA">攻击会</span><span style="color:#FFAA00">点燃目标3s</span><span style="color:#AAAAAA"> 且有</span><span style="color:#55FFFF">12.5%</span><span style="color:#AAAAAA">的概率</span><span style="color:#FFAA00">点燃其周围目标3s</span><br>
 <span style="color:#AAAAAA">适用于: 近战武器</span>
 
-### <span style="color:#AA0000">浴火者</span><span style="color:#AAAAAA"> I</span>
+### 浴火者 I
 
 <span style="color:#FFAA00">消耗80级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
@@ -154,7 +154,7 @@ sidebar_position: 6
 <span style="color:#AAAAAA">等级生效上限: 1</span><br>
 <span style="color:#AAAAAA">适用于: 头盔</span>
 
-### <span style="color:#00AAAA">制裁者</span><span style="color:#AAAAAA"> I</span>
+### 制裁者 I
 
 <span style="color:#FFAA00">消耗80级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
@@ -165,7 +165,7 @@ sidebar_position: 6
 <span style="color:#AAAAAA">等级生效上限: 3</span><br>
 <span style="color:#AAAAAA">适用于: 弩</span>
 
-### <span style="color:#00AAAA">审判者</span><span style="color:#AAAAAA"> I</span>
+### 审判者 I
 
 <span style="color:#FFAA00">消耗65级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
@@ -173,7 +173,7 @@ sidebar_position: 6
 <span style="color:#AAAAAA">等级生效上限: 5</span><br>
 <span style="color:#AAAAAA">适用于: 头盔</span>
 
-### <span style="color:#00AAAA">连锁打击</span><span style="color:#AAAAAA"> I</span>
+### 连锁打击 I
 
 <span style="color:#FFAA00">消耗100级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
@@ -183,7 +183,7 @@ sidebar_position: 6
 <span style="color:#AAAAAA">等级生效上限: 不限</span><br>
 <span style="color:#AAAAAA">适用于: 近战武器</span>
 
-### <span style="color:#55FFFF">跃升</span><span style="color:#AAAAAA"> I</span>
+### 跃升 I
 
 <span style="color:#FFAA00">消耗40级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
@@ -191,7 +191,7 @@ sidebar_position: 6
 <span style="color:#AAAAAA">等级生效上限: 3</span><br>
 <span style="color:#AAAAAA">适用于: 护腿</span>
 
-### <span style="color:#FFFFFF">失重</span><span style="color:#AAAAAA"> I</span>
+### 失重 I
 
 <span style="color:#FFAA00">消耗40级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
@@ -199,7 +199,7 @@ sidebar_position: 6
 <span style="color:#AAAAAA">等级生效上限: 3</span><br>
 <span style="color:#AAAAAA">适用于: 鞋子</span>
 
-### <span style="color:#AA0000">爆裂者</span><span style="color:#AAAAAA"> I</span>
+### 爆裂者 I
 
 <span style="color:#FFAA00">消耗120级</span><br>
 <span style="color:#AAAAAA">附魔后:</span><br>
