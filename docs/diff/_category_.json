@@ -1,0 +1,8 @@
+{
+  "label": "版本差异",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "与原版数据包的差异对照"
+  }
+}
