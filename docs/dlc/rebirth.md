@@ -177,80 +177,172 @@ sidebar_position: 1
 
 ---
 
-## 三、星界罗盘与塔罗牌
+## 三、星界罗盘
 
-### 星界罗盘
+<details>
+<summary>星界罗盘</summary>
 
 <font color="#FFFFFF">神迹牌</font><br><font color="#55FFFF">10K</font><font color="#AAAAAA"> 随机抽取 1 张塔罗牌</font>
 
-<font color="#AAAAAA">塔罗牌是「星界罗盘」的衍生牌，共 22 张：</font>
+**衍生牌：塔罗牌（22 张）**
 
+星界罗盘随机抽取 1 张塔罗牌，塔罗牌效果如下：
 
-### 愚者
+<details>
+<summary>愚者</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">丢弃最前面的两张牌，抽 4 张类型相同的牌</font><br><font color="#555555">按丢掉的这两张的类型各抽 2 张</font>
 
-### 魔术师
+</details>
+
+<details>
+<summary>魔术师</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">抽 6 张牌</font><br><font color="#555555">在法术、诅咒、陷阱中随机</font>
 
-### 女祭司
+</details>
+
+<details>
+<summary>女祭司</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得 2 本神话魔咒附魔书（完全随机）</font>
 
-### 皇后
+</details>
+
+<details>
+<summary>皇后</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得 3 张带有回响词条的图腾牌</font>
 
-### 皇帝
+</details>
+
+<details>
+<summary>皇帝</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得 1 张带有回响词条的王之宝库</font>
 
-### 教皇
+</details>
+
+<details>
+<summary>教皇</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得 100 级经验和一个灵魂收割器</font>
 
-### 恋人
+</details>
+
+<details>
+<summary>恋人</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得 10♥ 生命上限，获得 30 秒的生命恢复 I</font>
 
-### 战车
+</details>
+
+<details>
+<summary>战车</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">移动速度 +0.1、盔甲值 +4、盔甲韧性 +2、击退抗性 +1</font>
 
-### 力量
+</details>
+
+<details>
+<summary>力量</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得 5 点攻击伤害和 0.3 攻击速度</font>
 
-### 隐者
+</details>
+
+<details>
+<summary>隐者</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">下回合多抽 6 张牌并获得 30K</font>
 
-### 命运之轮
+</details>
+
+<details>
+<summary>命运之轮</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得一张好高骛远</font>
 
-### 正义
+</details>
+
+<details>
+<summary>正义</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得一张飞雷神，20 秒抗性提升 IV / 力量 IV / 生命恢复 II（PVP 禁用）</font>
 
-### 倒吊人
+</details>
+
+<details>
+<summary>倒吊人</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">受到 20♥ 真实伤害，抽 3 张神迹牌</font>
 
-### 死神
+</details>
+
+<details>
+<summary>死神</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得一张费用为 0Kmax 的时空崩塌</font>
 
-### 节制
+</details>
+
+<details>
+<summary>节制</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">保留本回合的 K 到下回合</font>
 
-### 恶魔
+</details>
+
+<details>
+<summary>恶魔</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">丢弃自身所有牌，每丢弃 7 张牌抽一张神迹牌</font>
 
-### 塔
+</details>
+
+<details>
+<summary>塔</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">随机获得 3 张带有回响词条的限制牌</font><br><font color="#555555">卡池：劫掠 / 宰鸡敬猴 / 过河拆桥 / 顺手牵羊 / 神之一手 / 重伤</font>
 
-### 星星
+</details>
+
+<details>
+<summary>星星</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">抽 3 张装备牌</font>
 
-### 月亮
+</details>
+
+<details>
+<summary>月亮</summary>
+
 <font color="#55FFFF">0Kmax</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">清除全场的所有负面效果和特殊负面效果</font>
 
-### 太阳
+</details>
+
+<details>
+<summary>太阳</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得 8Kmax、抽 2 张牌、抽 1 张神迹牌、恢复 10 颗心</font>
 
-### 审判
+</details>
+
+<details>
+<summary>审判</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得一张来日偿还</font>
 
-### 世界
+</details>
+
+<details>
+<summary>世界</summary>
+
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">抽两张塔罗牌</font>
+
+</details>
+
+</details>
 
 ---
 
