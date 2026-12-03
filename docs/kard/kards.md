@@ -15,72 +15,72 @@ description: 卡牌百科
 ### [<font color="#006aff">僵尸</font>] <font color="#FFAA00">1K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">僵尸</font><br>
-<font color="#AAAAAA">并为所有友方僵尸类生物增加词条</font><font color="#FF5555">[力量]</font>
+<font color="#AAAAAA">并为所有友方僵尸类生物增加词条</font><font color="#FF5555"><a href="/docs/kard/entry#力量" title="每级提供2点攻击伤害">[力量]</a></font>
 
 ### [<font color="#006aff">蜘蛛</font>] <font color="#FFAA00">1K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">蜘蛛</font><br>
-<font color="#AAAAAA">并为至多5只友方怪物增加词条</font><font color="#55FFFF">[疾速]</font>
+<font color="#AAAAAA">并为至多5只友方怪物增加词条</font><font color="#55FFFF"><a href="/docs/kard/entry#疾速" title="每级提供15%移动速度">[疾速]</a></font>
 
 ### [<font color="#006aff">骷髅</font>] <font color="#FFAA00">1K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">骷髅</font><br>
-<font color="#AAAAAA">并为至多5只友方骷髅类生物增加词条</font><font color="#FF5555">[燃烧]</font>
+<font color="#AAAAAA">并为至多5只友方骷髅类生物增加词条</font><font color="#FF5555"><a href="/docs/kard/entry#燃烧" title="1级时点燃目标0.5s 2级后每级额外点燃目标0.25s">[燃烧]</a></font>
 
 ### [<font color="#006aff">恼鬼</font>] <font color="#FFAA00">1K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">恼鬼</font><br>
-<font color="#AAAAAA">并为所有友方飞行生物增加词条</font><font color="#FF55FF">[传送]</font>
+<font color="#AAAAAA">并为所有友方飞行生物增加词条</font><font color="#FF55FF"><a href="/docs/kard/entry#传送" title="被攻击后随机传送到攻击者范围内">[传送]</a></font>
 
 ### [<font color="#006aff">末影螨</font>] <font color="#FFAA00">1K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">末影螨</font><br>
-<font color="#AAAAAA">并且每有2个末地怪物 为自身增加1级词条</font><font color="#AA00AA">[遗忆]</font>
+<font color="#AAAAAA">并且每有2个末地怪物 为自身增加1级词条</font><font color="#AA00AA"><a href="/docs/kard/entry#遗忆" title="攻击玩家有5%概率打乱其物品栏 每级提供5%概率">[遗忆]</a></font>
 
 ### [<font color="#006aff">剧毒蜘蛛</font>] <font color="#FFAA00">2K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">剧毒蜘蛛</font><br>
-<font color="#AAAAAA">并为至多5只友方怪物增加词条</font><font color="#00AA00">[剧毒]</font>
+<font color="#AAAAAA">并为至多5只友方怪物增加词条</font><font color="#00AA00"><a href="/docs/kard/entry#剧毒" title="1级时攻击目标有30%概率施加3s中毒1 2级后每级增加15%概率 每2级增加1s时间 每5级增加1级等级">[剧毒]</a></font>
 
 ### [<font color="#006aff">杀手兔</font>] <font color="#FFAA00">2K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤1只</font><font color="#FFAA00">体积增加的杀手兔</font><br>
-<font color="#AAAAAA">并为所有友方兔子增加2级词条</font><font color="#FF5555">[疾速]</font>
+<font color="#AAAAAA">并为所有友方兔子增加2级词条</font><font color="#FF5555"><a href="/docs/kard/entry#疾速" title="每级提供15%移动速度">[疾速]</a></font>
 
 ### [<font color="#006aff">蜜蜂</font>] <font color="#FFAA00">2K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">蜜蜂</font><br>
-<font color="#AAAAAA">并为所有友方蜜蜂生物增加词条</font><font color="#FF55FF">[传送]</font>
+<font color="#AAAAAA">并为所有友方蜜蜂生物增加词条</font><font color="#FF55FF"><a href="/docs/kard/entry#传送" title="被攻击后随机传送到攻击者范围内">[传送]</a></font>
 
 ### [<font color="#006aff">流浪者</font>] <font color="#FFAA00">2K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">流浪者</font><br>
-<font color="#AAAAAA">并为至多5只友方骷髅类生物增加词条</font><font color="#55FFFF">[极寒]</font>
+<font color="#AAAAAA">并为至多5只友方骷髅类生物增加词条</font><font color="#55FFFF"><a href="/docs/kard/entry#极寒" title="攻击附带5层永寒 2级后每级增加5层">[极寒]</a></font>
 
 ### [<font color="#006aff">溺尸</font>] <font color="#FFAA00">2k</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">携带三叉戟的溺尸</font><br>
-<font color="#AAAAAA">并为所有友方僵尸类生物增加词条</font><font color="#FF5555">[力量]</font>
+<font color="#AAAAAA">并为所有友方僵尸类生物增加词条</font><font color="#FF5555"><a href="/docs/kard/entry#力量" title="每级提供2点攻击伤害">[力量]</a></font>
 
 ### [<font color="#006aff">凋零骷髅</font>] <font color="#FFAA00">2K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">凋零骷髅</font><br>
-<font color="#AAAAAA">并为至多5只友方骷髅类生物增加词条</font><font color="#555555">[凋零]</font>
+<font color="#AAAAAA">并为至多5只友方骷髅类生物增加词条</font><font color="#555555"><a href="/docs/kard/entry#凋零" title="1级时攻击目标有30%概率施加3s凋零1 2级后每级增加15%概率 每2级增加1s时间 每5级增加1级等级">[凋零]</a></font>
 
 ### [<font color="#006aff">末影人</font>] <font color="#FFAA00">2K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">末影人</font><br>
-<font color="#AAAAAA">并且每有2个末地怪物 为自身增加1级词条</font><font color="#AA00AA">[遗忆]</font>
+<font color="#AAAAAA">并且每有2个末地怪物 为自身增加1级词条</font><font color="#AA00AA"><a href="/docs/kard/entry#遗忆" title="攻击玩家有5%概率打乱其物品栏 每级提供5%概率">[遗忆]</a></font>
 
 ### [<font color="#006aff">沼骸</font>] <font color="#FFAA00">2K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">沼骸</font><br>
-<font color="#AAAAAA">并为至多5只友方骷髅类生物增加词条</font><font color="#FF5555">[燃烧]</font>
+<font color="#AAAAAA">并为至多5只友方骷髅类生物增加词条</font><font color="#FF5555"><a href="/docs/kard/entry#燃烧" title="1级时点燃目标0.5s 2级后每级额外点燃目标0.25s">[燃烧]</a></font>
 
 ### [<font color="#006aff">苦力怕</font>] <font color="#FFAA00">2K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">苦力怕</font><br>
-<font color="#AAAAAA">并为所有友方苦力怕增加词条</font><font color="#55FFFF">[疾速]</font>
+<font color="#AAAAAA">并为所有友方苦力怕增加词条</font><font color="#55FFFF"><a href="/docs/kard/entry#疾速" title="每级提供15%移动速度">[疾速]</a></font>
 
 ### [<font color="#006aff">旋风人</font>] <font color="#FFAA00">3K</font>
 <font color="#5555FF">基本牌</font><br>
@@ -97,17 +97,17 @@ description: 卡牌百科
 ### [<font color="#006aff">疣猪兽</font>] <font color="#FFAA00">3K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">疣猪兽</font><br>
-<font color="#AAAAAA">并且每有2个友方怪物 为自身增加1级词条</font><font color="#FFFF55">[击退]</font>
+<font color="#AAAAAA">并且每有2个友方怪物 为自身增加1级词条</font><font color="#FFFF55"><a href="/docs/kard/entry#击退" title="每级提供0.2的击退属性">[击退]</a></font>
 
 ### [<font color="#006aff">烈焰人</font>] <font color="#FFAA00">3K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">烈焰人</font><br>
-<font color="#AAAAAA">并为所有友方烈焰人增加词条</font><font color="#FFFFFF">[装甲]</font>
+<font color="#AAAAAA">并为所有友方烈焰人增加词条</font><font color="#FFFFFF"><a href="/docs/kard/entry#装甲" title="每级提供2点护甲值">[装甲]</a></font>
 
 ### [<font color="#006aff">猪灵</font>] <font color="#FFAA00">3k</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">穿着金套的猪灵</font><br>
-<font color="#AAAAAA">并为友方猪灵类生物增加词条[屹立]</font>
+<font color="#AAAAAA">并为友方猪灵类生物增加词条<a href="/docs/kard/entry#屹立" title="每级提供10%击退抗性">[屹立]</a></font>
 
 ### [<font color="#006aff">小幻翼</font>] <font color="#FFAA00">3k</font>
 <font color="#5555FF">基本牌</font><br>
@@ -117,7 +117,7 @@ description: 卡牌百科
 ### [<font color="#006aff">恶魂</font>] <font color="#FFAA00">3k</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">体积缩小的恶魂</font><br>
-<font color="#AAAAAA">每有2只友方怪物 其获得1级词条</font><font color="#FF5555">[威慑]</font>
+<font color="#AAAAAA">每有2只友方怪物 其获得1级词条</font><font color="#FF5555"><a href="/docs/kard/entry#威慑" title="4.5格范围内敌人攻速降低30% 每级增加10%">[威慑]</a></font>
 
 ### [<font color="#006aff">无人机</font>] <font color="#FFAA00">3K</font>
 <font color="#5555FF">基本牌</font><br>
@@ -127,27 +127,27 @@ description: 卡牌百科
 ### [<font color="#006aff">卫道士</font>] <font color="#FFAA00">3K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">卫道士</font><br>
-<font color="#AAAAAA">并且每有2个友方怪物 为自身增加1级词条</font><font color="#FF5555">[燃烧]</font>
+<font color="#AAAAAA">并且每有2个友方怪物 为自身增加1级词条</font><font color="#FF5555"><a href="/docs/kard/entry#燃烧" title="1级时点燃目标0.5s 2级后每级额外点燃目标0.25s">[燃烧]</a></font>
 
 ### [<font color="#006aff">女巫</font>] <font color="#FFAA00">4K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">女巫</font><br>
-<font color="#AAAAAA">并为至多2只友方女巫生物增加词条</font><font color="#FF55FF">[牧师]</font>
+<font color="#AAAAAA">并为至多2只友方女巫生物增加词条</font><font color="#FF55FF"><a href="/docs/kard/entry#牧师" title="为范围内友方生物提供每秒等同于等级的治疗">[牧师]</a></font>
 
 ### [<font color="#006aff">蛮兵</font>] <font color="#FFAA00">5K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">蛮兵</font><br>
-<font color="#AAAAAA">并为友方猪灵类生物增加词条[屹立]</font>
+<font color="#AAAAAA">并为友方猪灵类生物增加词条<a href="/docs/kard/entry#屹立" title="每级提供10%击退抗性">[屹立]</a></font>
 
 ### [<font color="#006aff">远古守卫者</font>] <font color="#FFAA00">8K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">远古守卫者</font><br>
-<font color="#AAAAAA">每有2只友方怪物 其获得1级词条</font><font color="#FF5555">[威慑]</font>
+<font color="#AAAAAA">每有2只友方怪物 其获得1级词条</font><font color="#FF5555"><a href="/docs/kard/entry#威慑" title="4.5格范围内敌人攻速降低30% 每级增加10%">[威慑]</a></font>
 
 ### [<font color="#006aff">北极熊</font>] <font color="#FFAA00">3K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">北极熊</font><br>
-<font color="#AAAAAA">并为至多5只友方怪物增加词条</font><font color="#55FFFF">[极寒]</font>
+<font color="#AAAAAA">并为至多5只友方怪物增加词条</font><font color="#55FFFF"><a href="/docs/kard/entry#极寒" title="攻击附带5层永寒 2级后每级增加5层">[极寒]</a></font>
 
 ### [<font color="#006aff">旋风骑士</font>] <font color="#FFAA00">6K</font>
 <font color="#5555FF">基本牌</font><br>
@@ -158,12 +158,12 @@ description: 卡牌百科
 ### [<font color="#006aff">焦骸</font>] <font color="#FFAA00">2K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">焦骸</font><br>
-<font color="#AAAAAA">并为至多5只友方骷髅类生物增加词条</font><font color="#FF5555">[燃烧]</font>
+<font color="#AAAAAA">并为至多5只友方骷髅类生物增加词条</font><font color="#FF5555"><a href="/docs/kard/entry#燃烧" title="1级时点燃目标0.5s 2级后每级额外点燃目标0.25s">[燃烧]</a></font>
 
 ### [<font color="#006aff">长矛兵</font>] <font color="#FFAA00">3K</font>
 <font color="#5555FF">基本牌</font><br>
 <font color="#AAAAAA">召唤一只</font><font color="#FFAA00">拿着长矛的尸壳</font><br>
-<font color="#AAAAAA">每有2只友方怪物 其获得1级词条</font><font color="#55FFFF">[疾速]</font>
+<font color="#AAAAAA">每有2只友方怪物 其获得1级词条</font><font color="#55FFFF"><a href="/docs/kard/entry#疾速" title="每级提供15%移动速度">[疾速]</a></font>
 
 ## <font color="#00b050">**军团牌**</font>
 
@@ -173,7 +173,7 @@ description: 卡牌百科
 <font color="#00AA00">军团牌</font><br>
 <font color="#AAAAAA">于每个友方怪物身上召唤1只</font><font color="#FFAA00">末影螨</font><br>
 <font color="#AAAAAA">每生成5只末影螨 为即将生成的每只末影螨随机添加以下词条之一</font><br>
-<font color="#55FFFF">[疾速] </font><font color="#FFFFFF">[装甲] </font><font color="#FF5555">[力量]</font><br>
+<font color="#55FFFF"><a href="/docs/kard/entry#疾速" title="每级提供15%移动速度">[疾速]</a> </font><font color="#FFFFFF">[装甲] </font><font color="#FF5555">[力量]</font><br>
 <font color="#AAAAAA">每次至多生成30只</font>
 
 ### [<font color="#00b050">蜂拥而至</font>] <font color="#FFAA00">4K</font>
@@ -1192,7 +1192,7 @@ description: 卡牌百科
 
 ### [<span style="background:#000000"><font color="#f2f2f2">胜利号角</font></span>] <font color="#FFAA00">4K</font>
 <font color="#FFFFFF">神迹牌</font><br>
-<font color="#AAAAAA">立刻为场上友方怪物添加3级词条</font><font color="#FF5555">[力量]</font><font color="#AAAAAA">与1级词条</font><font color="#55FFFF">[疾速]</font>
+<font color="#AAAAAA">立刻为场上友方怪物添加3级词条</font><font color="#FF5555">[力量]</font><font color="#AAAAAA">与1级词条</font><font color="#55FFFF"><a href="/docs/kard/entry#疾速" title="每级提供15%移动速度">[疾速]</a></font>
 
 ### [<span style="background:#000000"><font color="#f2f2f2">禁法结界</font></span>] <font color="#FFAA00">4K</font>
 <font color="#FFFFFF">神迹牌</font><br>
@@ -1236,15 +1236,15 @@ description: 卡牌百科
 <font color="#AAAAAA">召唤1只生命值为</font><font color="#FF5555">15♥</font><font color="#AAAAAA">的</font><font color="#FFAA00">监守者</font><br>
 <font color="#AAAAAA">敌方</font><font color="#FFAA00">每有1名存活玩家 </font><font color="#AAAAAA">提升坚守者生命值</font><font color="#FF5555">10♥</font><br>
 <font color="#AAAAAA">且为坚守者随机提供1级普通词条:</font><br>
-<font color="#55FFFF">[疾速]</font><font color="#FFFFFF">[护佑]</font><font color="#FF5555">[力量]</font><font color="#FFFFFF">[装甲]</font><font color="#FFFF55">[击退]</font><font color="#FFFFFF">[屹立]</font><br>
+<font color="#55FFFF"><a href="/docs/kard/entry#疾速" title="每级提供15%移动速度">[疾速]</a></font><font color="#FFFFFF">[护佑]</font><font color="#FF5555">[力量]</font><font color="#FFFFFF">[装甲]</font><font color="#FFFF55">[击退]</font><font color="#FFFFFF">[屹立]</font><br>
 <font color="#AAAAAA">敌方</font><font color="#FFAA00">每有2名存活玩家</font><br>
 <font color="#AAAAAA">为坚守者随机提供1级稀有词条:</font><br>
-<font color="#00AA00">[剧毒]</font><font color="#555555">[凋零]</font><font color="#FF5555">[威慑]</font><font color="#55FFFF">[极寒]</font><font color="#FF5555">[燃烧]</font><br>
+<font color="#00AA00"><a href="/docs/kard/entry#剧毒" title="1级时攻击目标有30%概率施加3s中毒1 2级后每级增加15%概率 每2级增加1s时间 每5级增加1级等级">[剧毒]</a></font><font color="#555555">[凋零]</font><font color="#FF5555">[威慑]</font><font color="#55FFFF">[极寒]</font><font color="#FF5555">[燃烧]</font><br>
 <font color="#AAAAAA">敌方</font><font color="#FFAA00">每有3名存活玩家</font><br>
 <font color="#AAAAAA">为坚守者随机提供1级特殊词条:</font><br>
-<font color="#FFFFFF">[羽落]</font><font color="#FF55FF">[传送]</font><font color="#FFAA00">[牧师]</font><font color="#AA00AA">[遗忆]</font><br>
+<font color="#FFFFFF"><a href="/docs/kard/entry#羽落" title="免疫摔落伤害">[羽落]</a></font><font color="#FF55FF">[传送]</font><font color="#FFAA00">[牧师]</font><font color="#AA00AA">[遗忆]</font><br>
 <font color="#AAAAAA">敌方</font><font color="#FFAA00">每有5名存活玩家</font><br>
-<font color="#AAAAAA">为坚守者提供1级</font><font color="#AA0000">[诸神黄昏]</font>
+<font color="#AAAAAA">为坚守者提供1级</font><font color="#AA0000"><a href="/docs/kard/entry#诸神黄昏" title="周围玩家每拥有1把神器获得50%攻击伤害 20%击退抗性 10点护甲值">[诸神黄昏]</a></font>
 
 ### [<span style="background:#000000"><font color="#f2f2f2">来日偿还</font></span>] <font color="#FFAA00">5Kmax</font>
 <font color="#FFFFFF">神迹牌</font><br>
