@@ -43,78 +43,154 @@ sidebar_position: 1
 
 ### 登神长阶
 
-<font color="#AAAAAA"><b>原版</b>：在本局游戏内<br>你每击杀1个生物使你的近战伤害增加0.75%<br>该效果可无限叠加</font><br>
-<font color="#FFAA00"><b>重生</b>：在本局游戏内<br>你每击杀1个生物使你的近战伤害增加0.75%<br>该效果可叠加 上限300%<br>达到150%（200层）：生命恢复II 伤害吸收V 力量II<br>达到300%（400层）：生命恢复IV 伤害吸收X 力量IV<br>使用过禁字决后无法选择本天赋<br>若已使用过禁字启封，选择本天赋后其抽取概率清零<br>困难模式下 敌方回合结束时<br>若本回合使用的[军团牌][基本牌]不超过5张 /</font>
+<font color="#AAAAAA"><b>原版</b></font>
+
+<font color="#AAAAAA">在本局游戏内</font><br><font color="#FFAA00">你每击杀1个生物</font><font color="#AAAAAA">使你的</font><font color="#FFAA00">近战伤害增加0</font><font color="#FFAA00">.75%<br></font><font color="#555555">该效果可无限叠加</font>
+
+<font color="#FFAA00"><b>重生</b></font>
+
+<font color="#AAAAAA">在本局游戏内</font><br><font color="#FFAA00">你每击杀1个生物</font><font color="#AAAAAA">使你的</font><font color="#FFAA00">近战伤害增加</font><font color="#FFAA00">0.75%<br></font><font color="#555555">该效果可叠加 上限300%<br>达到150%（200层）：生命恢复II 伤害吸收V 力量II</font><font color="#AA0000"><br>达到300%（400层）：生命恢复IV 伤害吸收X 力量IV<br>使用过禁字决后无法选择本天赋<br>若已使用过禁字启封，选择本天赋后其抽取概率清零</font><br><font color="#FF5555">困难模式下 敌方回合结束时</font><br><font color="#AAAAAA">若本回合使用的[军团牌][基本牌]不超过5张</font><br><font color="#FFAA00">层数 +20</font>
 
 ### 火力支援
 
-<font color="#AAAAAA"><b>原版</b>：在本局游戏内<br>你每使用弩击杀生物 增加4%弩填装速度<br>该效果可无限叠加</font><br>
-<font color="#FFAA00"><b>重生</b>：在本局游戏内<br>你每使用弩击杀生物 增加5%弩填装速度<br>该效果可叠加 上限500%<br>困难模式下 敌方回合结束时<br>若本回合使用的[军团牌][基本牌]不超过5张<br>层数 +10</font>
+<font color="#AAAAAA"><b>原版</b></font>
+
+<font color="#AAAAAA">在本局游戏内</font><br><font color="#FFAA00">你每使用弩击杀生物</font><font color="#FFAA00"> </font><font color="#FFAA00">增加4</font><font color="#FFAA00">%</font><font color="#FFAA00">弩填装速度</font><br><font color="#555555">该效果可无限叠加</font>
+
+<font color="#FFAA00"><b>重生</b></font>
+
+<font color="#AAAAAA">在本局游戏内</font><br><font color="#FFAA00">你每使用弩击杀生物</font><font color="#FFAA00"> </font><font color="#FFAA00">增加5</font><font color="#FFAA00">%</font><font color="#FFAA00">弩填装速度</font><br><font color="#555555">该效果可叠加 上限500%</font><br><font color="#FF5555">困难模式下 敌方回合结束时</font><br><font color="#AAAAAA">若本回合使用的[军团牌][基本牌]不超过5张</font><br><font color="#FFAA00">层数 +10</font>
 
 ### 恶魔契约
 
-<font color="#AAAAAA"><b>原版</b>：友方回合开始时<br>对你造成最大生命值的8%的真实伤害<br>然后抽3张牌额外+5K<br><br>你死后 恶魔会拿走你的掉落物</font><br>
-<font color="#FFAA00"><b>重生</b>：友方回合开始时<br>对你造成最大生命值的8%的真实伤害<br>然后抽3张牌额外+8K<br><br><br>困难模式改为 12% 真实伤害<br>抽8张牌<br>+15K<br><br>你死后 恶魔会拿走你的掉落物</font>
+<font color="#AAAAAA"><b>原版</b></font>
+
+<font color="#AAAAAA">友方回合开始时</font><br><font color="#FF5555">对你造成最大生命值的8</font><font color="#FF5555">%</font><font color="#FF5555">的真实伤害</font><br><font color="#FFAA00">然后抽3张牌额外</font><font color="#FFAA00">+</font><font color="#FFAA00">5K</font><br><font color="#AA00AA">你死后</font><font color="#AA00AA"> </font><font color="#AA00AA">恶魔会拿走你的掉落物</font>
+
+<font color="#FFAA00"><b>重生</b></font>
+
+<font color="#AAAAAA">友方回合开始时</font><br><font color="#FF5555">对你造成最大生命值的8</font><font color="#FF5555">%</font><font color="#FF5555">的真实伤害</font><br><font color="#FFAA00">然后抽3张牌额外</font><font color="#FFAA00">+</font><font color="#FFAA00">8K</font><br><br><font color="#AA0000">困难模式改为 12% 真实伤害 / 抽8张牌 / +15K</font><br><font color="#AA00AA">你死后</font><font color="#AA00AA"> </font><font color="#AA00AA">恶魔会拿走你的掉落物</font>
 
 ### 共生
 
-<font color="#AAAAAA"><b>原版</b>：每个回合开始时<br>计算你的生命值与队伍中生命值最高的玩家的差值<br>获得等量的生命恢复<br>受重伤影响<br><br>但你的生命值将不能再高于场上生命值最高的队友<br>且任意队友死亡后你也会死亡</font><br>
-<font color="#FFAA00"><b>重生</b>：每个回合开始时<br>计算你的生命值与队伍中生命值最高的玩家的差值<br>获得等量的生命恢复<br>受重伤影响<br><br>敌方回合结束后 所有友方玩家恢复6♥<br>困难模式改为12♥<br><br>但你的生命值将不能再高于场上生命值最高的队友<br>且任意队友死亡后你也会死亡</font>
+<font color="#AAAAAA"><b>原版</b></font>
+
+<font color="#AAAAAA">每个回合开始时</font><br><font color="#FFAA00">计算你的生命值与队伍中生命值最高的玩家的差值</font><br><font color="#55FF55">获得等量的生命恢复</font><br><font color="#555555">受重伤影响</font><br><font color="#FF5555">但你的生命值将不能再高于场上生命值最高的队友</font><br><font color="#FF5555">且任意队友死亡后你也会死亡</font>
+
+<font color="#FFAA00"><b>重生</b></font>
+
+<font color="#AAAAAA">每个回合开始时</font><br><font color="#FFAA00">计算你的生命值与队伍中生命值最高的玩家的差值</font><br><font color="#55FF55">获得等量的生命恢复</font><br><font color="#555555">受重伤影响</font><br><font color="#AAAAAA">敌方回合结束后 所有友方玩家恢复</font><font color="#55FF55">6♥</font><br><font color="#AA0000">困难模式改为</font><font color="#AA0000">12♥</font><br><font color="#FF5555">但你的生命值将不能再高于场上生命值最高的队友</font><br><font color="#FF5555">且任意队友死亡后你也会死亡</font>
 
 ### 电表倒转
 
-<font color="#AAAAAA"><b>原版</b>：在本局游戏内<br>你每次使用费用大于等于3的卡牌时获得 1K/2K/4K [50%/35%/15%]</font><br>
-<font color="#FFAA00"><b>重生</b>：在本局游戏内<br>你每次使用费用大于等于3的卡牌时获得 1K/2K/4K [80%/50%/35% 可叠加]<br>使用费用大于等于10的卡牌时，上述概率翻倍</font>
+<font color="#AAAAAA"><b>原版</b></font>
+
+<font color="#AAAAAA">在本局游戏内</font><br><font color="#AAAAAA">你每次使用</font><font color="#FFAA00">费用大于等于3的卡牌</font><font color="#AAAAAA">时获得</font><font color="#AAAAAA"> </font><font color="#FFAA00">1K</font><font color="#FFAA00">/</font><font color="#FFAA00">2K</font><font color="#FFAA00">/</font><font color="#FFAA00">4K</font><font color="#FFAA00"> </font><font color="#00AAAA">[50%/35%/15%]</font>
+
+<font color="#FFAA00"><b>重生</b></font>
+
+<font color="#AAAAAA">在本局游戏内</font><br><font color="#AAAAAA">你每次使用</font><font color="#FFAA00">费用大于等于3的卡牌</font><font color="#AAAAAA">时获得</font><font color="#AAAAAA"> </font><font color="#FFAA00">1K</font><font color="#FFAA00">/</font><font color="#FFAA00">2K</font><font color="#FFAA00">/</font><font color="#FFAA00">4K</font><font color="#FFAA00"> </font><font color="#00AAAA">[80%/50%/35% 可叠加]<br>使用费用大于等于10的卡牌时，上述概率翻倍</font>
 
 ### 励兵秣马
 
-<font color="#AAAAAA"><b>原版</b>：在本局游戏内<br>你每花费15K<br>就+1攻击伤害+1护甲值+0.5♥最大生命值</font><br>
-<font color="#FFAA00"><b>重生</b>：在本局游戏内<br>你每花费15K<br>就+1攻击力+1护甲值+1♥最大生命值+1盔甲韧性</font>
+<font color="#AAAAAA"><b>原版</b></font>
+
+<font color="#AAAAAA">在本局游戏内</font><br><font color="#FFAA00">你每花费15K</font><br><font color="#AAAAAA">就</font><font color="#FFAA00">+</font><font color="#FFAA00">1攻击伤害</font><font color="#FFAA00">+</font><font color="#FFAA00">1护甲值</font><font color="#FFAA00">+0.5♥</font><font color="#FFAA00">最大生命值</font>
+
+<font color="#FFAA00"><b>重生</b></font>
+
+<font color="#AAAAAA">在本局游戏内<br></font><font color="#FFAA00">你每花费15K<br></font><font color="#FFAA00">就</font><font color="#FFAA00">+1攻击力</font><font color="#FFAA00">+1护甲值</font><font color="#FFAA00">+1♥最大生命值</font><font color="#FFAA00">+1盔甲韧性</font>
 
 ### 透支未来
 
-<font color="#AAAAAA"><b>原版</b>：获得30Kmax 抽5张牌 +150级经验值<br>在本局游戏内你的Kmax不再在友方回合开始时增加</font><br>
-<font color="#FFAA00"><b>重生</b>：获得X点Kmax 抽7张牌 +5&#42;总回合数级经验值<br>（X = 每回合Kmax增加数×7）<br>在本局游戏内你的Kmax不再在友方回合开始时增加</font>
+<font color="#AAAAAA"><b>原版</b></font>
+
+<font color="#FFAA00">获得30Kmax</font><font color="#FFAA00"> </font><font color="#FFAA00">抽5张牌</font><font color="#FFAA00"> +</font><font color="#FFAA00">150级经验值</font><br><font color="#AAAAAA">在本局游戏内</font><font color="#FF5555">你的Kmax不再在友方回合开始时增加</font>
+
+<font color="#FFAA00"><b>重生</b></font>
+
+<font color="#FFAA00">获得X点Kmax</font><font color="#FFAA00"> </font><font color="#FFAA00">抽7张牌</font><font color="#FFAA00"> +</font><font color="#FFAA00">5*总回合数级经验值</font><br><font color="#AAAAAA">（X = 每回合Kmax增加数×7）<br></font><font color="#AAAAAA">在本局游戏内</font><font color="#FF5555">你的Kmax不再在友方回合开始时增加</font>
 
 ### 守护者
 
-<font color="#AAAAAA"><b>原版</b>：你立即穿戴全套拥有绑定诅咒且全套抗性提升仅有3的下界合金盔甲<br>且不会成为诅咒护甲的选中目标<br>但在本局游戏内无法使用卡牌<br>并且永久拥有 "重伤"</font><br>
-<font color="#FFAA00"><b>重生</b>：你立即穿戴全套拥有绑定诅咒且全套抗性提升仅有4的下界合金盔甲<br>且不会成为诅咒护甲的选中目标<br>但在本局游戏内无法使用卡牌<br>并且永久拥有 "重伤"<br>每回合开始时 恢复8♥ 并将你的费用均分给队友</font>
+<font color="#AAAAAA"><b>原版</b></font>
+
+<font color="#AAAAAA">你立即穿戴全套拥有</font><font color="#FF5555">绑定诅咒且全套抗性提升仅有3</font><font color="#AAAAAA">的</font><font color="#FFAA00">下界合金盔甲</font><br><font color="#AAAAAA">且</font><font color="#FFAA00">不会成为诅咒护甲的选中目标</font><br><font color="#AAAAAA">但在本局游戏内</font><font color="#FF5555">无法使用卡牌</font><br><font color="#FF5555">并且永久拥有</font><font color="#FF5555"> "</font><font color="#FF5555">重伤</font><font color="#FF5555">"</font>
+
+<font color="#FFAA00"><b>重生</b></font>
+
+<font color="#AAAAAA">你立即穿戴全套拥有</font><font color="#FF5555">绑定诅咒且全套抗性提升仅有4</font><font color="#AAAAAA">的</font><font color="#FFAA00">下界合金盔甲</font><br><font color="#AAAAAA">且</font><font color="#FFAA00">不会成为诅咒护甲的选中目标</font><br><font color="#AAAAAA">但在本局游戏内</font><font color="#FF5555">无法使用卡牌</font><br><font color="#FF5555">并且永久拥有</font><font color="#FF5555"> "</font><font color="#FF5555">重伤</font><font color="#FF5555">"</font><br><font color="#AAAAAA">每回合开始时 </font><font color="#55FF55">恢复8♥</font><font color="#AAAAAA"> 并将你的费用均分给队友</font>
 
 ### 终焉之行
 
-<font color="#AAAAAA"><b>原版</b>：在本局游戏内 友方回合结束时<br>造成5♥破甲伤害分配至所有敌方玩家<br>友方回合内每次使用卡牌都有30%概率使伤害提升0.5♥</font><br>
-<font color="#FFAA00"><b>重生</b>：在本局游戏内 友方回合结束时<br>造成4♥破甲伤害分配至所有敌方玩家<br>友方回合内每次使用卡牌时使伤害提升0.5♥/1♥/1.5♥<br>[60%/45%/30% 可叠加]</font>
+<font color="#AAAAAA"><b>原版</b></font>
+
+<font color="#AAAAAA">在本局游戏内</font><font color="#AAAAAA"> </font><font color="#AAAAAA">友方回合结束时</font><br><font color="#AAAAAA">造成</font><font color="#FFAA00">5♥</font><font color="#FFAA00">破甲伤害</font><font color="#AAAAAA">分配至所有敌方玩家</font><br><font color="#AAAAAA">友方回合内每次</font><font color="#FFAA00">使用卡牌</font><font color="#AAAAAA">都有</font><font color="#00AAAA">30%</font><font color="#00AAAA">概率</font><font color="#AAAAAA">使</font><font color="#FFAA00">伤害提升0</font><font color="#FFAA00">.5♥</font>
+
+<font color="#FFAA00"><b>重生</b></font>
+
+<font color="#AAAAAA">在本局游戏内 </font><font color="#55FF55">友方回合结束时</font><font color="#AAAAAA"><br>造成</font><font color="#FFAA00">4♥破甲伤害</font><font color="#AAAAAA">分配至所有敌方玩家<br></font><font color="#AAAAAA">友方回合内每次</font><font color="#FFAA00">使用卡牌时</font><font color="#AAAAAA">使伤害提升</font><font color="#FFAA00">0.5♥/1♥/1.5♥</font><br><font color="#00AAAA">[60%/45%/30% 可叠加]</font>
 
 ### 永远忠诚
 
-<font color="#AAAAAA"><b>原版</b>：在本局游戏内<br>友方生物死后你有6%的概率抽1张牌</font><br>
-<font color="#FFAA00"><b>重生</b>：在本局游戏内<br>友方生物死后你有12%的概率抽1张牌</font>
+<font color="#AAAAAA"><b>原版</b></font>
+
+<font color="#AAAAAA">在本局游戏内</font><br><font color="#FF5555">友方生物死后</font><font color="#FFAA00">你有6</font><font color="#FFAA00">%</font><font color="#FFAA00">的概率抽1张牌</font>
+
+<font color="#FFAA00"><b>重生</b></font>
+
+<font color="#AAAAAA">在本局游戏内</font><br><font color="#FF5555">友方生物死后</font><font color="#FFAA00">你有12</font><font color="#FFAA00">%</font><font color="#FFAA00">的概率抽1张牌</font>
 
 ### 穷兵黩武
 
-<font color="#AAAAAA"><b>原版</b>：在本局游戏内 友方回合结束时<br>若你本回合使用的卡牌小于5张<br>下个回合开始时额外抽3张牌</font><br>
-<font color="#FFAA00"><b>重生</b>：在本局游戏内 友方回合结束时<br>若你本回合使用的卡牌小于5张<br>下个回合开始时额外抽3张牌<br>困难模式改为 6 张</font>
+<font color="#AAAAAA"><b>原版</b></font>
+
+<font color="#AAAAAA">在本局游戏内</font><font color="#AAAAAA"> </font><font color="#AAAAAA">友方回合结束时</font><br><font color="#AAAAAA">若你本回合使用的</font><font color="#FFAA00">卡牌小于5张</font><br><font color="#AAAAAA">下个回合开始时</font><font color="#FFAA00">额外抽3张牌</font>
+
+<font color="#FFAA00"><b>重生</b></font>
+
+<font color="#AAAAAA">在本局游戏内</font><font color="#AAAAAA"> </font><font color="#AAAAAA">友方回合结束时</font><br><font color="#AAAAAA">若你本回合使用的</font><font color="#FFAA00">卡牌小于5张</font><br><font color="#AAAAAA">下个回合开始时</font><font color="#FFAA00">额外抽3张牌</font><br><font color="#AA0000">困难模式改为 6 张</font>
 
 ### 图腾战士
 
-<font color="#AAAAAA"><b>原版</b>：根据场上所有的图腾数量获得攻击力加成<br>触发友方图腾回合类效果时 你再触发一次</font><br>
-<font color="#FFAA00"><b>重生</b>：根据场上所有的图腾数量获得攻击力加成<br>场上有图腾死亡时 永久+2攻击力</font>
+<font color="#AAAAAA"><b>原版</b></font>
+
+<font color="#AAAAAA">根据场上</font><font color="#FFAA00">所有的图腾数量</font><font color="#AAAAAA">获得</font><font color="#FFAA00">攻击力加成</font><br><font color="#AAAAAA">触发</font><font color="#55FF55">友方图腾</font><font color="#FFAA00">回合类效果</font><font color="#AAAAAA">时</font><font color="#AAAAAA"> </font><font color="#AAAAAA">你</font><font color="#FFAA00">再触发一次</font>
+
+<font color="#FFAA00"><b>重生</b></font>
+
+<font color="#AAAAAA">根据场上所有的图腾数量获得攻击力加成<br></font><font color="#AAAAAA">场上有图腾死亡时 </font><font color="#FFAA00">永久+2攻击力</font>
 
 ### 虚空形态
 
-<font color="#AAAAAA"><b>原版</b>：每个友方回合你可以免费打出前2张牌<br>每10个回合可以额外免费打出1张牌</font><br>
-<font color="#FFAA00"><b>重生</b>：每个友方回合你可以免费打出前2张牌<br>每10个回合可以额外免费打出1张牌<br>每个友方回合开始时 获得1张随机牌并赋予[回响]<br>困难模式时改为2张</font>
+<font color="#AAAAAA"><b>原版</b></font>
+
+<font color="#AAAAAA">每个</font><font color="#55FF55">友方回合</font><font color="#AAAAAA">你可以</font><font color="#FFAA00">免费打出前2张牌</font><br><font color="#AAAAAA">每10个回合可以</font><font color="#FFAA00">额外</font><font color="#AAAAAA">免费打出1张牌</font>
+
+<font color="#FFAA00"><b>重生</b></font>
+
+<font color="#AAAAAA">每个</font><font color="#55FF55">友方回合</font><font color="#AAAAAA">你可以</font><font color="#FFAA00">免费打出前2张牌</font><br><font color="#AAAAAA">每10个回合可以</font><font color="#FFAA00">额外</font><font color="#AAAAAA">免费打出1张牌</font><font color="#AAAAAA"><br>每个</font><font color="#55FF55">友方回合</font><font color="#AAAAAA">开始时 </font><font color="#AA00AA">获得1张随机牌并赋予[回响]</font><br><font color="#FF5555">困难模式时改为2张</font>
 
 ### 回响形态
 
-<font color="#AAAAAA"><b>原版</b>：每2个友方回合第1次打出牌时再获得1张免费的相同卡牌<br>该卡牌在回合结束时会被移除</font><br>
-<font color="#FFAA00"><b>重生</b>：每个友方回合第1次打出牌时再获得1张免费的相同卡牌<br>该卡牌在回合结束时会被移除<br>禁字启封、「复制」、塔罗牌无法被复制（不消耗次数）</font>
+<font color="#AAAAAA"><b>原版</b></font>
+
+<font color="#AAAAAA">每2个</font><font color="#55FF55">友方回合</font><font color="#FFAA00">第1次打出牌时再获得1张免费的相同卡牌</font><br><font color="#AAAAAA">该卡牌在</font><font color="#FF5555">回合结束时会被移除</font>
+
+<font color="#FFAA00"><b>重生</b></font>
+
+<font color="#AAAAAA">每个</font><font color="#55FF55">友方回合</font><font color="#FFAA00">第1次打出牌时再获得1张免费的相同卡牌</font><br><font color="#AAAAAA">该卡牌在</font><font color="#FF5555">回合结束时会被移除</font><font color="#555555"><br>禁字启封、「复制」、塔罗牌无法被复制（不消耗次数）</font>
 
 ### 铁匠
 
-<font color="#AAAAAA"><b>原版</b>：每3回合获得1张[整修] 每5回合获得1张[重铸]<br>你抽取非装备牌时 有20%的概率改为抽取装备牌</font><br>
-<font color="#FFAA00"><b>重生</b>：每2个友方回合获得1张[整修] 每3个友方回合获得1张[重铸]<br>你抽取非装备牌时 有15%的概率改为抽取装备牌</font>
+<font color="#AAAAAA"><b>原版</b></font>
+
+<font color="#AAAAAA">每3回合获得1张</font><font color="#FF55FF">[</font><font color="#FF55FF">整修</font><font color="#FF55FF">]</font><font color="#AAAAAA"> </font><font color="#AAAAAA">每5回合获得1张</font><font color="#FF55FF">[</font><font color="#FF55FF">重铸</font><font color="#FF55FF">]<br></font><font color="#AAAAAA">你抽取非装备牌时</font><font color="#AAAAAA"> </font><font color="#AAAAAA">有</font><font color="#00AAAA">20%</font><font color="#AAAAAA">的概率改为抽取装备牌</font>
+
+<font color="#FFAA00"><b>重生</b></font>
+
+<font color="#AAAAAA">每2个友方回合获得1张</font><font color="#FF55FF">[</font><font color="#FF55FF">整修</font><font color="#FF55FF">]</font><font color="#AAAAAA"> </font><font color="#AAAAAA">每3个友方回合获得1张</font><font color="#FF55FF">[</font><font color="#FF55FF">重铸</font><font color="#FF55FF">]<br></font><font color="#AAAAAA">你抽取非装备牌时</font><font color="#AAAAAA"> </font><font color="#AAAAAA">有</font><font color="#00AAAA">15%</font><font color="#AAAAAA">的概率改为抽取装备牌</font>
+
 
 ---
 
@@ -137,12 +213,12 @@ sidebar_position: 1
 
 ### 赌徒
 
-<font color="#AAAAAA">在本局游戏内</font><font color="#AAAAAA"><br></font><font color="#AAAAAA">每个友方回合开始获得 </font><font color="#FFAA00">2 张[赌命]</font><font color="#FF5555"><br>困难模式改为 4 张</font><font color="#AAAAAA"><br></font><font color="#FFAA00">使用[赌命]并获胜时，随机抽 3 张牌（任意类型）+ 25 级经验</font>
+<font color="#AAAAAA">在本局游戏内</font><br><font color="#AAAAAA">每个友方回合开始获得 </font><font color="#FFAA00">2 张[赌命]</font><font color="#FF5555"><br>困难模式改为 4 张</font><br><font color="#FFAA00">使用[赌命]并获胜时，随机抽 3 张牌（任意类型）+ 25 级经验</font>
 
 
 ### 怠惰
 
-<font color="#AAAAAA">在本局游戏内</font><font color="#AAAAAA"><br></font><font color="#00AA00">每个友方回合开始时 无法抽牌</font><font color="#AAAAAA"><br></font><font color="#00AA00">每次友方回合结束时</font><font color="#AAAAAA"><br></font><font color="#FFAA00">+3 攻击力</font><font color="#AAAAAA"> </font><font color="#FF5555">+3♥ 最大生命值</font><font color="#AAAAAA"><br></font><font color="#AAAAAA">可叠加</font><font color="#AAAAAA"><br></font><font color="#55FFFF">所有队友每个回合开始时额外抽 2 张牌</font><font color="#AAAAAA"><br></font><font color="#AA0000">困难模式改为额外抽 5 张牌</font>
+<font color="#AAAAAA">在本局游戏内</font><br><font color="#00AA00">每个友方回合开始时 无法抽牌</font><br><font color="#00AA00">每次友方回合结束时</font><br><font color="#FFAA00">+3 攻击力</font><font color="#AAAAAA"> </font><font color="#FF5555">+3♥ 最大生命值</font><br><font color="#AAAAAA">可叠加</font><br><font color="#55FFFF">所有队友每个回合开始时额外抽 2 张牌</font><br><font color="#AA0000">困难模式改为额外抽 5 张牌</font>
 
 
 ### 频率超载
@@ -157,12 +233,12 @@ sidebar_position: 1
 
 ### 香火之力
 
-<font color="#AAAAAA">友方回合开始时<br></font><font color="#AAAAAA">场上每有1个</font><font color="#55FF55">友方图腾</font><font color="#AAAAAA"> 获得</font><font color="#FFAA00">5级经验</font><font color="#AAAAAA"><br></font><font color="#AAAAAA">场上有</font><font color="#55FF55">图腾</font><font color="#AAAAAA">被消灭时 获得</font><font color="#FFAA00">10级经验</font><font color="#AAAAAA"><br></font><font color="#00AAAA">5%概率抽1张神迹牌</font><font color="#AAAAAA"> / </font><font color="#00AAAA">60%概率抽1张图腾牌</font>
+<font color="#AAAAAA">友方回合开始时<br></font><font color="#AAAAAA">场上每有1个</font><font color="#55FF55">友方图腾</font><font color="#AAAAAA"> 获得</font><font color="#FFAA00">5级经验</font><br><font color="#AAAAAA">场上有</font><font color="#55FF55">图腾</font><font color="#AAAAAA">被消灭时 获得</font><font color="#FFAA00">10级经验</font><br><font color="#00AAAA">5%概率抽1张神迹牌</font><font color="#AAAAAA"> / </font><font color="#00AAAA">60%概率抽1张图腾牌</font>
 
 
 ### 机械降神
 
-<font color="#AAAAAA">每个友方回合开始时 无法抽牌<br></font><font color="#FFAA00">你抽取非神迹牌时<br></font><font color="#00AAAA">有25%概率改为抽取神迹牌<br></font><font color="#FF5555">每次触发时 对你造成5♥真实伤害</font><font color="#AAAAAA"><br></font><font color="#AAAAAA">抽取神迹时不会出现「好高骛远」</font>
+<font color="#AAAAAA">每个友方回合开始时 无法抽牌<br></font><font color="#FFAA00">你抽取非神迹牌时<br></font><font color="#00AAAA">有25%概率改为抽取神迹牌<br></font><font color="#FF5555">每次触发时 对你造成5♥真实伤害</font><br><font color="#AAAAAA">抽取神迹时不会出现「好高骛远」</font>
 
 
 ### 天人形态
