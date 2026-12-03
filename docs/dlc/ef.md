@@ -66,27 +66,27 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ## 基本牌（29 张）
 
-### <span style="color:#5555FF">[凋零骷髅]</span> <span style="color:#55FFFF">2K</span>
+<p><b><span style="color:#5555FF">[凋零骷髅]</span> <span style="color:#55FFFF">2K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">凋零骷髅</span><br>
 
-### <span style="color:#5555FF">[恶魂]</span> <span style="color:#55FFFF">3K</span>
+<p><b><span style="color:#5555FF">[恶魂]</span> <span style="color:#55FFFF">3K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">体积缩小的恶魂</span><br>
 
-### <span style="color:#5555FF">[僵尸]</span> <span style="color:#55FFFF">1K</span>
+<p><b><span style="color:#5555FF">[僵尸]</span> <span style="color:#55FFFF">1K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">僵尸</span><br>
 
-### <span style="color:#5555FF">[寂静山羊]</span> <span style="color:#55FFFF">2K</span>
+<p><b><span style="color:#5555FF">[寂静山羊]</span> <span style="color:#55FFFF">2K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">无声的不停冲撞的尖叫山羊 它出场时携带两秒隐身</span><br>
 
-### <span style="color:#5555FF">[寄生虫]</span> <span style="color:#55FFFF">1Kmax</span>
+<p><b><span style="color:#5555FF">[寄生虫]</span> <span style="color:#55FFFF">1Kmax</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">在敌方随机玩家处召唤一只</span><span style="color:#FFAA00">血量为20❤的蠹虫</span><br>
@@ -99,126 +99,126 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
  有40%的概率在玩家的位置再生成一只寄生虫<br>
 若在非你方回合使用 则将背包里的所有基本牌转化为本牌<br>
 
-### <span style="color:#5555FF">[剧毒蜘蛛]</span> <span style="color:#55FFFF">2K</span>
+<p><b><span style="color:#5555FF">[剧毒蜘蛛]</span> <span style="color:#55FFFF">2K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">剧毒蜘蛛</span><br>
 
-### <span style="color:#5555FF">[苦力怕]</span> <span style="color:#55FFFF">2K</span>
+<p><b><span style="color:#5555FF">[苦力怕]</span> <span style="color:#55FFFF">2K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">苦力怕</span><br>
 
-### <span style="color:#5555FF">[骷髅]</span> <span style="color:#55FFFF">1K</span>
+<p><b><span style="color:#5555FF">[骷髅]</span> <span style="color:#55FFFF">1K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">骷髅</span><br>
 
-### <span style="color:#5555FF">[烈焰人]</span> <span style="color:#55FFFF">3K</span>
+<p><b><span style="color:#5555FF">[烈焰人]</span> <span style="color:#55FFFF">3K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">烈焰人</span><br>
 
-### <span style="color:#5555FF">[流浪者]</span> <span style="color:#55FFFF">2K</span>
+<p><b><span style="color:#5555FF">[流浪者]</span> <span style="color:#55FFFF">2K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">流浪者</span><br>
 
-### <span style="color:#5555FF">[马蜂]</span> <span style="color:#55FFFF">3K</span>
+<p><b><span style="color:#5555FF">[马蜂]</span> <span style="color:#55FFFF">3K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">马蜂</span><br>
 <span style="color:#AAAAAA">被他攻击的玩家下回合开始时-2K</span><br>
 <span style="color:#555555">我绝对不会告诉你们我在家睡觉飞进来一只马蜂把我蛰了</span><br>
 
-### <span style="color:#5555FF">[蛮兵]</span> <span style="color:#55FFFF">5K</span>
+<p><b><span style="color:#5555FF">[蛮兵]</span> <span style="color:#55FFFF">5K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">蛮兵</span><br>
 
-### <span style="color:#5555FF">[蜜蜂]</span> <span style="color:#55FFFF">1K</span>
+<p><b><span style="color:#5555FF">[蜜蜂]</span> <span style="color:#55FFFF">1K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">蜜蜂</span><br>
 
-### <span style="color:#5555FF">[末影螨]</span> <span style="color:#55FFFF">1K</span>
+<p><b><span style="color:#5555FF">[末影螨]</span> <span style="color:#55FFFF">1K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">末影螨</span><br>
 
-### <span style="color:#5555FF">[末影人]</span> <span style="color:#55FFFF">2K</span>
+<p><b><span style="color:#5555FF">[末影人]</span> <span style="color:#55FFFF">2K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">末影人</span><br>
 
-### <span style="color:#5555FF">[墨鱼怪]</span> <span style="color:#55FFFF">2K</span>
+<p><b><span style="color:#5555FF">[墨鱼怪]</span> <span style="color:#55FFFF">2K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">头带墨鱼的僵尸</span><br>
 <span style="color:#AAAAAA">墨鱼若接触到地面 则使周围生物</span><span style="color:#FFAA00">失明</span><br>
 
-### <span style="color:#5555FF">[恼鬼]</span> <span style="color:#55FFFF">1K</span>
+<p><b><span style="color:#5555FF">[恼鬼]</span> <span style="color:#55FFFF">1K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">恼鬼</span><br>
 
-### <span style="color:#5555FF">[溺尸]</span> <span style="color:#55FFFF">2K</span>
+<p><b><span style="color:#5555FF">[溺尸]</span> <span style="color:#55FFFF">2K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">携带三叉戟的溺尸</span><br>
 
-### <span style="color:#5555FF">[女巫]</span> <span style="color:#55FFFF">4K</span>
+<p><b><span style="color:#5555FF">[女巫]</span> <span style="color:#55FFFF">4K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">女巫</span><br>
 
-### <span style="color:#5555FF">[杀手兔]</span> <span style="color:#55FFFF">1K</span>
+<p><b><span style="color:#5555FF">[杀手兔]</span> <span style="color:#55FFFF">1K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤1只</span><span style="color:#FFAA00">体积增加的杀手兔</span><br>
 
-### <span style="color:#5555FF">[卫道士]</span> <span style="color:#55FFFF">3K</span>
+<p><b><span style="color:#5555FF">[卫道士]</span> <span style="color:#55FFFF">3K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">卫道士</span><br>
 
-### <span style="color:#5555FF">[无人机]</span> <span style="color:#55FFFF">3K</span>
+<p><b><span style="color:#5555FF">[无人机]</span> <span style="color:#55FFFF">3K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">会飞的潜影贝</span><br>
 <span style="color:#AAAAAA">无人机每隔5s发射</span><span style="color:#FFAA00">乘坐潜影弹的末影螨</span><br>
 
-### <span style="color:#5555FF">[小幻翼]</span> <span style="color:#55FFFF">3K</span>
+<p><b><span style="color:#5555FF">[小幻翼]</span> <span style="color:#55FFFF">3K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">体积缩小的幻翼</span><br>
 
-### <span style="color:#5555FF">[旋风人]</span> <span style="color:#55FFFF">3K</span>
+<p><b><span style="color:#5555FF">[旋风人]</span> <span style="color:#55FFFF">3K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">旋风人</span><br>
 
-### <span style="color:#5555FF">[疣猪兽]</span> <span style="color:#55FFFF">3K</span>
+<p><b><span style="color:#5555FF">[疣猪兽]</span> <span style="color:#55FFFF">3K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">疣猪兽</span><br>
 
-### <span style="color:#5555FF">[远古守卫者]</span> <span style="color:#55FFFF">8K</span>
+<p><b><span style="color:#5555FF">[远古守卫者]</span> <span style="color:#55FFFF">8K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">远古守卫者</span><br>
 
-### <span style="color:#5555FF">[沼骸]</span> <span style="color:#55FFFF">2K</span>
+<p><b><span style="color:#5555FF">[沼骸]</span> <span style="color:#55FFFF">2K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">沼骸</span><br>
 
-### <span style="color:#5555FF">[蜘蛛]</span> <span style="color:#55FFFF">1K</span>
+<p><b><span style="color:#5555FF">[蜘蛛]</span> <span style="color:#55FFFF">1K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">蜘蛛</span><br>
 
-### <span style="color:#5555FF">[猪灵]</span> <span style="color:#55FFFF">3K</span>
+<p><b><span style="color:#5555FF">[猪灵]</span> <span style="color:#55FFFF">3K</span></b></p>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">穿着金套的猪灵</span><br>
@@ -1715,7 +1715,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">对周围7格敌人造成20❤真实伤害</span><br>
 <span style="color:#AAAAAA">使其眩晕3s并回复自身32❤</span><br>
 
-### <span style="color:#5555FF">[狂欢僵尸]</span> <span style="color:#55FFFF">2K</span>
+<p><b><span style="color:#5555FF">[狂欢僵尸]</span> <span style="color:#55FFFF">2K</span></b></p>
 
 <span style="color:#FFFFFF">墓园狂欢</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">狂欢僵尸</span><br>
