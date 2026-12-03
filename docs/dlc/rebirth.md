@@ -177,18 +177,3 @@ sidebar_position: 1
 ### 幽影
 
 <font color="#AAAAAA">弩附魔（暗之箭）</font><br><font color="#AAAAAA">暗之箭命中非玩家目标有</font><font color="#00AAAA">10%</font><font color="#AAAAAA">概率</font><font color="#FF5555">直接处决</font><br><font color="#AAAAAA">每次成功处决 为此弩永久附加</font><font color="#FFAA00">1级力量</font>
-
----
-
-## 五、新系统
-
-| 系统 | 内容 |
-|---|---|
-| 神器自选 | 预览 / 分页 / 队伍选神器 / 确认流程 |
-| 队伍 | 选队 / 确认 / 重开恢复 |
-| 状态查询 | 属性 / 装备 / 物品 / 死亡统计 |
-| 法杖视觉 | 攻击 / 使用 / 消耗动画 + 粒子 |
-| 传奇武器 | 成长 / 觉醒 / 追踪（`gsk_legend`） |
-| 枪械 | G36K 等（`guns`） |
-| 大厅 | 速度 / bossbar / 颜色（`lobby`） |
-| 音乐 | 开始 / 停止 / 死亡音乐（`music`） |
