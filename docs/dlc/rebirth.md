@@ -13,7 +13,7 @@ sidebar_position: 1
 |---|---|
 | 神器 | 3 件：阿斯加德之血、圣影流光、碎骨者 |
 | 天赋 | 11 个：欺诈神明、隐忍、万魂幡、赌徒、怠惰、频率超载、发牌官、香火之力、机械降神、天人形态、幽魂形态 |
-| 衍生牌 | 22 张塔罗牌 |
+| 卡牌 | 星界罗盘（神迹牌）+ 22 张塔罗衍生牌 |
 | 附魔 | 2 个：圣光、幽影 |
 
 ---
@@ -96,9 +96,14 @@ sidebar_position: 1
 
 ---
 
-## 三、新增塔罗牌（22 张）
+## 三、星界罗盘与塔罗牌
 
-延伸牌组「塔罗」，共 22 张：
+### 星界罗盘
+
+<font color="#FFFFFF">神迹牌</font><br><font color="#55FFFF">10K</font><font color="#AAAAAA"> 随机抽取 1 张塔罗牌</font>
+
+<font color="#AAAAAA">塔罗牌是「星界罗盘」的衍生牌，共 22 张：</font>
+
 
 ### 愚者
 <font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">丢弃最前面的两张牌，抽 4 张类型相同的牌</font><br><font color="#555555">按丢掉的这两张的类型各抽 2 张</font>
