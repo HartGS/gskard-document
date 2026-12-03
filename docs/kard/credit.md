@@ -1,5 +1,5 @@
 ---
-sidebar_position: 7
+sidebar_position: 8
 title: 致谢
 description: 感谢所有对搞牌提供帮助的人们
 ---

@@ -100,14 +100,83 @@ sidebar_position: 1
 
 延伸牌组「塔罗」，共 22 张：
 
-愚者、魔术师、女祭司、皇帝、皇后、教皇、恋人、战车、力量、隐者、命运之轮、正义、倒吊人、死神、节制、恶魔、塔、星星、月亮、太阳、审判、世界
+### 愚者
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">丢弃最前面的两张牌，抽 4 张类型相同的牌</font><br><font color="#555555">按丢掉的这两张的类型各抽 2 张</font>
+
+### 魔术师
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">抽 6 张牌</font><br><font color="#555555">在法术、诅咒、陷阱中随机</font>
+
+### 女祭司
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得 2 本神话魔咒附魔书（完全随机）</font>
+
+### 皇后
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得 3 张带有回响词条的图腾牌</font>
+
+### 皇帝
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得 1 张带有回响词条的王之宝库</font>
+
+### 教皇
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得 100 级经验和一个灵魂收割器</font>
+
+### 恋人
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得 10♥ 生命上限，获得 30 秒的生命恢复 I</font>
+
+### 战车
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">移动速度 +0.1、盔甲值 +4、盔甲韧性 +2、击退抗性 +1</font>
+
+### 力量
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得 5 点攻击伤害和 0.3 攻击速度</font>
+
+### 隐者
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">下回合多抽 6 张牌并获得 30K</font>
+
+### 命运之轮
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得一张好高骛远</font>
+
+### 正义
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得一张飞雷神，20 秒抗性提升 IV / 力量 IV / 生命恢复 II（PVP 禁用）</font>
+
+### 倒吊人
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">受到 20♥ 真实伤害，抽 3 张神迹牌</font>
+
+### 死神
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得一张费用为 0Kmax 的时空崩塌</font>
+
+### 节制
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">保留本回合的 K 到下回合</font>
+
+### 恶魔
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">丢弃自身所有牌，每丢弃 7 张牌抽一张神迹牌</font>
+
+### 塔
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">随机获得 3 张带有回响词条的限制牌</font><br><font color="#555555">卡池：劫掠 / 宰鸡敬猴 / 过河拆桥 / 顺手牵羊 / 神之一手 / 重伤</font>
+
+### 星星
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">抽 3 张装备牌</font>
+
+### 月亮
+<font color="#55FFFF">0Kmax</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">清除全场的所有负面效果和特殊负面效果</font>
+
+### 太阳
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得 8Kmax、抽 2 张牌、抽 1 张神迹牌、恢复 10 颗心</font>
+
+### 审判
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">获得一张来日偿还</font>
+
+### 世界
+<font color="#55FFFF">0K</font><br><font color="#FF55FF">塔罗牌</font><br><font color="#AAAAAA">抽两张塔罗牌</font>
 
 ---
 
 ## 四、新增附魔（2 个）
 
-- **圣光**（shengguang）
-- **幽影**（youying）
+### 圣光
+
+<font color="#AAAAAA">弩附魔（光之箭）</font><br><font color="#AAAAAA">光之箭命中目标有</font><font color="#00AAAA">20%</font><font color="#AAAAAA">概率使其</font><font color="#FFAA00">眩晕 1.5s</font>
+
+### 幽影
+
+<font color="#AAAAAA">弩附魔（暗之箭）</font><br><font color="#AAAAAA">暗之箭命中非玩家目标有</font><font color="#00AAAA">10%</font><font color="#AAAAAA">概率</font><font color="#FF5555">直接处决</font><br><font color="#AAAAAA">每次成功处决 为此弩永久附加</font><font color="#FFAA00">1级力量</font>
 
 ---
 
