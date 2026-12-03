@@ -56,7 +56,7 @@ sidebar_position: 1
 
 ### 赌徒
 
-<font color="#AAAAAA">在本局游戏内</font><font color="#AAAAAA"><br></font><font color="#AAAAAA">每个友方回合开始获得 </font><font color="#FFAA00">2 张[赌命]</font><font color="#FF5555"><br>困难模式改为 4 张</font><font color="#AAAAAA"><br></font><font color="#FFAA00">使用[赌命]并获胜时，随机抽 3 张牌（任意类型）+ 210 级经验</font>
+<font color="#AAAAAA">在本局游戏内</font><font color="#AAAAAA"><br></font><font color="#AAAAAA">每个友方回合开始获得 </font><font color="#FFAA00">2 张[赌命]</font><font color="#FF5555"><br>困难模式改为 4 张</font><font color="#AAAAAA"><br></font><font color="#FFAA00">使用[赌命]并获胜时，随机抽 3 张牌（任意类型）+ 25 级经验</font>
 
 
 ### 怠惰
