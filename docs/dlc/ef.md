@@ -73,7 +73,7 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 凋零骷髅
 
-<span style="color:#AAAAAA">召唤 凋零骷髅</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 恶魂
 
@@ -81,11 +81,11 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 僵尸
 
-<span style="color:#AAAAAA">召唤 僵尸</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 激风
 
-<span style="color:#AAAAAA">召唤 激风</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 寂静山羊
 
@@ -93,43 +93,43 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 剧毒蜘蛛
 
-<span style="color:#AAAAAA">召唤 剧毒蜘蛛</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 苦力怕
 
-<span style="color:#AAAAAA">召唤 苦力怕</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 骷髅
 
-<span style="color:#AAAAAA">召唤 骷髅</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 烈焰人
 
-<span style="color:#AAAAAA">召唤 烈焰人</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 流浪者
 
-<span style="color:#AAAAAA">召唤 流浪者</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 蛮兵
 
-<span style="color:#AAAAAA">召唤 蛮兵</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 蜜蜂
 
-<span style="color:#AAAAAA">召唤 蜜蜂</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 末影螨
 
-<span style="color:#AAAAAA">召唤 末影螨</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 末影人
 
-<span style="color:#AAAAAA">召唤 末影人</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 恼鬼
 
-<span style="color:#AAAAAA">召唤 恼鬼</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 溺尸
 
@@ -137,15 +137,15 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 女巫
 
-<span style="color:#AAAAAA">召唤 女巫</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 杀手兔
 
-<span style="color:#AAAAAA">召唤 杀手兔</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 卫道士
 
-<span style="color:#AAAAAA">召唤 卫道士</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 无人机
 
@@ -153,7 +153,7 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 无用•基
 
-<span style="color:#AAAAAA">召唤 无用•基</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 小幻翼
 
@@ -161,23 +161,23 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 旋风人
 
-<span style="color:#AAAAAA">召唤 旋风人</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 疣猪兽
 
-<span style="color:#AAAAAA">召唤 疣猪兽</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 远古守卫者
 
-<span style="color:#AAAAAA">召唤 远古守卫者</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 沼骸
 
-<span style="color:#AAAAAA">召唤 沼骸</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 蜘蛛
 
-<span style="color:#AAAAAA">召唤 蜘蛛</span>
+<span style="color:#AAAAAA">召唤该生物</span>
 
 #### 猪灵
 
@@ -195,7 +195,6 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 地狱之火
 
-<span style="color:#AAAAAA">召唤 地狱之火</span>
 
 #### 二人成军
 
@@ -211,19 +210,15 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 飓风过境
 
-<span style="color:#AAAAAA">召唤 飓风过境</span>
 
 #### 猛毒爪牙
 
-<span style="color:#AAAAAA">召唤 猛毒爪牙</span>
 
 #### 末日来临
 
-<span style="color:#AAAAAA">召唤 末日来临</span>
 
 #### 杀手小队
 
-<span style="color:#AAAAAA">召唤 杀手小队</span>
 
 #### 深海恐惧
 
@@ -239,7 +234,6 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 亡灵大军
 
-<span style="color:#AAAAAA">召唤 亡灵大军</span>
 
 #### 我即浪潮
 
@@ -247,7 +241,6 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 巫法联会
 
-<span style="color:#AAAAAA">召唤 巫法联会</span>
 
 #### 无人机群
 
@@ -259,7 +252,6 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 小猪快跑
 
-<span style="color:#AAAAAA">召唤 小猪快跑</span>
 
 #### 行尸走肉
 
@@ -267,7 +259,6 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 焰火骑士团
 
-<span style="color:#AAAAAA">召唤 焰火骑士团</span>
 
 #### 灾厄双星
 
@@ -293,7 +284,6 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 赌命
 
-<span style="color:#AAAAAA">召唤 赌命</span>
 
 #### 黑山羊之拥
 
@@ -353,11 +343,9 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 无用•法
 
-<span style="color:#AAAAAA">召唤 无用•法</span>
 
 #### 鲜血转化
 
-<span style="color:#AAAAAA">召唤 鲜血转化</span>
 
 #### 心灵焚烧
 
@@ -393,7 +381,6 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 战时生产
 
-<span style="color:#AAAAAA">召唤 战时生产</span>
 
 #### 整修
 
@@ -485,7 +472,6 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 火力全开
 
-<span style="color:#AAAAAA">召唤 火力全开</span>
 
 #### 禁法结界
 
@@ -505,7 +491,7 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 墓园狂欢
 
-<span style="color:#AAAAAA">现在开始 你以任意方式获取的以下种类的牌转化为特殊的衍生卡<br>根据种类不同转化的效率不同<br>基本牌&#42;1<br>=[狂欢僵尸]&#42;1<br>军团牌&#42;1<br>=[狂欢僵尸]&#42;3<br>诅咒牌&#42;1<br>=[狂欢僵尸]&#42;2<br>陷阱牌&#42;1<br>同时 +5Kmax 每一个友方回合多抽2张牌</span>
+<span style="color:#AAAAAA">现在开始 你以任意方式获取的以下种类的牌转化为特殊的衍生卡<br>根据种类不同转化的效率不同<br>基本牌*1<br>=[狂欢僵尸]*1<br>军团牌*1<br>=[狂欢僵尸]*3<br>诅咒牌*1<br>=[狂欢僵尸]*2<br>陷阱牌*1<br>同时 +5Kmax 每一个友方回合多抽2张牌</span>
 
 #### 胜利号角
 
@@ -517,7 +503,6 @@ ef 魔改版共 9 类卡牌，下面是主要卡牌与效果：
 
 #### 无用•神
 
-<span style="color:#AAAAAA">召唤 无用•神</span>
 
 #### 虚空回响
 
