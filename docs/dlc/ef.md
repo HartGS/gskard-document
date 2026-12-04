@@ -64,13 +64,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ## 卡牌
 
-## 基本牌（33 张）
-
-### <span style="color:#5555FF">[北极熊]</span> <span style="color:#55FFFF">3K</span>
-
-<span style="color:#5555FF">基本牌</span><br>
-<span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">北极熊</span><br>
-<span style="color:#AAAAAA">并为至多5只友方怪物增加词条</span><span style="color:#55FFFF">[极寒]</span><br>
+## 基本牌（29 张）
 
 ### <span style="color:#5555FF">[凋零骷髅]</span> <span style="color:#55FFFF">2K</span>
 
@@ -81,12 +75,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">体积缩小的恶魂</span><br>
-
-### <span style="color:#5555FF">[长矛兵]</span> <span style="color:#55FFFF">3K</span>
-
-<span style="color:#5555FF">基本牌</span><br>
-<span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">拿着长矛的尸壳</span><br>
-<span style="color:#AAAAAA">每有2只友方怪物 其获得1级词条</span><span style="color:#55FFFF">[疾速]</span><br>
 
 ### <span style="color:#5555FF">[僵尸]</span> <span style="color:#55FFFF">1K</span>
 
@@ -101,21 +89,15 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 ### <span style="color:#5555FF">[寄生虫]</span> <span style="color:#55FFFF">1Kmax</span>
 
 <span style="color:#5555FF">基本牌</span><br>
-<span style="color:#AAAAAA">在敌方随机玩家处召唤一只</span><span style="color:#FFAA00">血量为20❤的蠹虫</span><br>
-该蠹虫在攻击玩家后<br>
- 若玩家无寄生之咒 给予玩家护甲附魔寄生之咒<br>
- 若玩家有寄生之咒 则<br>
-  清除玩家的寄生之咒 对玩家造成3❤破甲伤害 立刻击杀自己<br>
-  并有80%的概率在玩家的位置再生成一只寄生虫<br>
-该蠹虫在被玩家击杀后<br>
- 有40%的概率在玩家的位置再生成一只寄生虫<br>
-若在非你方回合使用 则将背包里的所有基本牌转化为本牌<br>
-
-### <span style="color:#5555FF">[焦骸]</span> <span style="color:#55FFFF">2K</span>
-
-<span style="color:#5555FF">基本牌</span><br>
-<span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">焦骸</span><br>
-<span style="color:#AAAAAA">并为至多5只友方骷髅类生物增加词条</span><span style="color:#FF5555">[燃烧]</span><br>
+<span style="color:#AAAAAA">在敌方随机玩家处召唤一只</span><span style="color:#FFAA00">血量为</span><span style="color:#FF5555">20❤</span><span style="color:#FFAA00">的蠹虫</span><br>
+<span style="color:#AAAAAA">该蠹虫在攻击玩家后</span><br>
+<span style="color:#AAAAAA"> 若玩家无寄生之咒 给予玩家护甲附魔寄生之咒</span><br>
+<span style="color:#AAAAAA"> 若玩家有寄生之咒 则</span><br>
+<span style="color:#AAAAAA">  清除玩家的寄生之咒 对玩家造成</span><span style="color:#FF5555">3❤</span><span style="color:#AAAAAA">破甲伤害 立刻</span><span style="color:#FF5555">击杀自己</span><br>
+<span style="color:#AAAAAA">  并有</span><span style="color:#FF5555">80%</span><span style="color:#AAAAAA">的概率在玩家的位置</span><span style="color:#FFAA00">再生成一只寄生虫</span><br>
+<span style="color:#AAAAAA">该蠹虫在被玩家击杀后</span><br>
+<span style="color:#AAAAAA"> 有</span><span style="color:#FF5555">40%</span><span style="color:#AAAAAA">的概率在玩家的位置</span><span style="color:#FFAA00">再生成一只寄生虫</span><br>
+<span style="color:#AAAAAA">若在非你方回合使用 则将背包里的所有基本牌转化为本牌</span><br>
 
 ### <span style="color:#5555FF">[剧毒蜘蛛]</span> <span style="color:#55FFFF">2K</span>
 
@@ -147,7 +129,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">马蜂</span><br>
 <span style="color:#AAAAAA">被他攻击的玩家下回合开始时-2K</span><br>
-<span style="color:#555555">我绝对不会告诉你们我在家睡觉飞进来一只马蜂把我蛰了</span><br>
+<span style="color:#555555"><i>我绝对不会告诉你们我在家睡觉飞进来一只马蜂把我蛰了</i></span><br>
 
 ### <span style="color:#5555FF">[蛮兵]</span> <span style="color:#55FFFF">5K</span>
 
@@ -175,7 +157,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">头带墨鱼的僵尸</span><br>
 <span style="color:#AAAAAA">墨鱼若接触到地面 则使周围生物</span><span style="color:#FFAA00">失明</span><br>
 
-### <span style="color:#5555FF">[恼鬼]</span> <span style="color:#55FFFF">4K</span>
+### <span style="color:#5555FF">[恼鬼]</span> <span style="color:#55FFFF">1K</span>
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">恼鬼</span><br>
@@ -215,13 +197,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">旋风人</span><br>
-
-### <span style="color:#5555FF">[旋风骑士]</span> <span style="color:#55FFFF">6K</span>
-
-<span style="color:#5555FF">基本牌</span><br>
-<span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">旋风人与手持长矛的小僵尸</span><br>
-<span style="color:#AAAAAA">小僵尸将作为乘客骑乘旋风人</span><br>
-<span style="color:#AAAAAA">小僵尸的生命值为4♥</span><br>
 
 ### <span style="color:#5555FF">[疣猪兽]</span> <span style="color:#55FFFF">3K</span>
 
@@ -263,15 +238,15 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">在敌方全体玩家处召唤1只</span><span style="color:#FFAA00">寄生虫</span><br>
 <span style="color:#AAAAAA">同时融毁背包内的全部寄生虫牌</span><br>
 <span style="color:#AAAAAA">每融毁1张就在敌方全体玩家处多召唤1只</span><span style="color:#FFAA00">寄生虫</span><br>
-[寄生虫]<br>
-血量为20❤的蠹虫<br>
-该蠹虫在攻击玩家后<br>
- 若玩家无寄生之咒 给予玩家护甲附魔寄生之咒<br>
- 若玩家有寄生之咒 则<br>
-  清除玩家的寄生之咒 对玩家造成3❤破甲伤害 立刻击杀自己<br>
-  并有80%的概率在玩家的位置再生成一只寄生虫<br>
-该蠹虫在被玩家击杀后<br>
- 有40%的概率在玩家的位置再生成一只寄生虫<br>
+<span style="color:#AAAAAA">[寄生虫]</span><br>
+<span style="color:#AAAAAA">血量为</span><span style="color:#FF5555">20❤</span><span style="color:#FFAA00">的蠹虫</span><br>
+<span style="color:#AAAAAA">该蠹虫在攻击玩家后</span><br>
+<span style="color:#AAAAAA"> 若玩家无寄生之咒 给予玩家护甲附魔寄生之咒</span><br>
+<span style="color:#AAAAAA"> 若玩家有寄生之咒 则</span><br>
+<span style="color:#AAAAAA">  清除玩家的寄生之咒 对玩家造成</span><span style="color:#FF5555">3❤</span><span style="color:#AAAAAA">破甲伤害 立刻</span><span style="color:#FF5555">击杀自己</span><br>
+<span style="color:#AAAAAA">  并有</span><span style="color:#FF5555">80%</span><span style="color:#AAAAAA">的概率在玩家的位置</span><span style="color:#FFAA00">再生成一只寄生虫</span><br>
+<span style="color:#AAAAAA">该蠹虫在被玩家击杀后</span><br>
+<span style="color:#AAAAAA"> 有</span><span style="color:#FF5555">40%</span><span style="color:#AAAAAA">的概率在玩家的位置</span><span style="color:#FFAA00">再生成一只寄生虫</span><br>
 
 ### <span style="color:#00AA00">[虫灾]</span> <span style="color:#55FFFF">4K</span>
 
@@ -385,7 +360,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#00AA00">军团牌</span><br>
 <span style="color:#AAAAAA">召唤1只</span><span style="color:#FFAA00">特殊的女巫</span><br>
 <span style="color:#AAAAAA">死灵巫师</span><span style="color:#FFAA00">不会掷出药水</span><br>
-<span style="color:#AAAAAA">在场时友方单位被玩家击杀后位于死灵巫师处生成1只</span><span style="color:#5555FF">死灵仆从</span><br>
+<span style="color:#AAAAAA">在场时友方单位被玩家击杀后</span><span style="color:#AAAAAA">位于死灵巫师处生成1只</span><span style="color:#5555FF">死灵仆从</span><br>
 <span style="color:#5555FF">死灵仆从</span><br>
 <span style="color:#FFAA00">生命值1❤ 攻击力低</span><br>
 <span style="color:#AAAAAA">攻击附带</span><span style="color:#FFAA00">中毒</span><span style="color:#AAAAAA">2s</span><br>
@@ -467,7 +442,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">召唤4只</span><span style="color:#FFAA00">来自猛男空岛的二阶岩浆史莱姆</span><br>
 <span style="color:#FFAA00">岩浆史莱姆攻击会产生高威力爆炸</span><br>
 
-## 法术牌（56 张）
+## 法术牌（53 张）
 
 ### <span style="color:#FF55FF">[背水一战]</span> <span style="color:#55FFFF">5K</span>
 
@@ -480,21 +455,21 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 <span style="color:#FF55FF">法术牌</span><br>
 <span style="color:#AAAAAA">生成一只具有特殊效果的</span><span style="color:#FF5555">11❤</span><span style="color:#AAAAAA">僵尸</span><br>
-<span style="color:#AAAAAA">该僵尸拥有缓慢III</span><br>
+<span style="color:#AAAAAA">该僵尸拥有</span><span style="color:#AAAAAA">缓慢III</span><br>
 <span style="color:#AAAAAA">但无视真实伤害/直接击杀以外的一切非玩家伤害</span><br>
 <span style="color:#AAAAAA">玩家使用任何非真伤武器攻击 都只能造成固定</span><span style="color:#FF5555">0.5❤</span><span style="color:#AAAAAA">伤害</span><br>
-并且 玩家每次攻击它时 都会受到0.5❤冰冻伤害并<span style="color:#55FFFF">冻结</span>1s<br>
+<span style="color:#AAAAAA">并且 玩家每次攻击它时 都会受到</span><span style="color:#FF5555">0.5❤</span><span style="color:#AAAAAA">冰冻伤害并</span><span style="color:#55FFFF">冻结</span><span style="color:#FF5555">1s</span><br>
 
 ### <span style="color:#FF55FF">[超人之力]</span> <span style="color:#55FFFF">5K</span>
 
 <span style="color:#FF55FF">法术牌</span><br>
 <span style="color:#AAAAAA">获得衍生牌 </span><span style="color:#FFAA00">超人体验卡</span><br>
-超人体验卡效果为:<br>
+<span style="color:#FFAA00">超人体验卡</span><span style="color:#AAAAAA">效果为:</span><br>
 <span style="color:#AAAAAA">使用后</span><span style="color:#FFAA00">化身超人</span><br>
 <span style="color:#AAAAAA">传送至你视角朝向处距离最近的任何敌对生物 并狠狠地超对方</span><br>
 <span style="color:#AAAAAA">超人时间为1s 将造成总计10❤真实伤害</span><br>
 <span style="color:#AAAAAA">超人结束后 你将返回你原先所在的位置</span><br>
-<span style="color:#AAAAAA">&#42;可以隔着墙超到对面的敌人&#42;</span><br>
+<span style="color:#AAAAAA"><i>&#42;可以隔着墙超到对面的敌人&#42;</i></span><br>
 
 ### <span style="color:#FF55FF">[超脱洗礼]</span> <span style="color:#55FFFF">1K</span>
 
@@ -511,12 +486,12 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#FF55FF">法术牌</span><br>
 <span style="color:#AAAAAA">抽</span><span style="color:#FFAA00">4张牌</span><br>
 
-### <span style="color:#FF55FF">[《春日影》]</span> <span style="color:#55FFFF">3Kmax</span>
+### <span style="color:#FF55FF">[《春日影》]</span> <span style="color:#55FFFF">12K</span>
 
 <span style="color:#FF55FF">法术牌</span><br>
 <span style="color:#AAAAAA">放下一个音符盒并播放《春日影》</span><br>
 <span style="color:#AAAAAA">春日影期间中心附近的实体无法移动并使其强制朝向音符盒 持续5秒</span><br>
-<span style="color:#555555">(BY MY GO!!!)</span><br>
+<span style="color:#555555"><i>(BY MY GO!!!)</i></span><br>
 
 ### <span style="color:#FF55FF">[地狱]</span> <span style="color:#55FFFF">9K</span>
 
@@ -535,13 +510,13 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 <span style="color:#FF55FF">法术牌</span><br>
 <span style="color:#AAAAAA">在敌方所有玩家上方丢出时长为15s的喷溅型中毒II药水</span><br>
-<span style="color:#AAAAAA">&#42;最高可造成12.5❤伤害</span><br>
+<span style="color:#AAAAAA"><i>&#42;最高可造成12.5❤伤害</i></span><br>
 <span style="color:#AAAAAA">若敌方场地中有[漫水]造成的效果</span><br>
-<span style="color:#AAAAAA">则改为将敌方场地中的水设置为[毒水]</span><br>
-并延后2回合漫水消失时间<br>
-<span style="color:#AAAAAA">[毒水]效果回合结束失效 不可叠加</span><br>
+<span style="color:#AAAAAA">则改为将敌方场地中的水设置为</span><span style="color:#00AA00">[毒水]</span><br>
+<span style="color:#AAAAAA">并延后2回合漫水消失时间</span><br>
+<span style="color:#00AA00">[毒水]</span><span style="color:#AAAAAA">效果回合结束失效 不可叠加</span><br>
 <span style="color:#00AA00">[毒水]</span><br>
-<span style="color:#AAAAAA">任何玩家待在自己方场地中的毒水中时</span><br>
+<span style="color:#AAAAAA">任何玩家待在自己方场地中的</span><span style="color:#00AA00">毒水</span><span style="color:#AAAAAA">中时</span><br>
 <span style="color:#AAAAAA">将持续获得5s中毒I效果并受到魔法伤害</span><br>
 <span style="color:#AAAAAA">对其他队伍的玩家与非玩家生物无影响</span><br>
 <span style="color:#AAAAAA">回合结束后失去毒性</span><br>
@@ -572,8 +547,8 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">4~6</span><span style="color:#FF5555"> -4Kmax</span><span style="color:#55FF55"> 获得治疗16❤ 抽3张牌</span><br>
 <span style="color:#AAAAAA">7~8</span><span style="color:#FF5555"> -6Kmax</span><span style="color:#55FF55"> 获得治疗16❤ 抽5张牌</span><br>
 <span style="color:#AAAAAA">9~10</span><span style="color:#FF5555"> -6Kmax</span><span style="color:#55FF55"> 获得治疗32❤ 抽2张牌 抽1张神迹牌</span><br>
-<span style="color:#555555">(来自投稿)</span><br>
-<span style="color:#555555">嘿~嘿~我看到祂了</span><br>
+<span style="color:#555555"><i>(来自投稿)</i></span><br>
+<span style="color:#555555"><i>嘿~嘿~我看到祂了</i></span><br>
 
 ### <span style="color:#FF55FF">[欢庆佳节]</span> <span style="color:#55FFFF">6K</span>
 
@@ -581,9 +556,9 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">在敌方全体玩家上方</span><br>
 <span style="color:#AAAAAA">生成初速度向下的烟花火箭</span><br>
 <span style="color:#AAAAAA">烟花火箭炸裂将造成平均</span><span style="color:#FF5555">11❤</span><span style="color:#AAAAAA">的爆炸伤害</span><br>
-*但由于烟花火箭始终拥有向上的加速度*<br>
-*其运动轨迹为减速向下-静止-加速向上*<br>
-*经测试 若躲闪及时 可以躲过爆炸伤害*<br>
+<span style="color:#555555"><i>&#42;但由于烟花火箭始终拥有向上的加速度&#42;</i></span><br>
+<span style="color:#555555"><i>&#42;其运动轨迹为减速向下-静止-加速向上&#42;</i></span><br>
+<span style="color:#555555"><i>&#42;经测试 若躲闪及时 可以躲过爆炸伤害&#42;</i></span><br>
 
 ### <span style="color:#FF55FF">[劫掠]</span> <span style="color:#55FFFF">4K</span>
 
@@ -606,7 +581,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#FF55FF">法术牌</span><br>
 <span style="color:#AAAAAA">使用后每次抽取</span><span style="color:#FF55FF">法术牌</span><span style="color:#AAAAAA">时 有一定概率将其替换为</span><span style="color:#AA0000">[禁字决]</span><br>
 <span style="color:#AAAAAA">每次使用增加10%抽取到</span><span style="color:#AA0000">[禁字决]</span><span style="color:#AAAAAA">的概率</span><br>
-<span style="color:#555555">(最多增加至60%)</span><br>
+<span style="color:#555555"><i>(最多增加至60%)</i></span><br>
 
 ### <span style="color:#FF55FF">[狼群战术]</span> <span style="color:#55FFFF">8K</span>
 
@@ -619,24 +594,24 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#55FFFF">冻结</span><span style="color:#AAAAAA">敌方全体玩家</span><span style="color:#FF5555">1.2s</span><br>
 <span style="color:#AAAAAA">并对除你以外的全部存活玩家扣除</span><span style="color:#FF5555">1.5❤</span><br>
 <span style="color:#AAAAAA">每扣除一名玩家的生命 就恢复你</span><span style="color:#FF5555">3.5❤</span><br>
-<span style="color:#555555"><i>*ps:这个卡牌的名称真的没有在谐音()*</i></span><br>
-<span style="color:#555555"><i>*相信我()*</i></span><br>
+<span style="color:#555555"><i>&#42;ps:这个卡牌的名称真的没有在谐音()&#42;</i></span><br>
+<span style="color:#555555"><i>&#42;相信我()&#42;</i></span><br>
 
 ### <span style="color:#FF55FF">[凌冬将至]</span> <span style="color:#55FFFF">8K</span>
 
 <span style="color:#FF55FF">法术牌</span><br>
 <span style="color:#AAAAAA">使敌方场地进入[暴雪]状态持续一回合</span><br>
 <span style="color:#AAAAAA">若敌方场地中有[漫水]造成的效果</span><br>
-<span style="color:#AAAAAA">则改为将敌方场地中的水设置为[冻流]</span><br>
-并延后2回合漫水消失时间<br>
-<span style="color:#AAAAAA">[冻流]与[暴雪]效果回合结束失效 不可叠加</span><br>
+<span style="color:#AAAAAA">则改为将敌方场地中的水设置为</span><span style="color:#55FFFF">[冻流]</span><br>
+<span style="color:#AAAAAA">并延后2回合漫水消失时间</span><br>
+<span style="color:#55FFFF">[冻流]</span><span style="color:#AAAAAA">与[暴雪]效果回合结束失效 不可叠加</span><br>
 <span style="color:#AAAAAA">[暴雪]</span><br>
 <span style="color:#AAAAAA">当场地进入暴雪状态时</span><br>
 <span style="color:#AAAAAA">任何头上没有方块遮挡的玩家都将持续获得缓慢II</span><br>
 <span style="color:#AAAAAA">同时每2秒都将受到0.5❤的冰冻伤害</span><br>
 <span style="color:#AAAAAA">每受到6次冰冻伤害后将额外获得1s冻结效果</span><br>
 <span style="color:#55FFFF">[冻流]</span><br>
-<span style="color:#AAAAAA">任何玩家待在自己方场地中的冻流中时</span><br>
+<span style="color:#AAAAAA">任何玩家待在自己方场地中的</span><span style="color:#55FFFF">冻流</span><span style="color:#AAAAAA">中时</span><br>
 <span style="color:#AAAAAA">都将持续获得缓慢I效果</span><br>
 <span style="color:#AAAAAA">且每秒都将受到0.5❤的冰冻伤害</span><br>
 <span style="color:#AAAAAA">对其他队伍的玩家与非玩家生物无影响</span><br>
@@ -676,14 +651,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### <span style="color:#FF55FF">[石化皮肤]</span> <span style="color:#55FFFF">6K</span>
 
-### <span style="color:#FF55FF">[时间回溯]</span> <span style="color:#55FFFF">5K</span>
-
-<span style="color:#AAAAAA">增加当前</span><span style="color:#FFAA00">回合时间</span><span style="color:#AAAAAA">15s</span><br>
-
-### <span style="color:#FF55FF">[时间加速]</span> <span style="color:#55FFFF">4Kmax</span>
-
-<span style="color:#AAAAAA">减少当前</span><span style="color:#FFAA00">回合时间</span><span style="color:#AAAAAA">15s</span><br>
-
 <span style="color:#FF55FF">法术牌</span><br>
 <span style="color:#AAAAAA">友方队伍玩家获得90s</span><span style="color:#FFAA00">额外生命20❤</span><br>
 
@@ -713,7 +680,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 <span style="color:#FF55FF">法术牌</span><br>
 <span style="color:#AAAAAA">在敌方所有玩家头顶召唤一个</span><span style="color:#FF5555">铁砧</span><br>
-可造成10❤破甲伤害<br>
+<span style="color:#AAAAAA">可造成10❤破甲伤害</span><br>
 
 ### <span style="color:#FF55FF">[酸辣无骨鸡爪]</span> <span style="color:#55FFFF">4K</span>
 
@@ -725,7 +692,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 ### <span style="color:#FF55FF">[图腾进击]</span> <span style="color:#55FFFF">4K</span>
 
 <span style="color:#FF55FF">法术牌</span><br>
-<span style="color:#AAAAAA">对所有敌方生物造成等同于友方</span><span style="color:#FFAA00">图腾数</span>❤<span style="color:#AAAAAA">的</span><span style="color:#FF55FF">法术伤害</span><br>
+<span style="color:#AAAAAA">对所有敌方生物造成等同于友方</span><span style="color:#FFAA00">图腾数</span><span style="color:#FF5555">❤</span><span style="color:#AAAAAA">的</span><span style="color:#FF55FF">法术伤害</span><br>
 
 ### <span style="color:#FF55FF">[五谷丰登]</span> <span style="color:#55FFFF">0K</span>
 
@@ -736,20 +703,20 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 <span style="color:#FF55FF">法术牌</span><br>
 <span style="color:#AAAAAA">使我方召唤的全体怪物获得状态</span><span style="color:#FFAA00">[被寄生]</span><br>
-[被寄生]<br>
+<span style="color:#FFAA00">[被寄生]</span><br>
 <span style="color:#AAAAAA">在被玩家击杀后 有40%的概率</span><br>
-在玩家的位置生成一只寄生虫<br>
-[寄生虫]<br>
-血量为20❤的蠹虫<br>
-该蠹虫在攻击玩家后<br>
- 若玩家无寄生之咒 给予玩家护甲附魔寄生之咒<br>
- 若玩家有寄生之咒 则<br>
-  清除玩家的寄生之咒 对玩家造成3❤破甲伤害 立刻击杀自己<br>
-  并有80%的概率在玩家的位置再生成一只寄生虫<br>
-该蠹虫在被玩家击杀后<br>
- 有40%的概率在玩家的位置再生成一只寄生虫<br>
-*其实这张牌更像诅咒牌*<br>
-*但是因为字数不符 就作为法术了*<br>
+<span style="color:#AAAAAA">在玩家的位置生成一只寄生虫</span><br>
+<span style="color:#AAAAAA">[寄生虫]</span><br>
+<span style="color:#AAAAAA">血量为</span><span style="color:#FF5555">20❤</span><span style="color:#FFAA00">的蠹虫</span><br>
+<span style="color:#AAAAAA">该蠹虫在攻击玩家后</span><br>
+<span style="color:#AAAAAA"> 若玩家无寄生之咒 给予玩家护甲附魔寄生之咒</span><br>
+<span style="color:#AAAAAA"> 若玩家有寄生之咒 则</span><br>
+<span style="color:#AAAAAA">  清除玩家的寄生之咒 对玩家造成</span><span style="color:#FF5555">3❤</span><span style="color:#AAAAAA">破甲伤害 立刻</span><span style="color:#FF5555">击杀自己</span><br>
+<span style="color:#AAAAAA">  并有</span><span style="color:#FF5555">80%</span><span style="color:#AAAAAA">的概率在玩家的位置</span><span style="color:#FFAA00">再生成一只寄生虫</span><br>
+<span style="color:#AAAAAA">该蠹虫在被玩家击杀后</span><br>
+<span style="color:#AAAAAA"> 有</span><span style="color:#FF5555">40%</span><span style="color:#AAAAAA">的概率在玩家的位置</span><span style="color:#FFAA00">再生成一只寄生虫</span><br>
+<span style="color:#555555"><i>&#42;其实这张牌更像诅咒牌&#42;</i></span><br>
+<span style="color:#555555"><i>&#42;但是因为字数不符 就作为法术了&#42;</i></span><br>
 
 ### <span style="color:#FF55FF">[无用]</span> <span style="color:#55FFFF">2K</span>
 
@@ -766,7 +733,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 <span style="color:#FF55FF">法术牌</span><br>
 <span style="color:#AAAAAA">立刻击杀你方的全部怪物与图腾</span><br>
-<span style="color:#FFAA00">每击杀一只生物 就恢复你方全体玩家0.5❤生命</span><br>
+<span style="color:#FFAA00">每击杀一只生物 就恢复你方全体玩家</span><span style="color:#FF5555">0.5❤</span><span style="color:#FFAA00">生命</span><br>
 
 ### <span style="color:#FF55FF">[心灵焚烧]</span> <span style="color:#55FFFF">8K</span>
 
@@ -782,14 +749,9 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 <span style="color:#FF55FF">法术牌</span><br>
 <span style="color:#AAAAAA">使你的费用</span><span style="color:#FF5555">减半</span><span style="color:#AAAAAA">然后剩余费用转化为</span><span style="color:#FFAA00">等额生命恢复至友方所有玩家</span><br>
-<span style="color:#555555">PVP回合禁用</span><br>
+<span style="color:#555555"><i>PVP回合禁用</i></span><br>
 
 ### <span style="color:#FF55FF">[隐匿仓库]</span> <span style="color:#55FFFF">6K</span>
-
-### <span style="color:#FF55FF">[引线炸弹]</span> <span style="color:#55FFFF">8K</span>
-
-<span style="color:#FF55FF">法术牌</span><br>
-<span style="color:#AAAAAA">召唤一只在</span><span style="color:#FFAA00">6s后爆炸 期间不断冲向玩家</span><span style="color:#AAAAAA">的苦力怕</span><br>
 
 <span style="color:#FF55FF">法术牌</span><br>
 <span style="color:#AAAAAA">下回合开始时额外增加</span><span style="color:#FFAA00">12K</span><br>
@@ -829,7 +791,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#FF55FF">法术牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">威力与血量加强 引爆速度大幅度加快</span><span style="color:#AAAAAA">的苦力怕</span><br>
 
-### <span style="color:#FF55FF">[诅咒护甲]</span> <span style="color:#55FFFF">6K</span>
+### <span style="color:#FF55FF">[诅咒护甲]</span> <span style="color:#55FFFF">5K</span>
 
 <span style="color:#FF55FF">法术牌</span><br>
 <span style="color:#AAAAAA">将敌方一名玩家的胸甲卸下并替换为</span><span style="color:#FF5555">诅咒护甲</span><br>
@@ -839,21 +801,21 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#FF5555">-50% 攻击伤害</span><br>
 <span style="color:#FF5555">-50% 攻击速度</span><br>
 <span style="color:#FF5555">-50% 速度</span><br>
-<span style="color:#555555">PVP回合禁用</span><br>
+<span style="color:#555555"><i>PVP回合禁用</i></span><br>
 
-## 装备牌（39 张）
+## 装备牌（38 张）
 
 ### <span style="color:#FFAA00">[爆破新星]</span> <span style="color:#55FFFF">12K</span>
 
 <span style="color:#FFAA00">装备牌</span><br>
-<span style="color:#AAAAAA">获得6个可右键使用的烈焰弹</span><br>
-使用后: <br>
+<span style="color:#AAAAAA">获得</span><span style="color:#FF5555">6个</span><span style="color:#AAAAAA">可</span><span style="color:#55FF55">右键</span><span style="color:#AAAAAA">使用的烈焰弹</span><br>
+<span style="color:#AAAAAA">使用后: </span><br>
 <span style="color:#AAAAAA">向你视角朝向方向发射一颗</span><span style="color:#FFAA00">火球</span><br>
-<span style="color:#AAAAAA">火球爆炸点可造成高达24❤的爆炸伤害</span><br>
-<span style="color:#AAAAAA">直接击中敌人还能造成燃烧与弹射物伤害</span><br>
+<span style="color:#AAAAAA">火球爆炸点可造成高达</span><span style="color:#FF5555">24❤</span><span style="color:#FFAA00">的爆炸伤害</span><br>
+<span style="color:#AAAAAA">直接击中敌人还能造成</span><span style="color:#FFAA00">燃烧与弹射物伤害</span><br>
 <span style="color:#AAAAAA">但发射出的火球爆炸也会对自己造成伤害</span><br>
 
-### <span style="color:#FFAA00">[便携活塞]</span> <span style="color:#55FFFF">5K</span>
+### <span style="color:#FFAA00">[便携活塞]</span> <span style="color:#55FFFF">7K</span>
 
 <span style="color:#FFAA00">装备牌</span><br>
 <span style="color:#AAAAAA">获得一个便携活塞</span><br>
@@ -870,13 +832,13 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 ### <span style="color:#FFAA00">[定息存折]</span> <span style="color:#55FFFF">5K</span>
 
 <span style="color:#FFAA00">装备牌</span><br>
-<span style="color:#AAAAAA">使用后扣除5❤生命</span><br>
+<span style="color:#AAAAAA">使用后扣除</span><span style="color:#FF5555">5❤</span><span style="color:#FFAA00">生命</span><br>
 <span style="color:#AAAAAA">并获得可随时使用的衍生牌[定息存折]</span><br>
-使用效果: <br>
-<span style="color:#AAAAAA">初始使用可恢复10❤生命</span><br>
-<span style="color:#AAAAAA">以后每过一回合增加5❤可恢复生命</span><br>
-<span style="color:#AAAAAA">最多可恢复30❤生命</span><br>
-<span style="color:#AAAAAA">进入PVP回合后 固定恢复30❤生命</span><br>
+<span style="color:#AAAAAA">使用效果: </span><br>
+<span style="color:#AAAAAA">初始使用可</span><span style="color:#55FF55">恢复</span><span style="color:#FF5555">10❤</span><span style="color:#FFAA00">生命</span><br>
+<span style="color:#AAAAAA">以后每过一回合增加</span><span style="color:#FF5555">5❤</span><span style="color:#FFAA00">可恢复生命</span><br>
+<span style="color:#AAAAAA">最多可</span><span style="color:#55FF55">恢复</span><span style="color:#FF5555">30❤</span><span style="color:#FFAA00">生命</span><br>
+<span style="color:#FFFF55">进入PVP回合后 </span><span style="color:#55FF55">固定恢复</span><span style="color:#FF5555">30❤</span><span style="color:#FFAA00">生命</span><br>
 
 ### <span style="color:#FFAA00">[盾牌]</span> <span style="color:#55FFFF">8K</span>
 
@@ -884,7 +846,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">获得一个盾牌</span><br>
 <span style="color:#AAAAAA">每次格挡后禁用0.8s</span><br>
 
-### <span style="color:#FFAA00">[海龟鳞甲]</span> <span style="color:#55FFFF">5K</span>
+### <span style="color:#FFAA00">[海龟鳞甲]</span> <span style="color:#55FFFF">7K</span>
 
 <span style="color:#FFAA00">装备牌</span><br>
 <span style="color:#AAAAAA">获得一个海龟鳞甲</span><br>
@@ -892,7 +854,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#5555FF">+6 护甲值</span><br>
 <span style="color:#5555FF">+2 盔甲韧性</span><br>
 <span style="color:#55FFFF">佩戴时 每经过120s：</span><br>
-<span style="color:#FF5555"> +10❤临时生命 时长60s</span><br>
+<span style="color:#FFAA00">+10❤临时生命 </span><span style="color:#55FF55">时长60s</span><br>
 
 ### <span style="color:#FFAA00">[混乱乐章]</span> <span style="color:#55FFFF">0K</span>
 
@@ -900,21 +862,21 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">获得一个混乱乐章</span><br>
 <span style="color:#AAAAAA">佩戴时：</span><br>
 <span style="color:#AAAAAA"> 第一次佩戴时与之后每次效果触发后</span><br>
-<span style="color:#AAAAAA"> 都投掷一个2.00s~4.00s间的随机时间</span><br>
+<span style="color:#AAAAAA"> 都投掷一个</span><span style="color:#FF5555">2.00s</span><span style="color:#AAAAAA">~</span><span style="color:#FF5555">4.00s</span><span style="color:#AAAAAA">间的随机时间</span><br>
 <span style="color:#AAAAAA"> 经过该时间后 按照以下步骤触发一次效果:</span><br>
-<span style="color:#AAAAAA">  从效果列表里 随机选中2个效果(可选中相同效果)</span><br>
-<span style="color:#AAAAAA">  并对自己和周围8格内的全部生物 分别造成这2个效果</span><br>
-<span style="color:#AAAAAA">  (列表的左右为不同的2种效果 一次只选取其中一边的效果)</span><br>
+<span style="color:#AAAAAA">  从效果列表里 随机选中</span><span style="color:#FF5555">2个</span><span style="color:#AAAAAA">效果(可选中相同效果)</span><br>
+<span style="color:#AAAAAA">  并对自己和周围</span><span style="color:#FF5555">8格</span><span style="color:#AAAAAA">内的全部生物 分别造成这</span><span style="color:#FF5555">2个</span><span style="color:#AAAAAA">效果</span><br>
+<span style="color:#AAAAAA">  (列表的左右为不同的</span><span style="color:#FF5555">2种</span><span style="color:#AAAAAA">效果 一次只选取其中一边的效果)</span><br>
 <span style="color:#FFFFFF"> 效果列表:</span><br>
-<span style="color:#AAAAAA">    造成8s冻结          最近的玩家抽4张牌</span><br>
-<span style="color:#AAAAAA">    造成8s旋转           得到12s力量IV</span><br>
-<span style="color:#AAAAAA">   造成12s眩晕          得到12s抗性IV</span><br>
-<span style="color:#AAAAAA">  造成12❤真实伤害      得到12❤瞬间治疗</span><br>
-<span style="color:#AAAAAA">  造成16s燃烧效果       得到16s抗性III</span><br>
-<span style="color:#AAAAAA">  造成16s破甲效果       得到16s速度III</span><br>
-<span style="color:#AAAAAA"> 得到24s失明与发光     获得24s生命恢复III</span><br>
-<span style="color:#AAAAAA">  造成32❤普通伤害         恢复32❤生命</span><br>
-<span style="color:#AAAAAA"> &#42;使最近的玩家抽4张牌 若为玩家执行 则使触发者抽4张牌&#42;</span><br>
+<span style="color:#FF55FF">造成</span><span style="color:#FF5555">8s</span><span style="color:#FF55FF">冻结          </span><span style="color:#55FF55">最近的玩家抽</span><span style="color:#FF5555">4张</span><span style="color:#55FF55">牌</span><br>
+<span style="color:#FF55FF">造成</span><span style="color:#FF5555">8s</span><span style="color:#FF55FF">旋转           </span><span style="color:#55FF55">得到</span><span style="color:#FF5555">12s</span><span style="color:#55FF55">力量IV</span><br>
+<span style="color:#FF55FF">造成</span><span style="color:#FF5555">12s</span><span style="color:#FF55FF">眩晕          </span><span style="color:#55FF55">得到</span><span style="color:#FF5555">12s</span><span style="color:#55FF55">抗性IV</span><br>
+<span style="color:#FF55FF">造成</span><span style="color:#FF5555">12❤</span><span style="color:#FF55FF">真实伤害      </span><span style="color:#55FF55">得到</span><span style="color:#FF5555">12❤</span><span style="color:#55FF55">瞬间治疗</span><br>
+<span style="color:#FF55FF">造成</span><span style="color:#FF5555">16s</span><span style="color:#FF55FF">燃烧效果       </span><span style="color:#55FF55">得到</span><span style="color:#FF5555">16s</span><span style="color:#55FF55">抗性III</span><br>
+<span style="color:#FF55FF">造成</span><span style="color:#FF5555">16s</span><span style="color:#FF55FF">破甲效果       </span><span style="color:#55FF55">得到</span><span style="color:#FF5555">16s</span><span style="color:#55FF55">速度III</span><br>
+<span style="color:#FF55FF">得到</span><span style="color:#FF5555">24s</span><span style="color:#FF55FF">失明与发光     </span><span style="color:#55FF55">获得</span><span style="color:#FF5555">24s</span><span style="color:#55FF55">生命恢复III</span><br>
+<span style="color:#FF55FF">造成</span><span style="color:#FF5555">32❤</span><span style="color:#FF55FF">普通伤害         </span><span style="color:#55FF55">恢复</span><span style="color:#FF5555">32❤</span><span style="color:#55FF55">生命</span><br>
+<span style="color:#AAAAAA"> &#42;使最近的玩家抽</span><span style="color:#FF5555">4张</span><span style="color:#AAAAAA">牌 若为玩家执行 则使触发者抽</span><span style="color:#FF5555">4张</span><span style="color:#AAAAAA">牌&#42;</span><br>
 <span style="color:#AAAAAA"> &#42;全部生物不仅包括敌人 同时也包括队友甚至图腾&#42;</span><br>
 
 ### <span style="color:#FFAA00">[尖端盾牌]</span> <span style="color:#55FFFF">8K</span>
@@ -927,9 +889,9 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 <span style="color:#FFAA00">装备牌</span><br>
 <span style="color:#AAAAAA">获得可随时使用的衍生牌[紧急避险]</span><br>
-使用后: <br>
-<span style="color:#AAAAAA">获得时长为15s的40❤</span><span style="color:#FFAA00">临时生命</span><br>
-<span style="color:#AAAAAA">并获得时长为15s的速度III效果</span><br>
+<span style="color:#AAAAAA">使用后: </span><br>
+<span style="color:#AAAAAA">获得时长为</span><span style="color:#FF5555">15s</span><span style="color:#AAAAAA">的</span><span style="color:#FF5555">40❤</span><span style="color:#FFAA00">临时生命</span><br>
+<span style="color:#AAAAAA">并获得时长为</span><span style="color:#FF5555">15s</span><span style="color:#AAAAAA">的</span><span style="color:#FFFFFF">速度III</span><span style="color:#AAAAAA">效果</span><br>
 
 ### <span style="color:#FFAA00">[荆棘盾牌]</span> <span style="color:#55FFFF">12K</span>
 
@@ -954,7 +916,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">佩戴时：</span><br>
 <span style="color:#5555FF">+2 击杀经验获取</span><br>
 <span style="color:#55FFFF">佩戴时 每次击杀生物时：</span><br>
-<span style="color:#FF5555"> 有10%概率获得2~3个弱小灵魂</span><br>
+<span style="color:#FFAA00">有</span><span style="color:#55FF55">10%概率</span><span style="color:#FFAA00">获得</span><span style="color:#55FF55">2~3个</span><span style="color:#FF55FF">弱小灵魂</span><br>
 
 ### <span style="color:#FFAA00">[琉璃源质]</span> <span style="color:#55FFFF">10K</span>
 
@@ -965,19 +927,19 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#55FFFF">佩戴时 若：</span><br>
 <span style="color:#FF55FF"> 第一次佩戴 或</span><br>
 <span style="color:#FF55FF"> 上一次生效后至少经过450s 则：</span><br>
-<span style="color:#FF5555">  +100❤临时生命 无限时长</span><br>
+<span style="color:#FFAA00">+100❤临时生命 </span><span style="color:#55FF55">无限时长</span><br>
 <span style="color:#FF5555">&#42;摘下该饰品后 临时生命将立刻消失&#42;</span><br>
 
-### <span style="color:#FFAA00">[龙息]</span> <span style="color:#55FFFF">2K</span>
+### <span style="color:#FFAA00">[龙息]</span> <span style="color:#55FFFF">5K</span>
 
 <span style="color:#FFAA00">装备牌</span><br>
 <span style="color:#AAAAAA">获得一瓶可随时使用的龙息</span><br>
-使用后: <br>
+<span style="color:#AAAAAA">使用后: </span><br>
 <span style="color:#AAAAAA">净化队伍玩家</span><span style="color:#FFAA00">负面效果</span><br>
 <span style="color:#AAAAAA">周围敌对怪物获得飘浮</span><br>
-<span style="color:#AAAAAA">并给予你</span>时长为5s的生命恢复IV<br>
-一共可恢复8❤生命<br>
-*生命恢复同样免疫重伤*<br>
+<span style="color:#AAAAAA">并给予你</span><span style="color:#FFAA00">时长为</span><span style="color:#FF5555">5s</span><span style="color:#AAAAAA">的</span><span style="color:#FF55FF">生命恢复IV</span><br>
+<span style="color:#AAAAAA">一共可恢复</span><span style="color:#FF5555">8❤</span><span style="color:#FFAA00">生命</span><br>
+<span style="color:#AAAAAA"><i>&#42;生命恢复同样免疫重伤&#42;</i></span><br>
 
 ### <span style="color:#FFAA00">[末影单兵装备胶囊]</span> <span style="color:#55FFFF">14K</span>
 
@@ -1001,22 +963,22 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#FFAA00">装备牌</span><br>
 <span style="color:#AAAAAA">获得一个末影卷轴</span><br>
 <span style="color:#AAAAAA">佩戴时：</span><br>
-<span style="color:#FF5555"> 每10s记录一次当前位置</span><br>
-<span style="color:#FF5555"> 并删除上一次的位置记录</span><br>
-<span style="color:#FF5555"> 若处于飞雷神/反状态 则不记录新的位置</span><br>
-<span style="color:#FF5555"> 每次受到有来源攻击时 若存在位置记录:</span><br>
-<span style="color:#FF5555">  传送到上一次记录的位置</span><br>
-<span style="color:#FF5555">  同时 获得3s隐身效果</span><br>
-<span style="color:#FF5555">  并删除所传送到的位置记录</span><br>
-<span style="color:#FF5555">  且你将获得1颗末影珍珠 最多持有1颗 不可给予其他人</span><br>
-<span style="color:#AAAAAA"> 若处于飞雷神/反状态 则不进行传送</span><br>
+<span style="color:#FFAA00">每</span><span style="color:#FF5555">10s</span><span style="color:#FFAA00">记录一次</span><span style="color:#FF55FF">当前位置</span><br>
+<span style="color:#FFAA00">并</span><span style="color:#55FFFF">删除</span><span style="color:#FFAA00">上一次的</span><span style="color:#FF55FF">位置记录</span><br>
+<span style="color:#AAAAAA">若处于飞雷神/反状态 </span><span style="color:#FFAA00">则</span><span style="color:#FF55FF">不记录新的位置</span><br>
+<span style="color:#FFFF55">每次受到有来源攻击时 </span><span style="color:#55FF55">若存在位置记录:</span><br>
+<span style="color:#FFAA00">传送到</span><span style="color:#FF55FF">上一次记录的位置</span><br>
+<span style="color:#FFAA00">同时 获得</span><span style="color:#FF5555">3s</span><span style="color:#AAAAAA">隐身效果</span><br>
+<span style="color:#FFAA00">并</span><span style="color:#55FFFF">删除</span><span style="color:#FFAA00">所传送到的</span><span style="color:#FF55FF">位置记录</span><br>
+<span style="color:#FFAA00">且你将获得</span><span style="color:#FF5555">1颗</span><span style="color:#AA00AA">末影珍珠 </span><span style="color:#FFAA00">最多持有</span><span style="color:#FF5555">1颗 </span><span style="color:#FFAA00">不可给予其他人</span><br>
+<span style="color:#AAAAAA">若处于飞雷神/反状态 </span><span style="color:#FFAA00">则</span><span style="color:#FF55FF">不进行传送</span><br>
 
 ### <span style="color:#FFAA00">[弩]</span> <span style="color:#55FFFF">8K</span>
 
 <span style="color:#FFAA00">装备牌</span><br>
 <span style="color:#AAAAAA">获得一把弩</span><br>
 
-### <span style="color:#FFAA00">[破碎剑刃]</span> <span style="color:#55FFFF">7K</span>
+### <span style="color:#FFAA00">[破碎剑刃]</span> <span style="color:#55FFFF">8K</span>
 
 <span style="color:#FFAA00">装备牌</span><br>
 <span style="color:#AAAAAA">获得一个破碎剑刃</span><br>
@@ -1024,25 +986,19 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#5555FF">+120% 攻击速度</span><br>
 <span style="color:#FF5555">-30% 攻击伤害</span><br>
 <span style="color:#55FFFF">佩戴时 每次使用近战武器攻击生物时：</span><br>
-<span style="color:#FF5555"> 有10%概率对被攻击者造成3s破甲效果</span><br>
+<span style="color:#FFAA00">有</span><span style="color:#55FF55">10%概率</span><span style="color:#FFAA00">对被攻击者造成</span><span style="color:#55FF55">3s</span><span style="color:#FFAA00">破甲效果</span><br>
 
 ### <span style="color:#FFAA00">[庆典礼炮]</span> <span style="color:#55FFFF">10K</span>
 
 <span style="color:#FFAA00">装备牌</span><br>
-<span style="color:#AAAAAA">获得一把耐久仅可发射8次</span><br>
+<span style="color:#AAAAAA">获得一把耐久仅可发射</span><span style="color:#FF5555">8次</span><br>
 <span style="color:#AAAAAA">且不会自动装填的弩</span><br>
 <span style="color:#AAAAAA">但每当你主手持这把弩时</span><br>
-<span style="color:#AAAAAA">都获得可造成平均8❤爆炸伤害的烟花火箭</span><br>
-<span style="color:#AAAAAA">该烟花火箭默认替换副手 并将副手原道具放入背包</span><br>
-<span style="color:#AAAAAA">每名玩家同一时间最多只能持有1个该烟花火箭</span><br>
-<span style="color:#AAAAAA">只有使用庆典礼炮才能发射该烟花火箭</span><br>
-<span style="color:#AAAAAA">且烟花火箭不可给予他人</span><br>
-
-### <span style="color:#FFAA00">[三叉戟]</span> <span style="color:#55FFFF">10K</span>
-
-<span style="color:#FFAA00">装备牌</span><br>
-<span style="color:#AAAAAA">获得一把三叉戟</span><br>
-<span style="color:#AAAAAA">自带忠诚III</span><br>
+<span style="color:#AAAAAA">都获得可造成平均</span><span style="color:#FF5555">8❤</span><span style="color:#FFAA00">爆炸伤害</span><span style="color:#AAAAAA">的烟花火箭</span><br>
+<span style="color:#AAAAAA">该烟花火箭默认</span><span style="color:#FFAA00">替换副手 </span><span style="color:#AAAAAA">并将</span><span style="color:#FFAA00">副手原道具放入背包</span><br>
+<span style="color:#AAAAAA">每名玩家同一时间最多只能持有</span><span style="color:#FF5555">1个</span><span style="color:#AAAAAA">该烟花火箭</span><br>
+<span style="color:#AAAAAA">只有使用</span><span style="color:#FFAA00">庆典礼炮</span><span style="color:#AAAAAA">才能发射该烟花火箭</span><br>
+<span style="color:#AAAAAA">且烟花火箭</span><span style="color:#FF55FF">不可给予他人</span><br>
 
 ### <span style="color:#FFAA00">[全息盾牌]</span> <span style="color:#55FFFF">12K</span>
 
@@ -1104,7 +1060,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">穿戴3件时 获得</span><span style="color:#FFAA00">抗性提升3</span><span style="color:#AAAAAA">与</span><span style="color:#555555">缓慢1</span><br>
 <span style="color:#AAAAAA">穿戴4件时 获得</span><span style="color:#FFAA00">抗性提升4</span><span style="color:#AAAAAA">与</span><span style="color:#555555">缓慢2</span><br>
 
-### <span style="color:#FFAA00">[鞋钉]</span> <span style="color:#55FFFF">4K</span>
+### <span style="color:#FFAA00">[鞋钉]</span> <span style="color:#55FFFF">7K</span>
 
 <span style="color:#FFAA00">装备牌</span><br>
 <span style="color:#AAAAAA">获得一个鞋钉</span><br>
@@ -1112,7 +1068,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#5555FF">+0.2 击退抗性</span><br>
 <span style="color:#5555FF">+10% 移动速度</span><br>
 <span style="color:#55FFFF">佩戴时 每次使用近战武器攻击生物时：</span><br>
-<span style="color:#FF5555"> 有10%概率对被攻击者额外造成10❤穿甲伤害</span><br>
+<span style="color:#FFAA00">有</span><span style="color:#55FF55">10%概率</span><span style="color:#FFAA00">对被攻击者额外造成</span><span style="color:#55FF55">10❤</span><span style="color:#FFAA00">穿甲伤害</span><br>
 
 ### <span style="color:#FFAA00">[血灵珠]</span> <span style="color:#55FFFF">11K</span>
 
@@ -1121,25 +1077,25 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">佩戴时：</span><br>
 <span style="color:#5555FF">+1 攻击伤害</span><br>
 <span style="color:#55FFFF">佩戴时 每次攻击生物时：</span><br>
-<span style="color:#FF5555"> 获得1层[嗜血]</span><br>
-<span style="color:#FF5555"> [嗜血]</span><br>
-<span style="color:#FF5555">  最多获得80层</span><br>
-<span style="color:#FF5555">  15层时获得力量I 之后每提升15层增加1级力量等级</span><br>
-<span style="color:#FF5555">  最高可获得力量IV</span><br>
-<span style="color:#FF5555">  未满15层时 每16s清空[嗜血]层数</span><br>
-<span style="color:#FF5555">  满15层以后 每2s失去等同于当前力量等级层的[嗜血]</span><br>
+<span style="color:#FFAA00">获得</span><span style="color:#FF5555">1层</span><span style="color:#AA0000">[嗜血]</span><br>
+<span style="color:#AA0000">[嗜血]</span><br>
+<span style="color:#FFAA00">最多获得</span><span style="color:#FF5555">80层</span><br>
+<span style="color:#FF5555">15层</span><span style="color:#FFAA00">时获得</span><span style="color:#FF5555">力量I </span><span style="color:#FFAA00">之后每提升</span><span style="color:#FF5555">15层</span><span style="color:#FFAA00">增加</span><span style="color:#FF5555">1级力量等级</span><br>
+<span style="color:#FFAA00">最高可获得</span><span style="color:#FF5555">力量IV</span><br>
+<span style="color:#FFAA00">未满15层时 每</span><span style="color:#FF5555">16s</span><span style="color:#FFAA00">清空</span><span style="color:#AA0000">[嗜血]</span><span style="color:#FFAA00">层数</span><br>
+<span style="color:#FFAA00">满15层以后 每</span><span style="color:#FF5555">2s</span><span style="color:#FFAA00">失去等同于</span><span style="color:#FF5555">当前力量等级层</span><span style="color:#FFAA00">的</span><span style="color:#AA0000">[嗜血]</span><br>
 
-### <span style="color:#FFAA00">[迅捷之羽]</span> <span style="color:#55FFFF">3K</span>
+### <span style="color:#FFAA00">[迅捷之羽]</span> <span style="color:#55FFFF">13K</span>
 
 <span style="color:#FFAA00">装备牌</span><br>
 <span style="color:#AAAAAA">获得一个迅捷之羽</span><br>
 <span style="color:#AAAAAA">佩戴时：</span><br>
 <span style="color:#5555FF">+30% 移动速度</span><br>
 <span style="color:#55FFFF">佩戴时 每次受到伤害时：</span><br>
-<span style="color:#FF5555"> 有10%概率触发效果[闪避]</span><br>
-<span style="color:#FF5555"> [闪避]</span><br>
-<span style="color:#FF5555">  触发后 获得3s速度III 记录并统计本次以及之后3次所受的伤害</span><br>
-<span style="color:#FF5555">  统计结束后 恢复等同于这4次伤害之和的血量 并获得3s速度III</span><br>
+<span style="color:#FFAA00">有</span><span style="color:#55FF55">10%概率</span><span style="color:#FFAA00">触发效果</span><span style="color:#FF55FF">[闪避]</span><br>
+<span style="color:#FF55FF">[闪避]</span><br>
+<span style="color:#FFAA00">触发后 获得</span><span style="color:#55FF55">3s</span><span style="color:#FFAA00">速度III 记录并统计本次以及之后</span><span style="color:#55FF55">3次</span><span style="color:#FFAA00">所受的伤害</span><br>
+<span style="color:#FFAA00">统计结束后 恢复等同于这</span><span style="color:#55FF55">4次</span><span style="color:#FFAA00">伤害之和的血量 并获得</span><span style="color:#55FF55">3s</span><span style="color:#FFAA00">速度III</span><br>
 
 ### <span style="color:#FFAA00">[重锤]</span> <span style="color:#55FFFF">8K</span>
 
@@ -1173,7 +1129,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 ### <span style="color:#FF5555">[豹猫]</span> <span style="color:#55FFFF">9K</span>
 
 <span style="color:#FF5555">图腾牌</span><br>
-<span style="color:#AAAAAA">在队伍图腾区生成</span><span style="color:#FF5555">豹猫</span><br>
+<span style="color:#AAAAAA">在队伍图腾区生成豹猫</span><br>
 <span style="color:#AAAAAA">图腾存活效果：</span><br>
 <span style="color:#AAAAAA">1.队伍玩家获得</span><span style="color:#FFAA00">速度2</span><br>
 <span style="color:#AAAAAA">2.每回合结束时 对敌方队伍的随机1个图腾造成</span><span style="color:#FF5555">4❤</span><span style="color:#AAAAAA">伤害</span><br>
@@ -1181,7 +1137,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 ### <span style="color:#FF5555">[村民]</span> <span style="color:#55FFFF">10K</span>
 
 <span style="color:#FF5555">图腾牌</span><br>
-<span style="color:#AAAAAA">在队伍图腾区生成</span><span style="color:#FF5555">村民</span><br>
+<span style="color:#AAAAAA">在队伍图腾区生成村民</span><br>
 <span style="color:#AAAAAA">存活效果：</span><br>
 <span style="color:#AAAAAA">1.队伍使用的怪物获得</span><span style="color:#FFAA00">抗性提升1</span><br>
 <span style="color:#AAAAAA">2.队伍铁傀儡获得</span><span style="color:#FFAA00">速度2</span><span style="color:#AAAAAA"> 每回合结束时为铁傀儡</span><span style="color:#FFAA00">回复血量</span><br>
@@ -1190,42 +1146,42 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 ### <span style="color:#FF5555">[海龟]</span> <span style="color:#55FFFF">10K</span>
 
 <span style="color:#FF5555">图腾牌</span><br>
-<span style="color:#AAAAAA">在队伍图腾区生成</span><span style="color:#FF5555">海龟</span><br>
+<span style="color:#AAAAAA">在队伍图腾区生成海龟</span><br>
 <span style="color:#AAAAAA">图腾存活效果：</span><br>
 <span style="color:#AAAAAA">1.敌方使用的怪物获得</span><span style="color:#FF5555">缓慢1</span><br>
 
 ### <span style="color:#FF5555">[鸡]</span> <span style="color:#55FFFF">15K</span>
 
 <span style="color:#FF5555">图腾牌</span><br>
-<span style="color:#AAAAAA">在队伍图腾区生成</span><span style="color:#FF5555">鸡</span><br>
+<span style="color:#AAAAAA">在队伍图腾区生成鸡</span><br>
 <span style="color:#AAAAAA">图腾存活效果：</span><br>
 <span style="color:#AAAAAA">1.每回合开始时 队伍所有玩家多获得</span><span style="color:#FFAA00">5K</span><br>
 
 ### <span style="color:#FF5555">[流浪商人]</span> <span style="color:#55FFFF">14K</span>
 
 <span style="color:#FF5555">图腾牌</span><br>
-<span style="color:#AAAAAA">在队伍图腾区生成</span><span style="color:#FF5555">流浪商人</span><br>
+<span style="color:#AAAAAA">在队伍图腾区生成流浪商人</span><br>
 <span style="color:#AAAAAA">图腾存活效果：</span><br>
 <span style="color:#AAAAAA">1.每回合开始时 队伍所有玩家多获得</span><span style="color:#FFAA00">1张牌</span><br>
 
 ### <span style="color:#FF5555">[蘑菇牛]</span> <span style="color:#55FFFF">18K</span>
 
 <span style="color:#FF5555">图腾牌</span><br>
-<span style="color:#AAAAAA">在队伍图腾区生成</span><span style="color:#FF5555">蘑菇牛</span><br>
+<span style="color:#AAAAAA">在队伍图腾区生成蘑菇牛</span><br>
 <span style="color:#AAAAAA">图腾存活效果：</span><br>
-<span style="color:#AAAAAA">1.队伍玩家</span><span style="color:#FFAA00">免疫</span>失明 缓慢 虚弱等负面效果<br>
+<span style="color:#AAAAAA">1.队伍玩家</span><span style="color:#FFAA00">免疫</span><span style="color:#AAAAAA">失明 缓慢 虚弱等负面效果</span><br>
 
 ### <span style="color:#FF5555">[牛]</span> <span style="color:#55FFFF">8K</span>
 
 <span style="color:#FF5555">图腾牌</span><br>
-<span style="color:#AAAAAA">在队伍图腾区生成</span><span style="color:#FF5555">牛</span><br>
+<span style="color:#AAAAAA">在队伍图腾区生成牛</span><br>
 <span style="color:#AAAAAA">图腾存活效果：</span><br>
 <span style="color:#AAAAAA">1.队伍玩家获得</span><span style="color:#FFAA00">力量1</span><br>
 
 ### <span style="color:#FF5555">[培养尸]</span> <span style="color:#55FFFF">18K</span>
 
 <span style="color:#FF5555">图腾牌</span><br>
-<span style="color:#AAAAAA">在队伍图腾区生成</span><span style="color:#FF5555">培养尸</span><br>
+<span style="color:#AAAAAA">在队伍图腾区生成</span><span style="color:#FFAA00">培养尸</span><br>
 <span style="color:#AAAAAA">图腾存活效果：</span><br>
 <span style="color:#AAAAAA">1.队伍玩家获得</span><span style="color:#FFAA00">防火</span><br>
 <span style="color:#AAAAAA">2.</span><span style="color:#FFAA00">培养尸</span><span style="color:#AAAAAA">在造成</span><span style="color:#FFAA00">30❤</span><span style="color:#AAAAAA">的生命之后变为</span><span style="color:#00AA00">[尸帝]</span><span style="color:#AAAAAA"> 置入随机一名友方玩家手中</span><br>
@@ -1243,14 +1199,14 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 ### <span style="color:#FF5555">[兔]</span> <span style="color:#55FFFF">6K</span>
 
 <span style="color:#FF5555">图腾牌</span><br>
-<span style="color:#AAAAAA">在队伍图腾区生成</span><span style="color:#FF5555">兔</span><br>
+<span style="color:#AAAAAA">在队伍图腾区生成兔</span><br>
 <span style="color:#AAAAAA">图腾存活效果：</span><br>
 <span style="color:#AAAAAA">1.队伍玩家获得</span><span style="color:#FFAA00">跳跃提升3</span><br>
 
 ### <span style="color:#FF5555">[羊]</span> <span style="color:#55FFFF">12K</span>
 
 <span style="color:#FF5555">图腾牌</span><br>
-<span style="color:#AAAAAA">在队伍图腾区生成</span><span style="color:#FF5555">羊</span><br>
+<span style="color:#AAAAAA">在队伍图腾区生成羊</span><br>
 <span style="color:#AAAAAA">图腾存活效果：</span><br>
 <span style="color:#AAAAAA">1.每回合结束时为队伍玩家回复血量</span><span style="color:#55FF55">6❤</span><br>
 <span style="color:#AAAAAA">2.每回合结束时为队伍图腾回复血量</span><span style="color:#55FF55">1❤</span><br>
@@ -1265,7 +1221,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 ### <span style="color:#FF5555">[猪]</span> <span style="color:#55FFFF">8K</span>
 
 <span style="color:#FF5555">图腾牌</span><br>
-<span style="color:#AAAAAA">在队伍图腾区生成</span><span style="color:#FF5555">猪</span><br>
+<span style="color:#AAAAAA">在队伍图腾区生成猪</span><br>
 <span style="color:#AAAAAA">图腾存活效果：</span><br>
 <span style="color:#AAAAAA">1.队伍玩家获得</span><span style="color:#FFAA00">抗性提升1</span><br>
 
@@ -1276,7 +1232,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#FFFFFF">神迹牌</span><br>
 <span style="color:#AAAAAA">使用后获得配件</span><span style="color:#FF55FF">[变废为宝]</span><br>
 <span style="color:#AAAAAA">佩戴效果:</span><br>
-<span style="color:#FFFF55">获得能力[无限制洗牌]</span><br>
+<span style="color:#FFFF55">获得能力</span><span style="color:#FF5555">[无限制洗牌]</span><br>
 <span style="color:#55FF55">使用墓园狂欢后: </span><br>
 <span style="color:#55FF55">再获得的墓园狂欢将变为狂欢僵尸&#42;48</span><br>
 <span style="color:#FF55FF">使用贪欲魔盒后: </span><br>
@@ -1284,26 +1240,26 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#5555FF">使用虚空回响后: </span><br>
 <span style="color:#5555FF">效果生效期间 再使用虚空回响将获得无用之基&#42;16</span><br>
 <span style="color:#FF5555">[无限制洗牌]</span><br>
-<span style="color:#FF5555">每当你潜行并扔出一张非衍生牌时 扔出的牌将被熔铸</span><br>
-<span style="color:#FF5555">熔铸任意非衍生牌后 你将有a%: b%: c%的概率发生如下事件:</span><br>
-<span style="color:#FF5555">不发生任何事情: 重新抽取1张同类型牌: 重新抽取2张同类型牌</span><br>
+<span style="color:#FF5555">每当你潜行并扔出一张</span><span style="color:#AAAAAA">非衍生牌</span><span style="color:#FF5555">时 扔出的牌将被熔铸</span><br>
+<span style="color:#FF5555">熔铸任意</span><span style="color:#AAAAAA">非衍生牌</span><span style="color:#FF5555">后 你将有</span><span style="color:#55FF55">a%</span><span style="color:#AAAAAA">: </span><span style="color:#55FF55">b%</span><span style="color:#AAAAAA">: </span><span style="color:#55FF55">c%</span><span style="color:#FF5555">的概率发生如下事件:</span><br>
+<span style="color:#FFFFFF">不发生任何事情</span><span style="color:#AAAAAA">: </span><span style="color:#FFFF55">重新抽取1张同类型牌</span><span style="color:#AAAAAA">: </span><span style="color:#FF55FF">重新抽取2张同类型牌</span><br>
 <span style="color:#55FFFF">使用后 你将获得三种不同类型的变废为宝中的随机一种</span><br>
-<span style="color:#FFAA00">类型A: a=60 b=20 c=20</span><br>
-<span style="color:#FFAA00">类型B: a=40 b=60 c=0</span><br>
-<span style="color:#FFAA00">类型C: a=70 b=0 c=30</span><br>
-<span style="color:#AAAAAA">(此处的a,b,c的值 即为上文介绍中a% b% c%中的值)</span><br>
+<span style="color:#FFAA00">类型A: </span><span style="color:#55FF55">a</span><span style="color:#AAAAAA">=</span><span style="color:#FF5555">60 </span><span style="color:#55FF55">b</span><span style="color:#AAAAAA">=</span><span style="color:#FF5555">20 </span><span style="color:#55FF55">c</span><span style="color:#AAAAAA">=</span><span style="color:#FF5555">20</span><br>
+<span style="color:#FFAA00">类型B: </span><span style="color:#55FF55">a</span><span style="color:#AAAAAA">=</span><span style="color:#FF5555">40 </span><span style="color:#55FF55">b</span><span style="color:#AAAAAA">=</span><span style="color:#FF5555">60 </span><span style="color:#55FF55">c</span><span style="color:#AAAAAA">=</span><span style="color:#FF5555">0</span><br>
+<span style="color:#FFAA00">类型C: </span><span style="color:#55FF55">a</span><span style="color:#AAAAAA">=</span><span style="color:#FF5555">70 </span><span style="color:#55FF55">b</span><span style="color:#AAAAAA">=</span><span style="color:#FF5555">0 </span><span style="color:#55FF55">c</span><span style="color:#AAAAAA">=</span><span style="color:#FF5555">30</span><br>
+<span style="color:#AAAAAA"><i>(此处的a,b,c的值 即为上文介绍中a% b% c%中的值)</i></span><br>
 
 ### <span style="color:#FFFFFF">[飞雷神•反]</span> <span style="color:#55FFFF">15K</span>
 
 <span style="color:#FFFFFF">神迹牌</span><br>
 <span style="color:#AAAAAA">将敌方一位玩家传到我方阵营</span><span style="color:#FFAA00">10秒后返回</span><br>
-<span style="color:#555555">PVP回合禁用</span><br>
+<span style="color:#555555"><i>PVP回合禁用</i></span><br>
 
 ### <span style="color:#FFFFFF">[飞雷神]</span> <span style="color:#55FFFF">0K</span>
 
 <span style="color:#FFFFFF">神迹牌</span><br>
 <span style="color:#AAAAAA">使用后你传送到</span><span style="color:#FF5555">敌方区域</span><span style="color:#AAAAAA"> 10s后折回</span><br>
-<span style="color:#555555">PVP回合禁用</span><br>
+<span style="color:#555555"><i>PVP回合禁用</i></span><br>
 
 ### <span style="color:#FFFFFF">[复生诅咒]</span>
 
@@ -1318,11 +1274,11 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">永世枯竭</span><br>
 <span style="color:#AAAAAA">使你以后每回合增加的Kmax与抽取牌数</span><span style="color:#555555">折半</span><br>
 <span style="color:#AAAAAA">折半后省略小数部分</span><br>
-<span style="color:#AAAAAA">&#42;本牌在一局游戏内最多在两队各出现一次&#42;</span><br>
-<span style="color:#AAAAAA">&#42;复活后[永世枯竭]与[复生诅咒]的效果均将消失&#42;</span><br>
-<span style="color:#FFAA00">&#42;禁字决满层玩家可使用以放弃禁字决层数&#42;</span><br>
-<span style="color:#FFAA00">&#42;从而获得以140❤复活的能力&#42;</span><br>
-<span style="color:#AAAAAA">&#42;本牌不可复制&#42;</span><br>
+<span style="color:#AAAAAA"><i>&#42;本牌在一局游戏内最多在两队各出现一次&#42;</i></span><br>
+<span style="color:#AAAAAA"><i>&#42;复活后[永世枯竭]与[复生诅咒]的效果均将消失&#42;</i></span><br>
+<span style="color:#FFAA00"><i>&#42;禁字决满层玩家可使用以放弃禁字决层数&#42;</i></span><br>
+<span style="color:#FFAA00"><i>&#42;从而获得以140❤复活的能力&#42;</i></span><br>
+<span style="color:#AAAAAA"><i>&#42;本牌不可复制&#42;</i></span><br>
 
 ### <span style="color:#FFFFFF">[复制]</span> <span style="color:#55FFFF">0K</span>
 
@@ -1348,8 +1304,8 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 <span style="color:#FFFFFF">神迹牌</span><br>
 <span style="color:#AAAAAA">获得一次</span><span style="color:#FF55FF">瞬间治疗 </span><span style="color:#AAAAAA">恢复自身</span><span style="color:#FFAA00">所有生命值</span><br>
-<span style="color:#AAAAAA">&#42;瞬间治疗免疫重伤&#42;</span><br>
-<span style="color:#555555">&#42;提示: 消耗Kmax的牌 即便在非本队回合也可使用&#42;</span><br>
+<span style="color:#AAAAAA"><i>&#42;瞬间治疗免疫重伤&#42;</i></span><br>
+<span style="color:#555555"><i>&#42;提示: 消耗Kmax的牌 即便在非本队回合也可使用&#42;</i></span><br>
 
 ### <span style="color:#FFFFFF">[来日偿还]</span> <span style="color:#55FFFF">5Kmax</span>
 
@@ -1379,20 +1335,20 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">这次掷出的随机数最小值为1 最大值为该方全部存活玩家数量</span><br>
 <span style="color:#AAAAAA">掷完后 根据掷出的点数 从这一方里随机选取等量玩家</span><br>
 <span style="color:#AAAAAA">并立即击杀所有被选中的玩家</span><br>
-<span style="color:#555555">&#42;若数值低的一方为使用该牌方&#42;</span><br>
-<span style="color:#555555">&#42;则被选中的玩家一定包含使用该牌的玩家&#42;</span><br>
+<span style="color:#555555"><i>&#42;若数值低的一方为使用该牌方&#42;</i></span><br>
+<span style="color:#555555"><i>&#42;则被选中的玩家一定包含使用该牌的玩家&#42;</i></span><br>
 <span style="color:#AAAAAA">若比较两队掷出的数值相同 则再掷一次随机数</span><br>
 <span style="color:#AAAAAA">这次掷出的随机数最小值为1 最大值为存活人数最少方存活人数</span><br>
 <span style="color:#AAAAAA">掷完后 根据掷出的点数 从双方存活玩家里各随机选取等量玩家</span><br>
 <span style="color:#AAAAAA">并立即使所有被选中的玩家受到50❤真实伤害</span><br>
-<span style="color:#555555">&#42;提示: 消耗Kmax的牌 即便在非本队回合也可使用&#42;</span><br>
+<span style="color:#555555"><i>&#42;提示: 消耗Kmax的牌 即便在非本队回合也可使用&#42;</i></span><br>
 
 ### <span style="color:#FFFFFF">[魔王残躯]</span> <span style="color:#55FFFF">45K</span>
 
 <span style="color:#FFFFFF">神迹牌</span><br>
-<span style="color:#FFFF55">下文中 我们将用a代表敌方玩家数量</span><br>
-<span style="color:#FFFF55">用b代表敌方全体玩家拥有的神器总数</span><br>
-<span style="color:#FFFF55">用c代表0.5&#42;b并向上取整的值</span><br>
+<span style="color:#FFFF55">下文中 我们将用</span><span style="color:#FF5555">a</span><span style="color:#FFFF55">代表敌方玩家数量</span><br>
+<span style="color:#FFFF55">用</span><span style="color:#FF5555">b</span><span style="color:#FFFF55">代表敌方全体玩家拥有的神器总数</span><br>
+<span style="color:#FFFF55">用</span><span style="color:#FF5555">c</span><span style="color:#FFFF55">代表</span><span style="color:#FF5555">0.5&#42;b</span><span style="color:#FFFF55">并向上取整的值</span><br>
 <span style="color:#FFAA00">若当前场上无你方boss 则从以下几个boss里随机选择一种 在敌方生成该boss</span><br>
 <span style="color:#FFAA00">&#42;boss被召唤时 场上怪物将被转化为特殊的boss召唤怪物&#42;</span><br>
 <span style="color:#FFAA00">&#42;boss存在期间 你方使用军团/基本牌时将被转化为其他牌&#42;</span><br>
@@ -1445,7 +1401,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ### <span style="color:#FFFFFF">[破釜沉舟]</span>
 
-<span style="color:#FFFFFF">神迹牌</span><br>
+<span style="color:#5555FF">神迹牌</span><br>
 <span style="color:#AAAAAA">使你的Kmax归零 </span><span style="color:#AAAAAA">并随机复活一名你方已死亡玩家</span><br>
 <span style="color:#AAAAAA">若成功复活任意玩家 则使你方全体成员最大生命减半</span><br>
 <span style="color:#555555">&#42;提示: 消耗Kmax的牌 即便在非本队回合也可使用&#42;</span><br>
@@ -1458,7 +1414,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">穿戴2件时 获得</span><span style="color:#FFAA00">抗性提升2</span><br>
 <span style="color:#AAAAAA">穿戴3件时 获得</span><span style="color:#FFAA00">抗性提升3</span><span style="color:#AAAAAA">与</span><span style="color:#555555">缓慢1</span><br>
 <span style="color:#AAAAAA">穿戴4件时 获得</span><span style="color:#FFAA00">抗性提升4</span><span style="color:#AAAAAA">与</span><span style="color:#555555">缓慢2</span><br>
-<span style="color:#555555">&#42;提示: 消耗Kmax的牌 即便在非本队回合也可使用&#42;</span><br>
+<span style="color:#555555"><i>&#42;提示: 消耗Kmax的牌 即便在非本队回合也可使用&#42;</i></span><br>
 
 ### <span style="color:#FFFFFF">[燃己为光]</span> <span style="color:#55FFFF">0Kmax</span>
 
@@ -1468,20 +1424,20 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">同时 本次死亡无视复生诅咒</span><br>
 <span style="color:#AAAAAA">在击杀前 将: </span><br>
 <span style="color:#AAAAAA">统计使用者的最大生命 将其平均分给全部队友</span><br>
-<span style="color:#AAAAAA">并且额外为全体队友增加5❤最大生命</span><br>
+<span style="color:#AAAAAA">并且额外为全体队友增加</span><span style="color:#FF5555">5❤</span><span style="color:#AAAAAA">最大生命</span><br>
 <span style="color:#AAAAAA">统计使用者的剩余血量与临时生命之和</span><br>
 <span style="color:#AAAAAA">将其转化为生命恢复量 平均分给全部队友</span><br>
-<span style="color:#AAAAAA">并且额外为全体队友再恢复16❤生命</span><br>
+<span style="color:#AAAAAA">并且额外为全体队友再恢复</span><span style="color:#FF5555">16❤</span><span style="color:#AAAAAA">生命</span><br>
 <span style="color:#AAAAAA">清空使用者背包内的全部非衍生牌</span><br>
 <span style="color:#AAAAAA">将清空的牌数转化为抽牌次数 平均分给全体队友</span><br>
-<span style="color:#AAAAAA">并且额外为全体队友增加2次抽牌次数</span><br>
+<span style="color:#AAAAAA">并且额外为全体队友增加</span><span style="color:#FF5555">2次</span><span style="color:#AAAAAA">抽牌次数</span><br>
 <span style="color:#AAAAAA">清空使用者背包内的全部由装备牌所得的武器、护甲与饰品</span><br>
-<span style="color:#AAAAAA">每清空1把武器/1件饰品/4件护甲 就使随机一名队友抽取2张装备牌</span><br>
+<span style="color:#AAAAAA">每清空</span><span style="color:#FF5555">1把</span><span style="color:#AAAAAA">武器/</span><span style="color:#FF5555">1件</span><span style="color:#AAAAAA">饰品/</span><span style="color:#FF5555">4件</span><span style="color:#AAAAAA">护甲 就使随机一名队友抽取</span><span style="color:#FF5555">2张</span><span style="color:#AAAAAA">装备牌</span><br>
 <span style="color:#AAAAAA">清空使用者背包内的全部神器</span><br>
-<span style="color:#AAAAAA">每清空1件神器 就使随机一名队友抽取1次王之宝库</span><br>
+<span style="color:#AAAAAA">每清空</span><span style="color:#FF5555">1件</span><span style="color:#AAAAAA">神器 就使随机一名队友抽取</span><span style="color:#FF5555">1次</span><span style="color:#AAAAAA">王之宝库</span><br>
 <span style="color:#AAAAAA">最后 清空使用者背包内的其他物品</span><br>
 <span style="color:#AAAAAA">并击杀使用者</span><br>
-<span style="color:#555555">&#42;为最终的胜利 我将化作星光照耀&#42;</span><br>
+<span style="color:#555555"><i>&#42;为最终的胜利 我将化作星光照耀&#42;</i></span><br>
 
 ### <span style="color:#FFFFFF">[胜利号角]</span> <span style="color:#55FFFF">4K</span>
 
@@ -1515,18 +1471,18 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 <span style="color:#FFFFFF">神迹牌</span><br>
 <span style="color:#AAAAAA">使用后融毁你背包内的全部牌</span><br>
-<span style="color:#AAAAAA">每融毁一张则按照其类型 为你增加如下时长的抗性提升V效果:</span><br>
-<span style="color:#AAAAAA">基本牌: 4s</span><br>
-<span style="color:#AAAAAA">军团牌: 8s</span><br>
-<span style="color:#AAAAAA">法术牌: 12s</span><br>
-<span style="color:#AAAAAA">装备牌: 12s</span><br>
-<span style="color:#AAAAAA">图腾牌: 16s</span><br>
-<span style="color:#AAAAAA">陷阱牌: 8s</span><br>
-<span style="color:#AAAAAA">诅咒牌: 8s</span><br>
-<span style="color:#AAAAAA">神迹牌: 60s</span><br>
+<span style="color:#AAAAAA">每融毁一张则按照其类型 为你增加如下时长的</span><span style="color:#FFAA00">抗性提升V</span><span style="color:#AAAAAA">效果:</span><br>
+<span style="color:#5555FF">基本牌: </span><span style="color:#FF55FF">4s</span><br>
+<span style="color:#00AA00">军团牌: </span><span style="color:#FF55FF">8s</span><br>
+<span style="color:#AA00AA">法术牌: </span><span style="color:#FF55FF">12s</span><br>
+<span style="color:#FFAA00">装备牌: </span><span style="color:#FF55FF">12s</span><br>
+<span style="color:#FF5555">图腾牌: </span><span style="color:#FF55FF">16s</span><br>
+<span style="color:#00AAAA">陷阱牌: </span><span style="color:#FF55FF">8s</span><br>
+<span style="color:#555555">诅咒牌: </span><span style="color:#FF55FF">8s</span><br>
+<span style="color:#FFFFFF">神迹牌: </span><span style="color:#FF55FF">60s</span><br>
 <span style="color:#AAAAAA">随后 根据你所获得的抗性提升的总时长</span><br>
 <span style="color:#AAAAAA">为你带来持续时长相同的重伤效果</span><br>
-<span style="color:#AAAAAA">且抗性提升V生效时 禁止使用绝处逢生</span><br>
+<span style="color:#AAAAAA">且</span><span style="color:#FFAA00">抗性提升V</span><span style="color:#AAAAAA">生效时 </span><span style="color:#FF5555">禁止使用绝处逢生</span><br>
 
 ### <span style="color:#FFFFFF">[虚空回响]</span> <span style="color:#55FFFF">2K</span>
 
@@ -1539,7 +1495,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#FFFFFF">神迹牌</span><br>
 <span style="color:#AAAAAA">召唤1只</span><span style="color:#FFAA00">监守者</span><br>
 <span style="color:#AAAAAA">监守者基础血量=[</span><span style="color:#FF5555">15❤</span><span style="color:#FFAA00">&#42;敌方玩家存活人数</span><span style="color:#AAAAAA">]</span><br>
-<span style="color:#555555">血量最多为100❤</span><br>
+<span style="color:#555555"><i>血量最多为100❤</i></span><br>
 
 ## 陷阱牌（13 张）
 
@@ -1634,23 +1590,13 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">条件：敌方任意玩家回合内使用</span><span style="color:#FF55FF">第2张法术牌</span><span style="color:#AAAAAA">时</span><br>
 <span style="color:#AAAAAA">触发：该法术失效</span><br>
 
-## 诅咒牌（15 张）
-
-### <span style="color:#555555">[背叛]</span> <span style="color:#55FFFF">6K</span>
-
-<span style="color:#555555">诅咒牌</span><br>
-<span style="color:#AAAAAA">接下来20s内打开敌方队伍友伤 </span><br>
-<span style="color:#AAAAAA">且敌方玩家攻击生物后</span><br>
-<span style="color:#AAAAAA">对其它1名敌方玩家造成</span><span style="color:#FF55FF">1♥法术伤害</span><span style="color:#AAAAAA">(每刻最多触发一次)</span><br>
-<span style="color:#AAAAAA">若使用之前敌方友伤已开启</span><br>
-<span style="color:#AAAAAA">则这个时间改为回合剩余时间</span><br>
-<span style="color:#555555"><i>PVP回合禁用</i></span><br>
+## 诅咒牌（14 张）
 
 ### <span style="color:#555555">[沉默]</span> <span style="color:#55FFFF">5K</span>
 
 <span style="color:#555555">诅咒牌</span><br>
 <span style="color:#AAAAAA">持续清除敌方所有玩家身边的掉落物 持续至下回合结束</span><br>
-<span style="color:#555555">PVP回合禁用</span><br>
+<span style="color:#555555"><i>PVP回合禁用</i></span><br>
 
 ### <span style="color:#555555">[颠倒]</span> <span style="color:#55FFFF">1K</span>
 
@@ -1672,7 +1618,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#555555">诅咒牌</span><br>
 <span style="color:#AAAAAA">打开敌方队伍友伤 持续至回合结束</span><br>
 <span style="color:#AAAAAA">若敌方仅存一名玩家 则旋转敌方玩家</span><span style="color:#FF5555">1.25s</span><br>
-<span style="color:#555555">PVP回合禁用</span><br>
+<span style="color:#555555"><i>PVP回合禁用</i></span><br>
 
 ### <span style="color:#555555">[截断]</span> <span style="color:#55FFFF">2K</span>
 
@@ -1688,14 +1634,14 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 <span style="color:#555555">诅咒牌</span><br>
 <span style="color:#AAAAAA">给敌方全体玩家施加速度100 持续3s</span><br>
-<span style="color:#555555"><i>*速度低了是增益*</i></span><br>
-<span style="color:#555555"><i>*速度高了可就是减益了*</i></span><br>
+<span style="color:#555555"><i>&#42;速度低了是增益&#42;</i></span><br>
+<span style="color:#555555"><i>&#42;速度高了可就是减益了&#42;</i></span><br>
 
 ### <span style="color:#555555">[屏蔽]</span> <span style="color:#55FFFF">0K</span>
 
 <span style="color:#555555">诅咒牌</span><br>
 <span style="color:#AAAAAA">使用后 敌方全体玩家获得持续一回合的如下效果:</span><br>
-<span style="color:#AAAAAA"> 任何玩家的用牌信息都会被显示为\"使用了?????\"</span><br>
+<span style="color:#AAAAAA"> 任何玩家的用牌信息都会被显示为"使用了?????"</span><br>
 <span style="color:#AAAAAA">但你方仍会触发陷阱牌 触发陷阱时将显示触发的陷阱</span><br>
 <span style="color:#AAAAAA">一回合内多次使用不可叠加时长</span><br>
 
@@ -1725,28 +1671,28 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">对敌方所有玩家造成</span><span style="color:#FFFFFF">3❤真实伤害</span><br>
 <span style="color:#AAAAAA">施加</span><span style="color:#FFAA00">禁疗</span><span style="color:#AAAAAA"> 持续至下回合结束</span><br>
 <span style="color:#555555">禁疗:非瞬间治疗与生命恢复的治疗效果失效</span><br>
-<span style="color:#555555">PVP回合禁用</span><br>
+<span style="color:#555555"><i>PVP回合禁用</i></span><br>
 
-## 衍生牌（29 张）
+## 衍生牌（9 张）
 
 ### <span style="color:#FFFFFF">[定息存折]</span> <span style="color:#55FFFF">0Kmax</span>
 
 <span style="color:#FFAA00">F键</span><span style="color:#AAAAAA">使用 一次性物品</span><br>
-使用效果: <br>
-<span style="color:#AAAAAA">初始使用可恢复10❤生命</span><br>
-<span style="color:#AAAAAA">以后每过一回合增加5❤可恢复生命</span><br>
-<span style="color:#AAAAAA">最多可恢复30❤生命</span><br>
-<span style="color:#AAAAAA">进入PVP回合后 固定恢复30❤生命</span><br>
+<span style="color:#AAAAAA">使用效果: </span><br>
+<span style="color:#AAAAAA">初始使用可</span><span style="color:#55FF55">恢复</span><span style="color:#FF5555">10❤</span><span style="color:#FFAA00">生命</span><br>
+<span style="color:#AAAAAA">以后每过一回合增加</span><span style="color:#FF5555">5❤</span><span style="color:#FFAA00">可恢复生命</span><br>
+<span style="color:#AAAAAA">最多可</span><span style="color:#55FF55">恢复</span><span style="color:#FF5555">30❤</span><span style="color:#FFAA00">生命</span><br>
+<span style="color:#FFFF55">进入PVP回合后 </span><span style="color:#55FF55">固定恢复</span><span style="color:#FF5555">30❤</span><span style="color:#FFAA00">生命</span><br>
 <span style="color:#AAAAAA">========---------=======</span><br>
-<span style="color:#FFAA00">        当前存款: 10❤</span><br>
+<span style="color:#FFAA00">        当前存款: </span><span style="color:#FF5555">10❤</span><br>
 <span style="color:#AAAAAA">========---------=======</span><br>
 
 ### <span style="color:#FFFFFF">[紧急避险]</span> <span style="color:#55FFFF">0Kmax</span>
 
 <span style="color:#FFAA00">F键</span><span style="color:#AAAAAA">使用 一次性物品</span><br>
-使用后: <br>
-<span style="color:#AAAAAA">获得时长为15s的40❤</span><span style="color:#FFAA00">临时生命</span><br>
-<span style="color:#AAAAAA">并获得时长为15s的速度III效果</span><br>
+<span style="color:#AAAAAA">使用后: </span><br>
+<span style="color:#AAAAAA">获得时长为</span><span style="color:#FF5555">15s</span><span style="color:#AAAAAA">的</span><span style="color:#FF5555">40❤</span><span style="color:#FFAA00">临时生命</span><br>
+<span style="color:#AAAAAA">并获得时长为</span><span style="color:#FF5555">15s</span><span style="color:#AAAAAA">的</span><span style="color:#FFFFFF">速度III</span><span style="color:#AAAAAA">效果</span><br>
 
 ### <span style="color:#AA0000">[禁字决]</span> <span style="color:#55FFFF">5K</span>
 
@@ -1776,34 +1722,34 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">每使用一定次数 狂欢僵尸都会增强</span><br>
 <span style="color:#AAAAAA">且狂欢僵尸不会在boss在场时被冻结</span><br>
 
-### <span style="color:#FFAA00">[龙息]</span> <span style="color:#55FFFF">0Kmax</span>
+### <span style="color:#FFFFFF">[龙息]</span> <span style="color:#55FFFF">0Kmax</span>
 
 <span style="color:#FFAA00">F键</span><span style="color:#AAAAAA">使用 一次性物品</span><br>
-使用后: <br>
+<span style="color:#AAAAAA">使用后: </span><br>
 <span style="color:#AAAAAA">净化队伍玩家</span><span style="color:#FFAA00">负面效果</span><br>
 <span style="color:#AAAAAA">周围敌对怪物获得飘浮</span><br>
-<span style="color:#AAAAAA">并给予你</span>时长为5s的生命恢复IV<br>
-一共可恢复8❤生命<br>
-*生命恢复同样免疫重伤*<br>
+<span style="color:#AAAAAA">并给予你</span><span style="color:#FFAA00">时长为</span><span style="color:#FF5555">5s</span><span style="color:#AAAAAA">的</span><span style="color:#FF55FF">生命恢复IV</span><br>
+<span style="color:#AAAAAA">一共可恢复</span><span style="color:#FF5555">8❤</span><span style="color:#FFAA00">生命</span><br>
+<span style="color:#AAAAAA"><i>&#42;生命恢复同样免疫重伤&#42;</i></span><br>
 
 ### <span style="color:#FFFFFF">[轻型炸药]</span> <span style="color:#55FFFF">0Kmax</span>
 
-<span style="color:#AAAAAA">可右键使用</span><br>
-使用后: <br>
+<span style="color:#AAAAAA">可</span><span style="color:#55FF55">右键</span><span style="color:#AAAAAA">使用</span><br>
+<span style="color:#AAAAAA">使用后: </span><br>
 <span style="color:#AAAAAA">向你视角朝向方向发射一颗</span><span style="color:#FFAA00">火球</span><br>
-<span style="color:#AAAAAA">火球爆炸点可造成高达24❤的爆炸伤害</span><br>
-<span style="color:#AAAAAA">直接击中敌人还能造成燃烧与弹射物伤害</span><br>
+<span style="color:#AAAAAA">火球爆炸点可造成高达</span><span style="color:#FF5555">24❤</span><span style="color:#FFAA00">的爆炸伤害</span><br>
+<span style="color:#AAAAAA">直接击中敌人还能造成</span><span style="color:#FFAA00">燃烧与弹射物伤害</span><br>
 <span style="color:#AAAAAA">但发射出的火球爆炸也会对自己造成伤害</span><br>
 
 ### <span style="color:#00AA00">[尸帝]</span> <span style="color:#55FFFF">15K</span>
 
-<span style="color:#5555FF">衍生牌</span><br>
+<span style="color:#00AA00">衍生牌</span><br>
 <span style="color:#AAAAAA">召唤1只</span><span style="color:#FFAA00">全套保护5附魔合金套</span><span style="color:#AAAAAA">与</span><span style="color:#FFAA00">锋利5合金剑</span><br>
 <span style="color:#AAAAAA">存活时持续给周围5格内</span><span style="color:#FFAA00">僵尸抗性提升2</span><br>
 <span style="color:#AAAAAA">将场上所有僵尸化为</span><span style="color:#FFAA00">尸帝仆从</span><br>
 <span style="color:#FF5555">谁言僵尸无大帝</span><br>
 
-### <span style="color:#FF55FF">[贪欲]</span> <span style="color:#55FFFF">0K</span>
+### <span style="color:#FF55FF">[贪欲]</span> <span style="color:#55FFFF">0Kmax</span>
 
 <span style="color:#FFFFFF">贪欲魔盒</span><br>
 <span style="color:#FFAA00">+2K并抽一张牌</span><br>
@@ -1811,105 +1757,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 <span style="color:#AAAAAA">每层罪恶值将使队内玩家</span><span style="color:#FF5555">最大生命-2❤</span><br>
 <span style="color:#AAAAAA">当罪恶值达到3层时开启</span><span style="color:#FFAA00">潘多拉魔盒</span><span style="color:#AAAAAA"> 它将不定时的</span><span style="color:#FFAA00">召唤怪物/使用诅咒牌/随机法术</span><br>
 <span style="color:#FF5555">层数越高 释放越频繁!</span><br>
-
-### <span style="color:#FF5555">[暴怒图腾]</span>
-
-<span style="color:#AAAAAA">触发后</span><br>
-<span style="color:#FFAA00"> ♥</span><span style="color:#00AA00">+20</span><span style="color:#555555"><i> 60s</i></span><br>
-<span style="color:#FF5555"> ♥</span><span style="color:#00AA00">+10</span><br>
-<span style="color:#00AA00"> 抗性提升5</span><span style="color:#555555"><i> 10s</i></span><br>
-<span style="color:#00AA00"> 速度5</span><span style="color:#555555"><i> 30s</i></span><br>
-<span style="color:#00AA00"> 力量5</span><span style="color:#555555"><i> 30s</i></span><br>
-
-### <span style="color:#55FFFF">[冻结图腾]</span>
-
-<span style="color:#AAAAAA">触发后</span><br>
-<span style="color:#FFAA00"> ♥</span><span style="color:#00AA00">+20</span><span style="color:#555555"><i> 60s</i></span><br>
-<span style="color:#FF5555"> ♥</span><span style="color:#00AA00">+10</span><br>
-<span style="color:#55FFFF"> 冻结</span><span style="color:#AAAAAA">6格内敌对生物</span><span style="color:#FFAA00">10s</span><br>
-<span style="color:#555555"><i> 冻结:无法移动和攻击,每1.25s受到5♥冰冻伤害</i></span><br>
-
-### <span style="color:#AAAAAA">[混沌图腾]</span>
-
-<span style="color:#AAAAAA">触发后</span><br>
-<span style="color:#FFAA00"> ♥</span><span style="color:#00AA00">+24</span><span style="color:#555555"> 60s</span><br>
-<span style="color:#FF5555"> ♥</span><span style="color:#00AA00">+24</span><br>
-<span style="color:#AAAAAA">在以下效果中随机一个</span><br>
-<span style="color:#AAAAAA"> -对最近的一个敌方玩家造成25</span><span style="color:#FFFFFF">♥</span><span style="color:#AAAAAA">真实伤害</span><br>
-<span style="color:#AAAAAA"> -对周围7格所有敌对生物造成15</span><span style="color:#FFFFFF">♥</span><span style="color:#AAAAAA">真实伤害</span><br>
-<span style="color:#AAAAAA"> -再获得一个"混沌图腾"</span><br>
-<span style="color:#AAAAAA"> -</span><span style="color:#55FFFF">冻结 </span><span style="color:#AA0000">点燃</span><span style="color:#AAAAAA">6格内敌对生物7.5s</span><br>
-<span style="color:#AAAAAA"> -将6格内"敌对的非玩家生物"</span><span style="color:#FFAA00">传送至敌方阵营</span><br>
-<span style="color:#555555"><i> 冻结:无法移动和攻击,每1.25s受到5♥冰冻伤害</i></span><br>
-<span style="color:#555555"><i> 点燃:每0.5s受到0.625♥的火焰伤害</i></span><br>
-
-### <span style="color:#FF5555">[火焰图腾]</span>
-
-<span style="color:#AAAAAA">触发后</span><br>
-<span style="color:#FFAA00"> ♥</span><span style="color:#00AA00">+20</span><span style="color:#555555"><i> 60s</i></span><br>
-<span style="color:#FF5555"> ♥</span><span style="color:#00AA00">+10</span><br>
-<span style="color:#00AA00"> 防火</span><span style="color:#555555"><i> 60s</i></span><br>
-<span style="color:#FF5555"> 点燃</span><span style="color:#AAAAAA">6格内敌对生物</span><span style="color:#FFAA00">10s</span><br>
-<span style="color:#AAAAAA"> 并使其</span><span style="color:#FFAA00">额外</span><span style="color:#AAAAAA">受到200%燃烧伤害</span><br>
-<span style="color:#555555"><i> 点燃:每0.5s受到0.625♥的火焰伤害</i></span><br>
-
-### <span style="color:#55FF55">[生命图腾]</span>
-
-<span style="color:#AAAAAA">触发后</span><br>
-<span style="color:#FFAA00"> ♥</span><span style="color:#00AA00">+30</span><span style="color:#555555"><i> 60s</i></span><br>
-<span style="color:#FF5555"> ♥</span><span style="color:#00AA00">+30</span><br>
-<span style="color:#AAAAAA"> 原地生成</span><span style="color:#00AA00">生命光柱</span><span style="color:#AAAAAA"> 其存在20s</span><br>
-<span style="color:#AAAAAA"> 生命光柱</span><span style="color:#FFAA00">5格范围内</span><span style="color:#AAAAAA">的友方生物每秒恢复</span><span style="color:#55FF55">0.5♥</span><br>
-
-### <span style="color:#FF5555">[自爆图腾]</span>
-
-<span style="color:#AAAAAA">触发后</span><br>
-<span style="color:#FFAA00"> ♥</span><span style="color:#00AA00">+150</span><br>
-<span style="color:#00AA00"> 速度5</span><span style="color:#555555"><i> 5s</i></span><br>
-<span style="color:#FFAA00"> 5s后自爆</span><br>
-<span style="color:#AAAAAA"> 对周围5格内</span><span style="color:#FFAA00">所有生物</span><span style="color:#AAAAAA">造成33♥爆炸伤害</span><br>
-
-### <span style="color:#AAAAAA">[普通蛋]</span> <span style="color:#55FFFF">0K</span>
-
-<span style="color:#55FFFF">鸡下的蛋</span><br>
-<span style="color:#FFAA00">抽1张牌并+4K</span><br>
-
-### <span style="color:#FFFF55">[特殊蛋]</span> <span style="color:#55FFFF">0K</span>
-
-<span style="color:#55FFFF">鸡下的蛋</span><br>
-<span style="color:#FFAA00">抽3张牌并+12K</span><br>
-
-### <span style="color:#FFAA00">[稀有蛋]</span> <span style="color:#55FFFF">0K</span>
-
-<span style="color:#55FFFF">鸡下的蛋</span><br>
-<span style="color:#FFAA00">抽2张牌并+8K</span><br>
-
-### <span style="color:#FF55FF">[史诗蛋]</span> <span style="color:#55FFFF">0K</span>
-
-<span style="color:#55FFFF">鸡下的蛋</span><br>
-<span style="color:#FFAA00">抽2张</span><span style="color:#FFFFFF">神迹牌</span><span style="color:#FFAA00">并+10K</span><br>
-
-### <span style="color:#FF55FF">[传说蛋]</span> <span style="color:#55FFFF">0K</span>
-
-<span style="color:#55FFFF">鸡下的蛋</span><br>
-<span style="color:#FFAA00">抽5张</span><span style="color:#FFFFFF">神迹牌</span><span style="color:#FFAA00">并+30K</span><br>
-
-### <span style="color:#FF55FF">[再来一罐]</span> <span style="color:#55FFFF">4K</span>
-
-<span style="color:#AAAAAA">获得两个</span><span style="color:#FF5555">酸辣无骨鸡爪</span><br>
-
-### 无用牌系列（8 种）
-
-> 由「无用」衍生，0K，使用后 40% 概率抽 1 张同类型牌。
-
-- **<span style="color:#FF55FF">法术牌</span>** <span style="color:#55FFFF">0K</span><br><span style="color:#AAAAAA">使用后40%的概率抽1张</span><span style="color:#FF55FF">法术牌</span>
-- **<span style="color:#5555FF">基本牌</span>** <span style="color:#55FFFF">0K</span><br><span style="color:#AAAAAA">使用后40%的概率抽1张</span><span style="color:#5555FF">基本牌</span>
-- **<span style="color:#00AA00">军团牌</span>** <span style="color:#55FFFF">0K</span><br><span style="color:#AAAAAA">使用后40%的概率抽1张</span><span style="color:#00AA00">军团牌</span>
-- **<span style="color:#FFFFFF">神迹牌</span>** <span style="color:#55FFFF">0K</span><br><span style="color:#AAAAAA">使用后40%的概率抽1张</span><span style="color:#FFFFFF">神迹牌</span>
-- **<span style="color:#FF5555">图腾牌</span>** <span style="color:#55FFFF">0K</span><br><span style="color:#AAAAAA">使用后40%的概率抽1张</span><span style="color:#FF5555">图腾牌</span>
-- **<span style="color:#00AAAA">陷阱牌</span>** <span style="color:#55FFFF">0K</span><br><span style="color:#AAAAAA">使用后40%的概率抽1张</span><span style="color:#00AAAA">陷阱牌</span>
-- **<span style="color:#FFAA00">装备牌</span>** <span style="color:#55FFFF">0K</span><br><span style="color:#AAAAAA">使用后40%的概率抽1张</span><span style="color:#FFAA00">装备牌</span>
-- **<span style="color:#555555">诅咒牌</span>** <span style="color:#55FFFF">0K</span><br><span style="color:#AAAAAA">使用后40%的概率抽1张</span><span style="color:#FFAA00">诅咒牌</span>
 
 ## 专属内容
 
