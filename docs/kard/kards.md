@@ -295,7 +295,7 @@ description: 卡牌百科
 
 ### [<font color="#00b050">小鬼当家</font>] <font color="#FFAA00">12k</font>
 <font color="#00AA00">军团牌</font><br>
-<font color="#AAAAAA">召唤3只</font><font color="#FFAA00">携带词条为</font><font color="#FFAA00">击退 II </font><font color="#AAAAAA">与 </font><font color="#FF5555">火焰 I </font><font color="#AAAAAA">的小僵尸</font><br>
+<font color="#AAAAAA">召唤3只</font><font color="#FFAA00">携带词条为</font><font color="#FFAA00">击退 II </font><font color="#AAAAAA">与 </font><font color="#FF5555">燃烧 I </font><font color="#AAAAAA">的小僵尸</font><br>
 <font color="#AAAAAA">若存在友方图腾</font><font color="#FF5555">鸡</font><br>
 <font color="#AAAAAA">改为召唤</font><font color="#FFAA00">移速增加的小鸡骑士</font>
 
