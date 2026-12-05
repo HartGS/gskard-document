@@ -594,12 +594,12 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 ### <span style="color:#FF55FF">[凌冬将至]</span> <span style="color:#55FFFF">8K</span>
 
 <span style="color:#FF55FF">法术牌</span><br>
-<span style="color:#AAAAAA">使敌方场地进入[暴雪]状态持续一回合</span><br>
+<span style="color:#AAAAAA">使敌方场地进入</span><span style="color:#55FFFF">[暴雪]</span><span style="color:#AAAAAA">状态持续一回合</span><br>
 <span style="color:#AAAAAA">若敌方场地中有[漫水]造成的效果</span><br>
 <span style="color:#AAAAAA">则改为将敌方场地中的水设置为</span><span style="color:#55FFFF">[冻流]</span><br>
 <span style="color:#AAAAAA">并延后2回合漫水消失时间</span><br>
-<span style="color:#55FFFF">[冻流]</span><span style="color:#AAAAAA">与[暴雪]效果回合结束失效 不可叠加</span><br>
-<span style="color:#AAAAAA">[暴雪]</span><br>
+<span style="color:#55FFFF">[冻流]</span><span style="color:#AAAAAA">与</span><span style="color:#55FFFF">[暴雪]</span><span style="color:#AAAAAA">效果回合结束失效 不可叠加</span><br>
+<span style="color:#55FFFF">[暴雪]</span><br>
 <span style="color:#AAAAAA">当场地进入暴雪状态时</span><br>
 <span style="color:#AAAAAA">任何头上没有方块遮挡的玩家都将持续获得缓慢II</span><br>
 <span style="color:#AAAAAA">同时每2秒都将受到0.5❤的冰冻伤害</span><br>
