@@ -64,7 +64,7 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 ## 卡牌
 
-## 基本牌（29 张）
+## 基本牌（28 张）
 
 ### <span style="color:#5555FF">[凋零骷髅]</span> <span style="color:#55FFFF">2K</span>
 
@@ -150,12 +150,6 @@ ef 魔改版的天赋和当前版本完全不同——不是 33 个独特天赋�
 
 <span style="color:#5555FF">基本牌</span><br>
 <span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">末影人</span><br>
-
-### <span style="color:#5555FF">[墨鱼怪]</span> <span style="color:#55FFFF">2K</span>
-
-<span style="color:#5555FF">基本牌</span><br>
-<span style="color:#AAAAAA">召唤一只</span><span style="color:#FFAA00">头带墨鱼的僵尸</span><br>
-<span style="color:#AAAAAA">墨鱼若接触到地面 则使周围生物</span><span style="color:#FFAA00">失明</span><br>
 
 ### <span style="color:#5555FF">[恼鬼]</span> <span style="color:#55FFFF">1K</span>
 
